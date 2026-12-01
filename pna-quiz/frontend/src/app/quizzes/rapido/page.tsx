@@ -724,7 +724,7 @@ export default function QuizRapidoPage() {
                   subarea: questaoAtual.subarea,
                   dificuldade: questaoAtual.dificuldade,
                 }}
-                respostaUsuario={respostaSelecionada}
+                respostaUsuario={selecionada}
               />
 
               {/* Caderno de Erros inline */}
