@@ -87,7 +87,7 @@ Instruções pedagógicas:
           })),
         ],
         temperature: 0.4,
-        max_tokens: 900,
+        max_tokens: 2500,
       }),
     });
 
@@ -100,8 +100,10 @@ Instruções pedagógicas:
     }
 
     const data = await openRouterRes.json();
-    const reply = data?.choices?.[0]?.message?.content?.trim();
+    const msg = data?.choices?.[0]?.message;
+    const reply = (msg?.content || msg?.reasoning || '').trim();
     if (!reply) {
+      console.error('OpenRouter resposta vazia:', JSON.stringify(data).slice(0, 500));
       return NextResponse.json(
         { error: 'O modelo não devolveu uma resposta válida.' },
         { status: 502 }
