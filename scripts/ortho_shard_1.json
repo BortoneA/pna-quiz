@@ -1,0 +1,8001 @@
+{
+  "shard": 1,
+  "range": "0..999",
+  "totalAudited": 1000,
+  "cleanCount": 478,
+  "cleanPercentage": "47.80%",
+  "issuesCount": 522,
+  "issueTypeCounts": {
+    "SPELLING_ERROR": 629,
+    "DUPLICATE_WORD": 27,
+    "UNBALANCED_PARENS": 2
+  },
+  "flaggedQuestions": [
+    {
+      "index": 0,
+      "id": "PNA2018-001",
+      "length": 1080,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "PNA2018-003",
+      "length": 926,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "PNA2018-004",
+      "length": 962,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "PNA2018-005",
+      "length": 897,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "PNA2018-010",
+      "length": 1170,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "PNA2018-011",
+      "length": 986,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "id": "PNA2018-016",
+      "length": 991,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "id": "PNA2018-017",
+      "length": 778,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "id": "PNA2018-021",
+      "length": 1270,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "id": "PNA2018-023",
+      "length": 690,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"que que\"",
+          "snippet": "iência. O irmão diz que que o doente estava bem"
+        },
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"o o\"",
+          "snippet": " do irmão. À admissão o doente não reage. O"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "id": "PNA2018-026",
+      "length": 1325,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "id": "PNA2018-027",
+      "length": 455,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "id": "PNA2018-033",
+      "length": 1078,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "id": "PNA2018-036",
+      "length": 1262,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "id": "PNA2018-038",
+      "length": 859,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "id": "PNA2018-039",
+      "length": 1410,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "id": "PNA2018-041",
+      "length": 813,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "id": "PNA2018-044",
+      "length": 1236,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "id": "PNA2018-045",
+      "length": 1081,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "id": "PNA2018-055",
+      "length": 772,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"o o\"",
+          "snippet": "abdominal; à palpação o abdómen é muito dol"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "id": "PNA2018-056",
+      "length": 1006,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "id": "PNA2018-058",
+      "length": 882,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "id": "PNA2018-066",
+      "length": 959,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"se se\"",
+          "snippet": "lon e ela questiona-se se terá um cancro. Qua"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "id": "PNA2018-067",
+      "length": 843,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "id": "PNA2018-070",
+      "length": 1396,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "id": "PNA2018-072",
+      "length": 611,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "id": "PNA2018-073",
+      "length": 1055,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "id": "PNA2018-074",
+      "length": 630,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "id": "PNA2018-075",
+      "length": 1251,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "id": "PNA2018-079",
+      "length": 639,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "id": "PNA2018-080",
+      "length": 957,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "id": "PNA2018-081",
+      "length": 697,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "id": "PNA2018-082",
+      "length": 1086,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "id": "PNA2018-083",
+      "length": 1147,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "id": "PNA2018-088",
+      "length": 548,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "id": "PNA2018-090",
+      "length": 1152,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"se se\"",
+          "snippet": " adulto e questiona-se se será esse o seu dia"
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "id": "PNA2018-098",
+      "length": 1468,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "id": "PNA2018-099",
+      "length": 1287,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "id": "PNA2018-104",
+      "length": 689,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "id": "PNA2018-106",
+      "length": 736,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "id": "PNA2018-109",
+      "length": 698,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "id": "PNA2018-110",
+      "length": 987,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "id": "PNA2018-113",
+      "length": 942,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "id": "PNA2018-118",
+      "length": 1213,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 118,
+      "id": "PNA2018-119",
+      "length": 999,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 119,
+      "id": "PNA2018-120",
+      "length": 807,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 120,
+      "id": "PNA2018-121",
+      "length": 492,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 121,
+      "id": "PNA2018-122",
+      "length": 875,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 123,
+      "id": "PNA2018-124",
+      "length": 637,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 133,
+      "id": "PNA2018-134",
+      "length": 488,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 136,
+      "id": "PNA2018-137",
+      "length": 1017,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 137,
+      "id": "PNA2018-138",
+      "length": 1292,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"da da\"",
+          "snippet": "são arterial diminuída da doente?"
+        }
+      ]
+    },
+    {
+      "index": 139,
+      "id": "PNA2018-140",
+      "length": 579,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 144,
+      "id": "PNA2018-145",
+      "length": 1351,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 145,
+      "id": "PNA2018-146",
+      "length": 601,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 149,
+      "id": "PNA2018-150",
+      "length": 924,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 150,
+      "id": "PNA2019-001",
+      "length": 931,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 151,
+      "id": "PNA2019-002",
+      "length": 1227,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 152,
+      "id": "PNA2019-003",
+      "length": 1010,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 153,
+      "id": "PNA2019-004",
+      "length": 910,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 154,
+      "id": "PNA2019-005",
+      "length": 1045,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 155,
+      "id": "PNA2019-006",
+      "length": 545,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 158,
+      "id": "PNA2019-009",
+      "length": 1267,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 160,
+      "id": "PNA2019-011",
+      "length": 1443,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 163,
+      "id": "PNA2019-014",
+      "length": 1407,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 164,
+      "id": "PNA2019-015",
+      "length": 1121,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"de de\"",
+          "snippet": "uma avaliação de saúde de rotina. Tem sido sa"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 166,
+      "id": "PNA2019-017",
+      "length": 1449,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"o o\"",
+          "snippet": " trabalho. Preocupa-o o enjoo e vómitos ass"
+        }
+      ]
+    },
+    {
+      "index": 167,
+      "id": "PNA2019-018",
+      "length": 1374,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 169,
+      "id": "PNA2019-020",
+      "length": 619,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 170,
+      "id": "PNA2019-021",
+      "length": 1112,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 172,
+      "id": "PNA2019-023",
+      "length": 1548,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 174,
+      "id": "PNA2019-025",
+      "length": 1018,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 175,
+      "id": "PNA2019-026",
+      "length": 1030,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 182,
+      "id": "PNA2019-033",
+      "length": 694,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 183,
+      "id": "PNA2019-034",
+      "length": 1348,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 184,
+      "id": "PNA2019-035",
+      "length": 2370,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 189,
+      "id": "PNA2019-040",
+      "length": 1322,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 195,
+      "id": "PNA2019-046",
+      "length": 1308,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 198,
+      "id": "PNA2019-049",
+      "length": 1735,
+      "isClean": false,
+      "issuesCount": 3,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 199,
+      "id": "PNA2019-050",
+      "length": 2014,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"o o\"",
+          "snippet": "em sopros. À palpação o abdómen está indolo"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 200,
+      "id": "PNA2019-051",
+      "length": 1247,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 202,
+      "id": "PNA2019-053",
+      "length": 1401,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"a a\"",
+          "snippet": "s alterações da força a nível da face. Não "
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 209,
+      "id": "PNA2019-060",
+      "length": 1704,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 210,
+      "id": "PNA2019-061",
+      "length": 900,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 211,
+      "id": "PNA2019-062",
+      "length": 1160,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 212,
+      "id": "PNA2019-063",
+      "length": 1256,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 219,
+      "id": "PNA2019-070",
+      "length": 1216,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 224,
+      "id": "PNA2019-075",
+      "length": 891,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 225,
+      "id": "PNA2019-076",
+      "length": 1627,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 229,
+      "id": "PNA2019-080",
+      "length": 541,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "UNBALANCED_PARENS",
+          "desc": "Parênteses desbalanceados (1 abertos vs 2 fechados)"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 232,
+      "id": "PNA2019-083",
+      "length": 765,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"a a\"",
+          "snippet": "de, mas depois começa a chorar e a gritar d"
+        }
+      ]
+    },
+    {
+      "index": 233,
+      "id": "PNA2019-084",
+      "length": 1273,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 234,
+      "id": "PNA2019-085",
+      "length": 960,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 238,
+      "id": "PNA2019-089",
+      "length": 1259,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 241,
+      "id": "PNA2019-092",
+      "length": 742,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 242,
+      "id": "PNA2019-093",
+      "length": 1555,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 243,
+      "id": "PNA2019-094",
+      "length": 1321,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 244,
+      "id": "PNA2019-095",
+      "length": 1021,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 248,
+      "id": "PNA2019-099",
+      "length": 749,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 249,
+      "id": "PNA2019-100",
+      "length": 1288,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 251,
+      "id": "PNA2019-102",
+      "length": 1143,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 252,
+      "id": "PNA2019-103",
+      "length": 965,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 253,
+      "id": "PNA2019-104",
+      "length": 1462,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 254,
+      "id": "PNA2019-105",
+      "length": 2018,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"o o\"",
+          "snippet": "idratadas. À palpação o abdómen está mole e"
+        }
+      ]
+    },
+    {
+      "index": 260,
+      "id": "PNA2019-111",
+      "length": 898,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 263,
+      "id": "PNA2019-114",
+      "length": 1190,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "UNBALANCED_PARENS",
+          "desc": "Parênteses desbalanceados (2 abertos vs 4 fechados)"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 267,
+      "id": "PNA2019-118",
+      "length": 1359,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 272,
+      "id": "PNA2019-123",
+      "length": 1466,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 275,
+      "id": "PNA2019-126",
+      "length": 1289,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 277,
+      "id": "PNA2019-128",
+      "length": 1199,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 278,
+      "id": "PNA2019-129",
+      "length": 1393,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 283,
+      "id": "PNA2019-134",
+      "length": 1119,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 284,
+      "id": "PNA2019-135",
+      "length": 1789,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 289,
+      "id": "PNA2019-140",
+      "length": 731,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 290,
+      "id": "PNA2019-141",
+      "length": 1039,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 298,
+      "id": "PNA2019-149",
+      "length": 1007,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 300,
+      "id": "PNA2020-001",
+      "length": 1274,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 301,
+      "id": "PNA2020-002",
+      "length": 368,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 304,
+      "id": "PNA2020-005",
+      "length": 1635,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 306,
+      "id": "PNA2020-007",
+      "length": 993,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"da da\"",
+          "snippet": ". Ela diz «ba ba», «da da» e outros sons repe"
+        }
+      ]
+    },
+    {
+      "index": 307,
+      "id": "PNA2020-008",
+      "length": 1358,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"o o\"",
+          "snippet": "de golfe, quando faço o meu percurso de 18 "
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 308,
+      "id": "PNA2020-009",
+      "length": 976,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 309,
+      "id": "PNA2020-010",
+      "length": 952,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 310,
+      "id": "PNA2020-011",
+      "length": 692,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 311,
+      "id": "PNA2020-012",
+      "length": 1179,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 312,
+      "id": "PNA2020-013",
+      "length": 1288,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 313,
+      "id": "PNA2020-014",
+      "length": 844,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 314,
+      "id": "PNA2020-015",
+      "length": 760,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 317,
+      "id": "PNA2020-018",
+      "length": 1099,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 318,
+      "id": "PNA2020-019",
+      "length": 680,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 320,
+      "id": "PNA2020-021",
+      "length": 700,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 322,
+      "id": "PNA2020-023",
+      "length": 634,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 323,
+      "id": "PNA2020-024",
+      "length": 1087,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 326,
+      "id": "PNA2020-027",
+      "length": 1137,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": "liar de atopia na mãe e no irmão, com sinto"
+        }
+      ]
+    },
+    {
+      "index": 327,
+      "id": "PNA2020-028",
+      "length": 1195,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 329,
+      "id": "PNA2020-030",
+      "length": 974,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": "fetiva bipolar na mãe e avó materna. Qual d"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 330,
+      "id": "PNA2020-031",
+      "length": 1281,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": "utra medicação. A mãe e irmão mais velho ta"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 332,
+      "id": "PNA2020-033",
+      "length": 1520,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 333,
+      "id": "PNA2020-034",
+      "length": 1064,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 335,
+      "id": "PNA2020-036",
+      "length": 731,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 336,
+      "id": "PNA2020-037",
+      "length": 1136,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 340,
+      "id": "PNA2020-041",
+      "length": 919,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 344,
+      "id": "PNA2020-045",
+      "length": 1156,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 346,
+      "id": "PNA2020-047",
+      "length": 1051,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 348,
+      "id": "PNA2020-049",
+      "length": 399,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 350,
+      "id": "PNA2020-051",
+      "length": 1565,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 352,
+      "id": "PNA2020-053",
+      "length": 1543,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 353,
+      "id": "PNA2020-054",
+      "length": 824,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 356,
+      "id": "PNA2020-057",
+      "length": 1911,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 357,
+      "id": "PNA2020-058",
+      "length": 1357,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 358,
+      "id": "PNA2020-059",
+      "length": 828,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 361,
+      "id": "PNA2020-062",
+      "length": 682,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 362,
+      "id": "PNA2020-063",
+      "length": 1320,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 364,
+      "id": "PNA2020-065",
+      "length": 408,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 366,
+      "id": "PNA2020-067",
+      "length": 608,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 368,
+      "id": "PNA2020-069",
+      "length": 1503,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 369,
+      "id": "PNA2020-070",
+      "length": 1057,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 370,
+      "id": "PNA2020-071",
+      "length": 799,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 371,
+      "id": "PNA2020-072",
+      "length": 757,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 372,
+      "id": "PNA2020-073",
+      "length": 1240,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 374,
+      "id": "PNA2020-075",
+      "length": 660,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 375,
+      "id": "PNA2020-076",
+      "length": 1137,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 382,
+      "id": "PNA2020-083",
+      "length": 924,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"a a\"",
+          "snippet": "xame, a doente começa a chorar e explica qu"
+        }
+      ]
+    },
+    {
+      "index": 383,
+      "id": "PNA2020-084",
+      "length": 858,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 385,
+      "id": "PNA2020-086",
+      "length": 1179,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 386,
+      "id": "PNA2020-087",
+      "length": 968,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 387,
+      "id": "PNA2020-088",
+      "length": 675,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 388,
+      "id": "PNA2020-089",
+      "length": 1130,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 389,
+      "id": "PNA2020-090",
+      "length": 878,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 391,
+      "id": "PNA2020-092",
+      "length": 1190,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 393,
+      "id": "PNA2020-094",
+      "length": 762,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 397,
+      "id": "PNA2020-098",
+      "length": 683,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 398,
+      "id": "PNA2020-099",
+      "length": 1005,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 400,
+      "id": "PNA2020-101",
+      "length": 980,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 401,
+      "id": "PNA2020-102",
+      "length": 537,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 402,
+      "id": "PNA2020-103",
+      "length": 847,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 403,
+      "id": "PNA2020-104",
+      "length": 1074,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 404,
+      "id": "PNA2020-105",
+      "length": 1015,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 405,
+      "id": "PNA2020-106",
+      "length": 1451,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 408,
+      "id": "PNA2020-109",
+      "length": 1085,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 409,
+      "id": "PNA2020-110",
+      "length": 1218,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 410,
+      "id": "PNA2020-111",
+      "length": 715,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 411,
+      "id": "PNA2020-112",
+      "length": 1607,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 412,
+      "id": "PNA2020-113",
+      "length": 874,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 413,
+      "id": "PNA2020-114",
+      "length": 1086,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"o o\"",
+          "snippet": "ó. A vizinha, por não o avistar há três dia"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 415,
+      "id": "PNA2020-116",
+      "length": 1067,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 417,
+      "id": "PNA2020-118",
+      "length": 1066,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 418,
+      "id": "PNA2020-119",
+      "length": 1309,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 420,
+      "id": "PNA2020-121",
+      "length": 1275,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 421,
+      "id": "PNA2020-122",
+      "length": 599,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": " atorvastatina. A mãe e a irmã têm diabetes"
+        }
+      ]
+    },
+    {
+      "index": 423,
+      "id": "PNA2020-124",
+      "length": 647,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 425,
+      "id": "PNA2020-126",
+      "length": 1545,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 428,
+      "id": "PNA2020-129",
+      "length": 1355,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 430,
+      "id": "PNA2020-131",
+      "length": 1131,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 431,
+      "id": "PNA2020-132",
+      "length": 750,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 432,
+      "id": "PNA2020-133",
+      "length": 1470,
+      "isClean": false,
+      "issuesCount": 3,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 434,
+      "id": "PNA2020-135",
+      "length": 1227,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 438,
+      "id": "PNA2020-139",
+      "length": 438,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 439,
+      "id": "PNA2020-140",
+      "length": 1079,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 443,
+      "id": "PNA2020-144",
+      "length": 851,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 450,
+      "id": "PNA2021-001",
+      "length": 629,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 453,
+      "id": "PNA2021-004",
+      "length": 1421,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 454,
+      "id": "PNA2021-005",
+      "length": 1165,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 455,
+      "id": "PNA2021-006",
+      "length": 620,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 456,
+      "id": "PNA2021-007",
+      "length": 1341,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 457,
+      "id": "PNA2021-008",
+      "length": 1895,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 458,
+      "id": "PNA2021-009",
+      "length": 1358,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 460,
+      "id": "PNA2021-011",
+      "length": 1369,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 461,
+      "id": "PNA2021-012",
+      "length": 820,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 462,
+      "id": "PNA2021-013",
+      "length": 799,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 463,
+      "id": "PNA2021-014",
+      "length": 1139,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 467,
+      "id": "PNA2021-018",
+      "length": 1036,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"se se\"",
+          "snippet": "pretende esclarecer se se trata de uma compli"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 469,
+      "id": "PNA2021-020",
+      "length": 1058,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 470,
+      "id": "PNA2021-021",
+      "length": 718,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 473,
+      "id": "PNA2021-024",
+      "length": 740,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 474,
+      "id": "PNA2021-025",
+      "length": 1869,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 475,
+      "id": "PNA2021-026",
+      "length": 916,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 476,
+      "id": "PNA2021-027",
+      "length": 1131,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 477,
+      "id": "PNA2021-028",
+      "length": 1236,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 480,
+      "id": "PNA2021-031",
+      "length": 982,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 481,
+      "id": "PNA2021-032",
+      "length": 1119,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 483,
+      "id": "PNA2021-034",
+      "length": 1027,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 485,
+      "id": "PNA2021-036",
+      "length": 1042,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 486,
+      "id": "PNA2021-037",
+      "length": 789,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 487,
+      "id": "PNA2021-038",
+      "length": 2086,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 488,
+      "id": "PNA2021-039",
+      "length": 667,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 489,
+      "id": "PNA2021-040",
+      "length": 904,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 494,
+      "id": "PNA2021-045",
+      "length": 1084,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 495,
+      "id": "PNA2021-046",
+      "length": 999,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 496,
+      "id": "PNA2021-047",
+      "length": 860,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 497,
+      "id": "PNA2021-048",
+      "length": 1312,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 499,
+      "id": "PNA2021-050",
+      "length": 1327,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 502,
+      "id": "PNA2021-053",
+      "length": 904,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 508,
+      "id": "PNA2021-059",
+      "length": 797,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 509,
+      "id": "PNA2021-060",
+      "length": 1084,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 511,
+      "id": "PNA2021-062",
+      "length": 1413,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 513,
+      "id": "PNA2021-064",
+      "length": 1005,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 514,
+      "id": "PNA2021-065",
+      "length": 1406,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 521,
+      "id": "PNA2021-072",
+      "length": 1323,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 525,
+      "id": "PNA2021-076",
+      "length": 1004,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 526,
+      "id": "PNA2021-077",
+      "length": 1097,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 528,
+      "id": "PNA2021-079",
+      "length": 1528,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 529,
+      "id": "PNA2021-080",
+      "length": 1074,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 530,
+      "id": "PNA2021-081",
+      "length": 1559,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 531,
+      "id": "PNA2021-082",
+      "length": 1319,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 532,
+      "id": "PNA2021-083",
+      "length": 1170,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 535,
+      "id": "PNA2021-086",
+      "length": 939,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 536,
+      "id": "PNA2021-087",
+      "length": 1050,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 537,
+      "id": "PNA2021-088",
+      "length": 1283,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 539,
+      "id": "PNA2021-090",
+      "length": 1038,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 541,
+      "id": "PNA2021-092",
+      "length": 902,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 542,
+      "id": "PNA2021-093",
+      "length": 1067,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 544,
+      "id": "PNA2021-095",
+      "length": 1755,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 545,
+      "id": "PNA2021-096",
+      "length": 1118,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia cardiopatia (encontrado: \"cardiopatia\")",
+          "correct": "cardiopatia"
+        }
+      ]
+    },
+    {
+      "index": 546,
+      "id": "PNA2021-097",
+      "length": 1262,
+      "isClean": false,
+      "issuesCount": 3,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 548,
+      "id": "PNA2021-099",
+      "length": 1190,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 549,
+      "id": "PNA2021-100",
+      "length": 1183,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 553,
+      "id": "PNA2021-104",
+      "length": 1235,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 554,
+      "id": "PNA2021-105",
+      "length": 1186,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 557,
+      "id": "PNA2021-108",
+      "length": 1012,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 558,
+      "id": "PNA2021-109",
+      "length": 840,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 559,
+      "id": "PNA2021-110",
+      "length": 1272,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 560,
+      "id": "PNA2021-111",
+      "length": 830,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 561,
+      "id": "PNA2021-112",
+      "length": 811,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 562,
+      "id": "PNA2021-113",
+      "length": 1304,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 564,
+      "id": "PNA2021-115",
+      "length": 1181,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 565,
+      "id": "PNA2021-116",
+      "length": 780,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 567,
+      "id": "PNA2021-118",
+      "length": 1246,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 569,
+      "id": "PNA2021-120",
+      "length": 835,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 570,
+      "id": "PNA2021-121",
+      "length": 1163,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 571,
+      "id": "PNA2021-122",
+      "length": 1276,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 572,
+      "id": "PNA2021-123",
+      "length": 785,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 574,
+      "id": "PNA2021-125",
+      "length": 1360,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 577,
+      "id": "PNA2021-128",
+      "length": 1404,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 579,
+      "id": "PNA2021-130",
+      "length": 1026,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 580,
+      "id": "PNA2021-131",
+      "length": 1135,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 581,
+      "id": "PNA2021-132",
+      "length": 1152,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 584,
+      "id": "PNA2021-135",
+      "length": 1278,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 585,
+      "id": "PNA2021-136",
+      "length": 1003,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 588,
+      "id": "PNA2021-139",
+      "length": 995,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 589,
+      "id": "PNA2021-140",
+      "length": 1025,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 590,
+      "id": "PNA2021-141",
+      "length": 1198,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 592,
+      "id": "PNA2021-143",
+      "length": 1454,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 593,
+      "id": "PNA2021-144",
+      "length": 902,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 594,
+      "id": "PNA2021-145",
+      "length": 1070,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 595,
+      "id": "PNA2021-146",
+      "length": 1222,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 597,
+      "id": "PNA2021-148",
+      "length": 589,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 599,
+      "id": "PNA2021-150",
+      "length": 751,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 600,
+      "id": "PNA2022-001",
+      "length": 1377,
+      "isClean": false,
+      "issuesCount": 3,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia cardiopatia (encontrado: \"cardiopatia\")",
+          "correct": "cardiopatia"
+        }
+      ]
+    },
+    {
+      "index": 602,
+      "id": "PNA2022-003",
+      "length": 1004,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 603,
+      "id": "PNA2022-004",
+      "length": 1078,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 606,
+      "id": "PNA2022-007",
+      "length": 2195,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 608,
+      "id": "PNA2022-009",
+      "length": 877,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 609,
+      "id": "PNA2022-010",
+      "length": 1091,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 611,
+      "id": "PNA2022-012",
+      "length": 1440,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 613,
+      "id": "PNA2022-014",
+      "length": 855,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 614,
+      "id": "PNA2022-015",
+      "length": 817,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 619,
+      "id": "PNA2022-020",
+      "length": 846,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 620,
+      "id": "PNA2022-021",
+      "length": 980,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 621,
+      "id": "PNA2022-022",
+      "length": 1246,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 623,
+      "id": "PNA2022-024",
+      "length": 805,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 625,
+      "id": "PNA2022-026",
+      "length": 960,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 627,
+      "id": "PNA2022-028",
+      "length": 969,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": "ligna colorretal (mãe e dois irmãos). O exa"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 629,
+      "id": "PNA2022-030",
+      "length": 805,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 634,
+      "id": "PNA2022-035",
+      "length": 939,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 638,
+      "id": "PNA2022-039",
+      "length": 1032,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 639,
+      "id": "PNA2022-040",
+      "length": 1360,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 642,
+      "id": "PNA2022-043",
+      "length": 868,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 643,
+      "id": "PNA2022-044",
+      "length": 1004,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 648,
+      "id": "PNA2022-049",
+      "length": 886,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 651,
+      "id": "PNA2022-052",
+      "length": 932,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"se se\"",
+          "snippet": "e diz: «Quero saber se se pode excluir que eu"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 653,
+      "id": "PNA2022-054",
+      "length": 1199,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 654,
+      "id": "PNA2022-055",
+      "length": 750,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 657,
+      "id": "PNA2022-058",
+      "length": 1472,
+      "isClean": false,
+      "issuesCount": 3,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 658,
+      "id": "PNA2022-059",
+      "length": 768,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": "m complicações. A mãe e o recém-nascido tiv"
+        }
+      ]
+    },
+    {
+      "index": 662,
+      "id": "PNA2022-063",
+      "length": 1094,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 663,
+      "id": "PNA2022-064",
+      "length": 1346,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia intramuscular (encontrado: \"intramuscular\")",
+          "correct": "intramuscular"
+        }
+      ]
+    },
+    {
+      "index": 664,
+      "id": "PNA2022-065",
+      "length": 702,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 667,
+      "id": "PNA2022-068",
+      "length": 1131,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 668,
+      "id": "PNA2022-069",
+      "length": 758,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 669,
+      "id": "PNA2022-070",
+      "length": 481,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 671,
+      "id": "PNA2022-072",
+      "length": 1543,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 672,
+      "id": "PNA2022-073",
+      "length": 1007,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 677,
+      "id": "PNA2022-078",
+      "length": 700,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 678,
+      "id": "PNA2022-079",
+      "length": 1439,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 679,
+      "id": "PNA2022-080",
+      "length": 691,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 680,
+      "id": "PNA2022-081",
+      "length": 1301,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 682,
+      "id": "PNA2022-083",
+      "length": 965,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 685,
+      "id": "PNA2022-086",
+      "length": 748,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 687,
+      "id": "PNA2022-088",
+      "length": 1186,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 688,
+      "id": "PNA2022-089",
+      "length": 1136,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 689,
+      "id": "PNA2022-090",
+      "length": 1252,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 693,
+      "id": "PNA2022-094",
+      "length": 952,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 694,
+      "id": "PNA2022-095",
+      "length": 1173,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 695,
+      "id": "PNA2022-096",
+      "length": 1532,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 696,
+      "id": "PNA2022-097",
+      "length": 677,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 697,
+      "id": "PNA2022-098",
+      "length": 1320,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 700,
+      "id": "PNA2022-101",
+      "length": 889,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 701,
+      "id": "PNA2022-102",
+      "length": 1463,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 702,
+      "id": "PNA2022-103",
+      "length": 1040,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 706,
+      "id": "PNA2022-107",
+      "length": 1184,
+      "isClean": false,
+      "issuesCount": 3,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 708,
+      "id": "PNA2022-109",
+      "length": 1797,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 709,
+      "id": "PNA2022-110",
+      "length": 916,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 712,
+      "id": "PNA2022-113",
+      "length": 1014,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 714,
+      "id": "PNA2022-115",
+      "length": 946,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 715,
+      "id": "PNA2022-116",
+      "length": 627,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 716,
+      "id": "PNA2022-117",
+      "length": 1680,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 720,
+      "id": "PNA2022-121",
+      "length": 992,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 721,
+      "id": "PNA2022-122",
+      "length": 953,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 722,
+      "id": "PNA2022-123",
+      "length": 1261,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 723,
+      "id": "PNA2022-124",
+      "length": 1005,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 724,
+      "id": "PNA2022-125",
+      "length": 1015,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 725,
+      "id": "PNA2022-126",
+      "length": 1212,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 726,
+      "id": "PNA2022-127",
+      "length": 1074,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 727,
+      "id": "PNA2022-128",
+      "length": 968,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 728,
+      "id": "PNA2022-129",
+      "length": 2289,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 729,
+      "id": "PNA2022-130",
+      "length": 841,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 730,
+      "id": "PNA2022-131",
+      "length": 1160,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 734,
+      "id": "PNA2022-135",
+      "length": 987,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 735,
+      "id": "PNA2022-136",
+      "length": 1036,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 736,
+      "id": "PNA2022-137",
+      "length": 1375,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 738,
+      "id": "PNA2022-139",
+      "length": 949,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 741,
+      "id": "PNA2022-142",
+      "length": 1510,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 742,
+      "id": "PNA2022-143",
+      "length": 1377,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 746,
+      "id": "PNA2022-147",
+      "length": 874,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": " de morte súbita (mãe e tio). Os sinais vit"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 748,
+      "id": "PNA2022-149",
+      "length": 910,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 750,
+      "id": "PNA2023-001",
+      "length": 1086,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 751,
+      "id": "PNA2023-002",
+      "length": 674,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 752,
+      "id": "PNA2023-003",
+      "length": 1022,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 755,
+      "id": "PNA2023-006",
+      "length": 1557,
+      "isClean": false,
+      "issuesCount": 3,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 756,
+      "id": "PNA2023-007",
+      "length": 765,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 757,
+      "id": "PNA2023-008",
+      "length": 1716,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 758,
+      "id": "PNA2023-009",
+      "length": 788,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 759,
+      "id": "PNA2023-010",
+      "length": 1222,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 762,
+      "id": "PNA2023-013",
+      "length": 1255,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 764,
+      "id": "PNA2023-015",
+      "length": 1031,
+      "isClean": false,
+      "issuesCount": 3,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 771,
+      "id": "PNA2023-022",
+      "length": 602,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 772,
+      "id": "PNA2023-023",
+      "length": 872,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 773,
+      "id": "PNA2023-024",
+      "length": 1080,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 775,
+      "id": "PNA2023-026",
+      "length": 1120,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 776,
+      "id": "PNA2023-027",
+      "length": 870,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 777,
+      "id": "PNA2023-028",
+      "length": 1094,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 778,
+      "id": "PNA2023-029",
+      "length": 1154,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 780,
+      "id": "PNA2023-031",
+      "length": 1066,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 781,
+      "id": "PNA2023-032",
+      "length": 1226,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 783,
+      "id": "PNA2023-034",
+      "length": 1579,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 784,
+      "id": "PNA2023-035",
+      "length": 798,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 785,
+      "id": "PNA2023-036",
+      "length": 1186,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 786,
+      "id": "PNA2023-037",
+      "length": 1202,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 788,
+      "id": "PNA2023-039",
+      "length": 1442,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 789,
+      "id": "PNA2023-040",
+      "length": 897,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 790,
+      "id": "PNA2023-041",
+      "length": 629,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 792,
+      "id": "PNA2023-043",
+      "length": 799,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 793,
+      "id": "PNA2023-044",
+      "length": 757,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 794,
+      "id": "PNA2023-045",
+      "length": 799,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 795,
+      "id": "PNA2023-046",
+      "length": 896,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 800,
+      "id": "PNA2023-051",
+      "length": 830,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 801,
+      "id": "PNA2023-052",
+      "length": 1208,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 804,
+      "id": "PNA2023-055",
+      "length": 674,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 805,
+      "id": "PNA2023-056",
+      "length": 744,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 810,
+      "id": "PNA2023-061",
+      "length": 1309,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 811,
+      "id": "PNA2023-062",
+      "length": 1130,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 813,
+      "id": "PNA2023-064",
+      "length": 651,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 814,
+      "id": "PNA2023-065",
+      "length": 1439,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 815,
+      "id": "PNA2023-066",
+      "length": 1367,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 816,
+      "id": "PNA2023-067",
+      "length": 1455,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 817,
+      "id": "PNA2023-068",
+      "length": 1443,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 818,
+      "id": "PNA2023-069",
+      "length": 1190,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 820,
+      "id": "PNA2023-071",
+      "length": 840,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 821,
+      "id": "PNA2023-072",
+      "length": 875,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 822,
+      "id": "PNA2023-073",
+      "length": 1090,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 823,
+      "id": "PNA2023-074",
+      "length": 995,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 826,
+      "id": "PNA2023-077",
+      "length": 1156,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 827,
+      "id": "PNA2023-078",
+      "length": 1219,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 829,
+      "id": "PNA2023-080",
+      "length": 976,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 830,
+      "id": "PNA2023-081",
+      "length": 1311,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 832,
+      "id": "PNA2023-083",
+      "length": 1387,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 835,
+      "id": "PNA2023-086",
+      "length": 1389,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 836,
+      "id": "PNA2023-087",
+      "length": 1068,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 838,
+      "id": "PNA2023-089",
+      "length": 578,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"na na\"",
+          "snippet": "tas queixas limitam-na na procura de trabalho"
+        }
+      ]
+    },
+    {
+      "index": 840,
+      "id": "PNA2023-091",
+      "length": 1358,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 841,
+      "id": "PNA2023-092",
+      "length": 903,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 842,
+      "id": "PNA2023-093",
+      "length": 649,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 844,
+      "id": "PNA2023-095",
+      "length": 1121,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 847,
+      "id": "PNA2023-098",
+      "length": 912,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 849,
+      "id": "PNA2023-100",
+      "length": 1303,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 850,
+      "id": "PNA2023-101",
+      "length": 1238,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 851,
+      "id": "PNA2023-102",
+      "length": 1165,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 852,
+      "id": "PNA2023-103",
+      "length": 999,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 853,
+      "id": "PNA2023-104",
+      "length": 994,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 854,
+      "id": "PNA2023-105",
+      "length": 1191,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 855,
+      "id": "PNA2023-106",
+      "length": 827,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 856,
+      "id": "PNA2023-107",
+      "length": 1058,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 858,
+      "id": "PNA2023-109",
+      "length": 838,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 859,
+      "id": "PNA2023-110",
+      "length": 1021,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 860,
+      "id": "PNA2023-111",
+      "length": 905,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 861,
+      "id": "PNA2023-112",
+      "length": 1104,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 863,
+      "id": "PNA2023-114",
+      "length": 869,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 865,
+      "id": "PNA2023-116",
+      "length": 1273,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 867,
+      "id": "PNA2023-118",
+      "length": 881,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 871,
+      "id": "PNA2023-122",
+      "length": 1039,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 873,
+      "id": "PNA2023-124",
+      "length": 1072,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 876,
+      "id": "PNA2023-127",
+      "length": 556,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 879,
+      "id": "PNA2023-130",
+      "length": 512,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 880,
+      "id": "PNA2023-131",
+      "length": 1029,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 881,
+      "id": "PNA2023-132",
+      "length": 901,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 884,
+      "id": "PNA2023-135",
+      "length": 1067,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 885,
+      "id": "PNA2023-136",
+      "length": 1332,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 887,
+      "id": "PNA2023-138",
+      "length": 1343,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 888,
+      "id": "PNA2023-139",
+      "length": 919,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 889,
+      "id": "PNA2023-140",
+      "length": 655,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 891,
+      "id": "PNA2023-142",
+      "length": 1047,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 892,
+      "id": "PNA2023-143",
+      "length": 1220,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 894,
+      "id": "PNA2023-145",
+      "length": 994,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 896,
+      "id": "PNA2023-147",
+      "length": 925,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 898,
+      "id": "PNA2023-149",
+      "length": 1076,
+      "isClean": false,
+      "issuesCount": 3,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia cardiopatia (encontrado: \"cardiopatia\")",
+          "correct": "cardiopatia"
+        }
+      ]
+    },
+    {
+      "index": 900,
+      "id": "PNA2024-001",
+      "length": 804,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 902,
+      "id": "PNA2024-003",
+      "length": 1102,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 904,
+      "id": "PNA2024-005",
+      "length": 965,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 906,
+      "id": "PNA2024-007",
+      "length": 925,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 908,
+      "id": "PNA2024-009",
+      "length": 1449,
+      "isClean": false,
+      "issuesCount": 3,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 910,
+      "id": "PNA2024-011",
+      "length": 792,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 911,
+      "id": "PNA2024-012",
+      "length": 680,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 912,
+      "id": "PNA2024-013",
+      "length": 1498,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 913,
+      "id": "PNA2024-014",
+      "length": 938,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 915,
+      "id": "PNA2024-016",
+      "length": 952,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 916,
+      "id": "PNA2024-017",
+      "length": 1201,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 918,
+      "id": "PNA2024-019",
+      "length": 1077,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 920,
+      "id": "PNA2024-021",
+      "length": 871,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 922,
+      "id": "PNA2024-023",
+      "length": 1012,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 923,
+      "id": "PNA2024-024",
+      "length": 1332,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 924,
+      "id": "PNA2024-025",
+      "length": 1240,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 925,
+      "id": "PNA2024-026",
+      "length": 1332,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 926,
+      "id": "PNA2024-027",
+      "length": 1037,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 928,
+      "id": "PNA2024-029",
+      "length": 1243,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 929,
+      "id": "PNA2024-030",
+      "length": 984,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 930,
+      "id": "PNA2024-031",
+      "length": 866,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 932,
+      "id": "PNA2024-033",
+      "length": 1046,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 933,
+      "id": "PNA2024-034",
+      "length": 937,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 934,
+      "id": "PNA2024-035",
+      "length": 1299,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 936,
+      "id": "PNA2024-037",
+      "length": 1063,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 938,
+      "id": "PNA2024-039",
+      "length": 1311,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 939,
+      "id": "PNA2024-040",
+      "length": 1043,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 942,
+      "id": "PNA2024-043",
+      "length": 1168,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 943,
+      "id": "PNA2024-044",
+      "length": 1226,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 945,
+      "id": "PNA2024-046",
+      "length": 1336,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 946,
+      "id": "PNA2024-047",
+      "length": 1072,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 947,
+      "id": "PNA2024-048",
+      "length": 1012,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 948,
+      "id": "PNA2024-049",
+      "length": 1059,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 949,
+      "id": "PNA2024-050",
+      "length": 842,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 953,
+      "id": "PNA2024-054",
+      "length": 952,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 955,
+      "id": "PNA2024-056",
+      "length": 1238,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 956,
+      "id": "PNA2024-057",
+      "length": 1094,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 960,
+      "id": "PNA2024-061",
+      "length": 1302,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 961,
+      "id": "PNA2024-062",
+      "length": 1074,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 962,
+      "id": "PNA2024-063",
+      "length": 1015,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 963,
+      "id": "PNA2024-064",
+      "length": 846,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 965,
+      "id": "PNA2024-066",
+      "length": 1476,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 966,
+      "id": "PNA2024-067",
+      "length": 1415,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 967,
+      "id": "PNA2024-068",
+      "length": 992,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 968,
+      "id": "PNA2024-069",
+      "length": 987,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 969,
+      "id": "PNA2024-070",
+      "length": 998,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 970,
+      "id": "PNA2024-071",
+      "length": 1268,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 971,
+      "id": "PNA2024-072",
+      "length": 1037,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 975,
+      "id": "PNA2024-076",
+      "length": 1144,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 976,
+      "id": "PNA2024-077",
+      "length": 1532,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 977,
+      "id": "PNA2024-078",
+      "length": 1033,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia cardiopatia (encontrado: \"cardiopatia\")",
+          "correct": "cardiopatia"
+        }
+      ]
+    },
+    {
+      "index": 978,
+      "id": "PNA2024-079",
+      "length": 765,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 979,
+      "id": "PNA2024-080",
+      "length": 1233,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 980,
+      "id": "PNA2024-081",
+      "length": 1198,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 981,
+      "id": "PNA2024-082",
+      "length": 914,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 982,
+      "id": "PNA2024-083",
+      "length": 1162,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 983,
+      "id": "PNA2024-084",
+      "length": 776,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"de De\"",
+          "snippet": "ano II de Hodge (–1 de De Lee). O cardiotocog"
+        }
+      ]
+    },
+    {
+      "index": 984,
+      "id": "PNA2024-085",
+      "length": 925,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 985,
+      "id": "PNA2024-086",
+      "length": 1135,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 987,
+      "id": "PNA2024-088",
+      "length": 1108,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 988,
+      "id": "PNA2024-089",
+      "length": 875,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 991,
+      "id": "PNA2024-092",
+      "length": 1057,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 994,
+      "id": "PNA2024-095",
+      "length": 1335,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 995,
+      "id": "PNA2024-096",
+      "length": 1222,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 996,
+      "id": "PNA2024-097",
+      "length": 922,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 997,
+      "id": "PNA2024-098",
+      "length": 1553,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5736 @@
+[
+  {
+    "disease": "Hipertensão Arterial",
+    "questoes_count": 958,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Ortopedia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 958,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Pneumonia",
+    "questoes_count": 437,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Ortopedia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 437,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Insuficiência Cardíaca",
+    "questoes_count": 341,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 341,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Diabetes Mellitus Tipo 2",
+    "questoes_count": 301,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Ortopedia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 301,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hipotiroidismo",
+    "questoes_count": 227,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Ortopedia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 227,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Insónia",
+    "questoes_count": 217,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 217,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Enfarte Agudo do Miocárdio",
+    "questoes_count": 195,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Ortopedia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 195,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Fibrilhação Auricular",
+    "questoes_count": 169,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Ortopedia",
+      "Otorrinolaringologia",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 169,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Anemia Ferropénica",
+    "questoes_count": 165,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 165,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Demência",
+    "questoes_count": 161,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Ortopedia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 161,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Glomerulonefrite",
+    "questoes_count": 158,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 158,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Artrose",
+    "questoes_count": 155,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Ortopedia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 155,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença de Alzheimer",
+    "questoes_count": 146,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Neurologia e Neurocirurgia",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 146,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Menopausa",
+    "questoes_count": 143,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Ortopedia",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 143,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Insuficiência Respiratória",
+    "questoes_count": 127,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Ortopedia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 127,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Choque Séptico",
+    "questoes_count": 124,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 124,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Cirrose Hepática",
+    "questoes_count": 124,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 124,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Esquizofrenia",
+    "questoes_count": 122,
+    "areas": [
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 122,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Artrite Reumatoide",
+    "questoes_count": 114,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Ortopedia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 114,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Insuficiência Renal Aguda",
+    "questoes_count": 111,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 111,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Derrame Pleural",
+    "questoes_count": 109,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 109,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Lúpus Eritematoso Sistémico",
+    "questoes_count": 106,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 106,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Osteoporose",
+    "questoes_count": 104,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Ortopedia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 104,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hipertiroidismo",
+    "questoes_count": 103,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 103,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Pielonefrite",
+    "questoes_count": 99,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Psiquiatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 99,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hepatite B",
+    "questoes_count": 98,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 98,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença Celíaca",
+    "questoes_count": 94,
+    "areas": [
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 94,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Trombose Venosa Profunda",
+    "questoes_count": 94,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Ortopedia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 94,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Enxaqueca",
+    "questoes_count": 93,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 93,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Sífilis",
+    "questoes_count": 93,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pediatria",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 93,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Delirium",
+    "questoes_count": 91,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 91,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Pneumotórax",
+    "questoes_count": 90,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Ortopedia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 90,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Eclâmpsia",
+    "questoes_count": 89,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 89,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença Renal Crónica",
+    "questoes_count": 88,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pediatria",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 88,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Rubéola",
+    "questoes_count": 88,
+    "areas": [
+      "Dermatologia",
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 88,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome Nefrótica",
+    "questoes_count": 87,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 87,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Choque Cardiogénico",
+    "questoes_count": 87,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Ortopedia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 87,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Pré-Eclâmpsia",
+    "questoes_count": 85,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 85,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença de Crohn",
+    "questoes_count": 85,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Ortopedia",
+      "Pediatria",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 85,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hipertensão Portal",
+    "questoes_count": 85,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 85,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Bronquiectasia",
+    "questoes_count": 81,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 81,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Colite Ulcerosa",
+    "questoes_count": 81,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Ortopedia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 81,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Toxoplasmose",
+    "questoes_count": 81,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 81,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Sinusite",
+    "questoes_count": 80,
+    "areas": [
+      "Dermatologia",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 80,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Encefalite",
+    "questoes_count": 79,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 79,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hepatite C",
+    "questoes_count": 79,
+    "areas": [
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Oftalmologia",
+      "Pediatria",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 79,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Pancreatite Aguda",
+    "questoes_count": 78,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Nefrologia",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 78,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Guillain-Barré",
+    "questoes_count": 78,
+    "areas": [
+      "Endocrinologia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 78,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Úlcera Péptica",
+    "questoes_count": 76,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Ortopedia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 76,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Embolia Pulmonar",
+    "questoes_count": 75,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Oftalmologia",
+      "Ortopedia",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 75,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença Inflamatória Intestinal",
+    "questoes_count": 75,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Ortopedia",
+      "Pediatria",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 75,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hiperparatiroidismo",
+    "questoes_count": 75,
+    "areas": [
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pediatria",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 75,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Perturbação Bipolar",
+    "questoes_count": 74,
+    "areas": [
+      "Endocrinologia",
+      "Ginecologia e Obstetrícia",
+      "Neurologia e Neurocirurgia",
+      "Psiquiatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 74,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Pneumococo",
+    "questoes_count": 73,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 73,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hepatite A",
+    "questoes_count": 72,
+    "areas": [
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 72,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Perturbação de Ansiedade Generalizada",
+    "questoes_count": 70,
+    "areas": [
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 70,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome Coronária Aguda",
+    "questoes_count": 70,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Ortopedia",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 70,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Perturbação Depressiva Major",
+    "questoes_count": 69,
+    "areas": [
+      "Endocrinologia",
+      "Ginecologia e Obstetrícia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 69,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Infertilidade",
+    "questoes_count": 69,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 69,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Neuropatia Periférica",
+    "questoes_count": 68,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 68,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Amigdalite",
+    "questoes_count": 68,
+    "areas": [
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 68,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Estenose Aórtica",
+    "questoes_count": 68,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 68,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hiperplasia Benigna da Próstata",
+    "questoes_count": 67,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 67,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hipertensão Pulmonar",
+    "questoes_count": 67,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Nefrologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 67,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Perturbação de Pânico",
+    "questoes_count": 66,
+    "areas": [
+      "Endocrinologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 66,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Pericardite",
+    "questoes_count": 65,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Oftalmologia",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 65,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Atelectasia",
+    "questoes_count": 65,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 65,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Varicela",
+    "questoes_count": 64,
+    "areas": [
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 64,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hidrocefalia",
+    "questoes_count": 63,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 63,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Meningite Bacteriana",
+    "questoes_count": 62,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 62,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Haemophilus influenzae",
+    "questoes_count": 62,
+    "areas": [
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 62,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Choque Hemorrágico",
+    "questoes_count": 61,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Ortopedia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 61,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Cushing",
+    "questoes_count": 61,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 61,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Tamponamento Cardíaco",
+    "questoes_count": 59,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Nefrologia",
+      "Ortopedia",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 59,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hemorragia Digestiva Alta",
+    "questoes_count": 58,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Ortopedia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 58,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Esclerose Múltipla",
+    "questoes_count": 57,
+    "areas": [
+      "Dermatologia",
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 57,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Sarampo",
+    "questoes_count": 57,
+    "areas": [
+      "Dermatologia",
+      "Endocrinologia",
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 57,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Necrose Tubular Aguda",
+    "questoes_count": 57,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Nefrologia",
+      "Pediatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 57,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Mieloma Múltiplo",
+    "questoes_count": 56,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Ortopedia",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 56,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Epilepsia",
+    "questoes_count": 54,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 54,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Coledocolitíase",
+    "questoes_count": 54,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 54,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Diabetes Gestacional",
+    "questoes_count": 54,
+    "areas": [
+      "Endocrinologia",
+      "Ginecologia e Obstetrícia",
+      "Nefrologia",
+      "Oftalmologia",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 54,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Bronquiolite",
+    "questoes_count": 52,
+    "areas": [
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 52,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Litíase Renal",
+    "questoes_count": 52,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Nefrologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 52,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Miastenia Gravis",
+    "questoes_count": 51,
+    "areas": [
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 51,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Feocromocitoma",
+    "questoes_count": 51,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 51,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hemorragia Subaracnoideia",
+    "questoes_count": 51,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 51,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome Nefrítica",
+    "questoes_count": 50,
+    "areas": [
+      "Nefrologia",
+      "Pediatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 50,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome Metabólica",
+    "questoes_count": 49,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Nefrologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 49,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença de Parkinson",
+    "questoes_count": 47,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Psiquiatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 47,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Fibrilhação Ventricular",
+    "questoes_count": 47,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Nefrologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 47,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Tuberculose Pulmonar",
+    "questoes_count": 46,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 46,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Linfoma de Hodgkin",
+    "questoes_count": 46,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Ortopedia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 46,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Gastrite",
+    "questoes_count": 45,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 45,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Colecistite Aguda",
+    "questoes_count": 45,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 45,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Oclusão Intestinal",
+    "questoes_count": 44,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Pediatria",
+      "Psiquiatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 44,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Diverticulite",
+    "questoes_count": 44,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Pediatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 44,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Isquemia Mesentérica",
+    "questoes_count": 44,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 44,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Anemia Hemolítica Autoimune",
+    "questoes_count": 44,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 44,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Cor Pulmonale",
+    "questoes_count": 44,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 44,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Insuficiência Hepática",
+    "questoes_count": 44,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 44,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Anemia Megaloblástica",
+    "questoes_count": 43,
+    "areas": [
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 43,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Gravidez Ectópica",
+    "questoes_count": 43,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 43,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Diabetes Mellitus Tipo 1",
+    "questoes_count": 43,
+    "areas": [
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 43,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença Arterial Periférica",
+    "questoes_count": 43,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 43,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Apendicite Aguda",
+    "questoes_count": 42,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Ortopedia",
+      "Pediatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 42,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Perturbação Obsessivo-Compulsiva",
+    "questoes_count": 42,
+    "areas": [
+      "Dermatologia",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 42,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Cetoacidose Diabética",
+    "questoes_count": 41,
+    "areas": [
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 41,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Endometriose",
+    "questoes_count": 41,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Pediatria",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 41,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hiperaldosteronismo",
+    "questoes_count": 40,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 40,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Insuficiência Pancreática",
+    "questoes_count": 40,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 40,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Nefrite Intersticial",
+    "questoes_count": 40,
+    "areas": [
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 40,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Colangite Aguda",
+    "questoes_count": 39,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Infecciologia e Microbiologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 39,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Otite Média Aguda",
+    "questoes_count": 39,
+    "areas": [
+      "Dermatologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 39,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Estenose Mitral",
+    "questoes_count": 39,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 39,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Bloqueio AV",
+    "questoes_count": 38,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 38,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Talassemia",
+    "questoes_count": 38,
+    "areas": [
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 38,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Anemia de Doença Crónica",
+    "questoes_count": 37,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Oftalmologia",
+      "Pediatria",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 37,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Anorexia Nervosa",
+    "questoes_count": 37,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Ginecologia e Obstetrícia",
+      "Nefrologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 37,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Prolactinoma",
+    "questoes_count": 37,
+    "areas": [
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 37,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Fobia Social",
+    "questoes_count": 36,
+    "areas": [
+      "Neurologia e Neurocirurgia",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 36,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Perturbação do Sono",
+    "questoes_count": 36,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 36,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Demência Frontotemporal",
+    "questoes_count": 35,
+    "areas": [
+      "Neurologia e Neurocirurgia",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 35,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Sjögren",
+    "questoes_count": 35,
+    "areas": [
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 35,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Linfoma Não-Hodgkin",
+    "questoes_count": 35,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 35,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Turner",
+    "questoes_count": 34,
+    "areas": [
+      "Endocrinologia",
+      "Ginecologia e Obstetrícia",
+      "Pediatria",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 34,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Varizes Esofágicas",
+    "questoes_count": 34,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Infecciologia e Microbiologia",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 34,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Icterícia Neonatal",
+    "questoes_count": 34,
+    "areas": [
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 34,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Acidente Vascular Cerebral Isquémico",
+    "questoes_count": 34,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 34,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Espondilite Anquilosante",
+    "questoes_count": 34,
+    "areas": [
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Oftalmologia",
+      "Ortopedia",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 34,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Febre Reumática",
+    "questoes_count": 33,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 33,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Horner",
+    "questoes_count": 33,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 33,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Aneurisma da Aorta",
+    "questoes_count": 33,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pneumologia e Cirurgia Torácica",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 33,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hemorragia Digestiva Baixa",
+    "questoes_count": 33,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 33,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Taquicardia Ventricular",
+    "questoes_count": 33,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Infecciologia e Microbiologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 33,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Lynch",
+    "questoes_count": 33,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Neurologia e Neurocirurgia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 33,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hérnia Inguinal",
+    "questoes_count": 33,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Ortopedia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 33,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Drepanocitose",
+    "questoes_count": 33,
+    "areas": [
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Ortopedia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 33,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Carcinoma da Mama",
+    "questoes_count": 32,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 32,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Carcinoma da Próstata",
+    "questoes_count": 32,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 32,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Esófago de Barrett",
+    "questoes_count": 32,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 32,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Faringoamigdalite",
+    "questoes_count": 32,
+    "areas": [
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Otorrinolaringologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 32,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Sepsis",
+    "questoes_count": 31,
+    "areas": [
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Ortopedia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 31,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Tiroidite de Hashimoto",
+    "questoes_count": 31,
+    "areas": [
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 31,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Regurgitação Mitral",
+    "questoes_count": 31,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 31,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Miocardite",
+    "questoes_count": 30,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 30,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Esclerose Sistémica",
+    "questoes_count": 30,
+    "areas": [
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 30,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Placenta Prévia",
+    "questoes_count": 30,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 30,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Fibrose Pulmonar Idiopática",
+    "questoes_count": 30,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 30,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença de Kawasaki",
+    "questoes_count": 28,
+    "areas": [
+      "Dermatologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 28,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Artrite Reativa",
+    "questoes_count": 28,
+    "areas": [
+      "Dermatologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Oftalmologia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 28,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Carcinoma do Endométrio",
+    "questoes_count": 28,
+    "areas": [
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 28,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Colangite Esclerosante Primária",
+    "questoes_count": 28,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Infecciologia e Microbiologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 28,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Leucemia Linfocítica Crónica",
+    "questoes_count": 28,
+    "areas": [
+      "Hematologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 28,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Escarlatina",
+    "questoes_count": 27,
+    "areas": [
+      "Dermatologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 27,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Rotura Prematura de Membranas",
+    "questoes_count": 27,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 27,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Autismo",
+    "questoes_count": 27,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 27,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Carcinoma de Células Renais",
+    "questoes_count": 27,
+    "areas": [
+      "Endocrinologia",
+      "Hematologia",
+      "Nefrologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 27,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Malária",
+    "questoes_count": 27,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 27,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Insuficiência Suprarrenal",
+    "questoes_count": 27,
+    "areas": [
+      "Endocrinologia",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 27,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Bloqueio de Ramo",
+    "questoes_count": 27,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 27,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Aplasia Medular",
+    "questoes_count": 27,
+    "areas": [
+      "Hematologia",
+      "Nefrologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 27,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Pseudogota",
+    "questoes_count": 26,
+    "areas": [
+      "Hematologia",
+      "Nefrologia",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 26,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hepatite Autoimune",
+    "questoes_count": 26,
+    "areas": [
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 26,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Encefalopatia Hepática",
+    "questoes_count": 26,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 26,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Arterite de Células Gigantes",
+    "questoes_count": 25,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 25,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome Mielodisplásica",
+    "questoes_count": 25,
+    "areas": [
+      "Hematologia",
+      "Nefrologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 25,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Exantema Súbito",
+    "questoes_count": 25,
+    "areas": [
+      "Dermatologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 25,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hemofilia",
+    "questoes_count": 25,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 25,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença de von Willebrand",
+    "questoes_count": 25,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Otorrinolaringologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 25,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Choque Anafilático",
+    "questoes_count": 25,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Ortopedia",
+      "Pediatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 25,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Leucemia Linfoblástica Aguda",
+    "questoes_count": 25,
+    "areas": [
+      "Endocrinologia",
+      "Hematologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 25,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Tricomoníase",
+    "questoes_count": 24,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Nefrologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 24,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Pancreatite Crónica",
+    "questoes_count": 24,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 24,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Dermatomiosite",
+    "questoes_count": 24,
+    "areas": [
+      "Dermatologia",
+      "Endocrinologia",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 24,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Angina Instável",
+    "questoes_count": 24,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Ortopedia",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 24,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Angina de Peito",
+    "questoes_count": 24,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 24,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Polimiosite",
+    "questoes_count": 24,
+    "areas": [
+      "Dermatologia",
+      "Endocrinologia",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Ortopedia",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 24,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hipoparatiroidismo",
+    "questoes_count": 23,
+    "areas": [
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Nefrologia",
+      "Otorrinolaringologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 23,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Esferocitose Hereditária",
+    "questoes_count": 23,
+    "areas": [
+      "Dermatologia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 23,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Mesotelioma",
+    "questoes_count": 23,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Otorrinolaringologia",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 23,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Défice de G6PD",
+    "questoes_count": 23,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Pediatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 23,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Raquitismo",
+    "questoes_count": 23,
+    "areas": [
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Pediatria",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 23,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Esclerose Lateral Amiotrófica",
+    "questoes_count": 22,
+    "areas": [
+      "Neurologia e Neurocirurgia",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 22,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Endocardite Infecciosa",
+    "questoes_count": 22,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 22,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença de Paget",
+    "questoes_count": 22,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 22,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença Exantemática",
+    "questoes_count": 22,
+    "areas": [
+      "Dermatologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 22,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Coriocarcinoma",
+    "questoes_count": 22,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 22,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Polimialgia Reumática",
+    "questoes_count": 21,
+    "areas": [
+      "Endocrinologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 21,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença de Addison",
+    "questoes_count": 21,
+    "areas": [
+      "Endocrinologia",
+      "Hematologia",
+      "Nefrologia",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 21,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Artrite Gotosa",
+    "questoes_count": 21,
+    "areas": [
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Reumatologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 21,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença de Lyme",
+    "questoes_count": 21,
+    "areas": [
+      "Dermatologia",
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 21,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Policitemia Vera",
+    "questoes_count": 21,
+    "areas": [
+      "Hematologia",
+      "Nefrologia",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 21,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Poliarterite Nodosa",
+    "questoes_count": 21,
+    "areas": [
+      "Dermatologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia",
+      "Otorrinolaringologia",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 21,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença de Hirschsprung",
+    "questoes_count": 20,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Pediatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 20,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Leucemia Mieloide Crónica",
+    "questoes_count": 20,
+    "areas": [
+      "Hematologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 20,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Perturbação Esquizoafetiva",
+    "questoes_count": 19,
+    "areas": [
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 19,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Dissecção Aórtica",
+    "questoes_count": 19,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 19,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Herpes Genital",
+    "questoes_count": 19,
+    "areas": [
+      "Dermatologia",
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 19,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Mielofibrose",
+    "questoes_count": 19,
+    "areas": [
+      "Hematologia",
+      "Nefrologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 19,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Goodpasture",
+    "questoes_count": 19,
+    "areas": [
+      "Hematologia",
+      "Nefrologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 19,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Trombocitopenia Imune",
+    "questoes_count": 19,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Nefrologia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 19,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Crupe",
+    "questoes_count": 18,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 18,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Febre Amarela",
+    "questoes_count": 17,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 17,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Conn",
+    "questoes_count": 17,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 17,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Gilbert",
+    "questoes_count": 17,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 17,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Dificuldade Respiratória Aguda",
+    "questoes_count": 17,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Infecciologia e Microbiologia",
+      "Ortopedia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 17,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Artrite Psoriática",
+    "questoes_count": 16,
+    "areas": [
+      "Dermatologia",
+      "Endocrinologia",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 16,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome do Ovário Poliquístico",
+    "questoes_count": 16,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 16,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hipopituitarismo",
+    "questoes_count": 15,
+    "areas": [
+      "Endocrinologia",
+      "Ginecologia e Obstetrícia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 15,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Vasculite ANCA",
+    "questoes_count": 15,
+    "areas": [
+      "Hematologia",
+      "Nefrologia",
+      "Oftalmologia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 15,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Descolamento Prematuro de Placenta",
+    "questoes_count": 15,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 15,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Gonorreia",
+    "questoes_count": 14,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Pediatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 14,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Lambert-Eaton",
+    "questoes_count": 14,
+    "areas": [
+      "Dermatologia",
+      "Neurologia e Neurocirurgia",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 14,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Enterocolite Necrosante",
+    "questoes_count": 14,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 14,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Cefaleia em Salvas",
+    "questoes_count": 14,
+    "areas": [
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 14,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Budd-Chiari",
+    "questoes_count": 14,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 14,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome Neuroléptica Maligna",
+    "questoes_count": 14,
+    "areas": [
+      "Neurologia e Neurocirurgia",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 14,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Asfixia Perinatal",
+    "questoes_count": 13,
+    "areas": [
+      "Endocrinologia",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 13,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Febre Tifoide",
+    "questoes_count": 13,
+    "areas": [
+      "Endocrinologia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 13,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Trombocitemia Essencial",
+    "questoes_count": 13,
+    "areas": [
+      "Hematologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 13,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Mioma Uterino",
+    "questoes_count": 13,
+    "areas": [
+      "Ginecologia e Obstetrícia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 13,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hipoglicemia Neonatal",
+    "questoes_count": 13,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 13,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hepatite E",
+    "questoes_count": 12,
+    "areas": [
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 12,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Regurgitação Aórtica",
+    "questoes_count": 12,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Infecciologia e Microbiologia",
+      "Oftalmologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 12,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hepatite D",
+    "questoes_count": 12,
+    "areas": [
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Infecciologia e Microbiologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 12,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Peutz-Jeghers",
+    "questoes_count": 12,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Neurologia e Neurocirurgia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 12,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Dificuldade Respiratória Aguda",
+    "questoes_count": 12,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Infecciologia e Microbiologia",
+      "Ortopedia",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 12,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome Hemolítico-Urémico",
+    "questoes_count": 12,
+    "areas": [
+      "Hematologia",
+      "Nefrologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 12,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Zollinger-Ellison",
+    "questoes_count": 11,
+    "areas": [
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Neurologia e Neurocirurgia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 11,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Korsakoff",
+    "questoes_count": 11,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 11,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Reye",
+    "questoes_count": 11,
+    "areas": [
+      "Dermatologia",
+      "Infecciologia e Microbiologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 11,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Alport",
+    "questoes_count": 11,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Hematologia",
+      "Nefrologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 11,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Leishmaniose",
+    "questoes_count": 11,
+    "areas": [
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 11,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Ameaça de Aborto",
+    "questoes_count": 11,
+    "areas": [
+      "Ginecologia e Obstetrícia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 11,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome Serotoninérgica",
+    "questoes_count": 11,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 11,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Bulimia Nervosa",
+    "questoes_count": 10,
+    "areas": [
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 10,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Laringotraqueobronquite",
+    "questoes_count": 10,
+    "areas": [
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 10,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Flutter Auricular",
+    "questoes_count": 10,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Nefrologia",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 10,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Dependência de Álcool",
+    "questoes_count": 10,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Neurologia e Neurocirurgia",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 10,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Esofagite de Refluxo",
+    "questoes_count": 10,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Neurologia e Neurocirurgia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 10,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Mola Hidatiforme",
+    "questoes_count": 10,
+    "areas": [
+      "Ginecologia e Obstetrícia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 10,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Taquicardia Supraventricular",
+    "questoes_count": 10,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 10,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Fanconi",
+    "questoes_count": 10,
+    "areas": [
+      "Nefrologia",
+      "Pediatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 10,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Tiroidite de De Quervain",
+    "questoes_count": 10,
+    "areas": [
+      "Endocrinologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 10,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Brucelose",
+    "questoes_count": 10,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 10,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hipertensão na Gravidez",
+    "questoes_count": 10,
+    "areas": [
+      "Ginecologia e Obstetrícia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 10,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Boerhaave",
+    "questoes_count": 9,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Gastroenterologia e Cirurgia Geral",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 9,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Cirrose Biliar Primária",
+    "questoes_count": 9,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Infecciologia e Microbiologia",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 9,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Dengue",
+    "questoes_count": 9,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 9,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Wallenberg",
+    "questoes_count": 9,
+    "areas": [
+      "Neurologia e Neurocirurgia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 9,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Crigler-Najjar",
+    "questoes_count": 9,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 9,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Regurgitação Tricúspide",
+    "questoes_count": 9,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia",
+      "Infecciologia e Microbiologia",
+      "Oftalmologia",
+      "Pneumologia e Cirurgia Torácica",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 9,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome Carcinoide",
+    "questoes_count": 9,
+    "areas": [
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 9,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Acromegalia",
+    "questoes_count": 9,
+    "areas": [
+      "Endocrinologia",
+      "Ginecologia e Obstetrícia",
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 9,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Fibrose Cística",
+    "questoes_count": 9,
+    "areas": [
+      "Endocrinologia",
+      "Infecciologia e Microbiologia",
+      "Otorrinolaringologia",
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 9,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença de Huntington",
+    "questoes_count": 9,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Neurologia e Neurocirurgia",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 9,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Brugada",
+    "questoes_count": 8,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 8,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Osteoporose Pós-Menopáusica",
+    "questoes_count": 8,
+    "areas": [
+      "Endocrinologia",
+      "Ginecologia e Obstetrícia",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 8,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Wernicke",
+    "questoes_count": 8,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 8,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Bartter",
+    "questoes_count": 8,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Nefrologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 8,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Mononucleose Infecciosa",
+    "questoes_count": 8,
+    "areas": [
+      "Endocrinologia",
+      "Hematologia",
+      "Infecciologia e Microbiologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 8,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Displasia Broncopulmonar",
+    "questoes_count": 8,
+    "areas": [
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 8,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Rickettsia",
+    "questoes_count": 7,
+    "areas": [
+      "Dermatologia",
+      "Ginecologia e Obstetrícia",
+      "Infecciologia e Microbiologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 7,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Down",
+    "questoes_count": 7,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 7,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Leptospirose",
+    "questoes_count": 7,
+    "areas": [
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 7,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Trabalho de Parto Prematuro",
+    "questoes_count": 7,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 7,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Dumping",
+    "questoes_count": 7,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 7,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Rotor",
+    "questoes_count": 7,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 7,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Mallory-Weiss",
+    "questoes_count": 7,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 7,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Distrofia Muscular de Duchenne",
+    "questoes_count": 7,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 7,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença de Legg-Calvé-Perthes",
+    "questoes_count": 7,
+    "areas": [
+      "Ortopedia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 7,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Klinefelter",
+    "questoes_count": 6,
+    "areas": [
+      "Pediatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 6,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Prader-Willi",
+    "questoes_count": 6,
+    "areas": [
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 6,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Li-Fraumeni",
+    "questoes_count": 6,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 6,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Dubin-Johnson",
+    "questoes_count": 6,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 6,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Sarcoidose Pulmonar",
+    "questoes_count": 6,
+    "areas": [
+      "Endocrinologia",
+      "Neurologia e Neurocirurgia",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 6,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Wernicke-Korsakoff",
+    "questoes_count": 6,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 6,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Hemorragia Intracerebral",
+    "questoes_count": 6,
+    "areas": [
+      "Neurologia e Neurocirurgia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 6,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de HELLP",
+    "questoes_count": 6,
+    "areas": [
+      "Ginecologia e Obstetrícia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 6,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Adaptação Neonatal",
+    "questoes_count": 6,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 6,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Leucemia Mieloblástica Aguda",
+    "questoes_count": 6,
+    "areas": [
+      "Dermatologia",
+      "Hematologia",
+      "Nefrologia",
+      "Pediatria",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 6,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Carcinoma Broncogénico",
+    "questoes_count": 5,
+    "areas": [
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Estado Hiperosmolar Hiperglicémico",
+    "questoes_count": 5,
+    "areas": [
+      "Endocrinologia",
+      "Nefrologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Adenocarcinoma Pancreático",
+    "questoes_count": 5,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Osteomalacia",
+    "questoes_count": 5,
+    "areas": [
+      "Dermatologia",
+      "Endocrinologia",
+      "Gastroenterologia e Cirurgia Geral",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Carcinoma da Bexiga",
+    "questoes_count": 5,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença Hemolítica do Recém-Nascido",
+    "questoes_count": 5,
+    "areas": [
+      "Hematologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Meningite Viral",
+    "questoes_count": 5,
+    "areas": [
+      "Infecciologia e Microbiologia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Meningococcemia",
+    "questoes_count": 5,
+    "areas": [
+      "Dermatologia",
+      "Hematologia",
+      "Otorrinolaringologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Volvo Intestinal",
+    "questoes_count": 5,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Churg-Strauss",
+    "questoes_count": 5,
+    "areas": [
+      "Otorrinolaringologia",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de QT Longo",
+    "questoes_count": 5,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Pediatria",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Capgras",
+    "questoes_count": 5,
+    "areas": [
+      "Neurologia e Neurocirurgia",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença de Buerger",
+    "questoes_count": 5,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Dermatologia",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Ataxia de Friedreich",
+    "questoes_count": 5,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Neurologia e Neurocirurgia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Granulomatose com Poliangiite",
+    "questoes_count": 5,
+    "areas": [
+      "Dermatologia",
+      "Infecciologia e Microbiologia",
+      "Nefrologia",
+      "Pneumologia e Cirurgia Torácica",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Pneumonia Neonatal",
+    "questoes_count": 5,
+    "areas": [
+      "Pediatria",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 5,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença de Still",
+    "questoes_count": 4,
+    "areas": [
+      "Ortopedia",
+      "Pediatria",
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 4,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Perturbação de Personalidade Borderline",
+    "questoes_count": 4,
+    "areas": [
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 4,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Lemierre",
+    "questoes_count": 4,
+    "areas": [
+      "Hematologia",
+      "Nefrologia",
+      "Otorrinolaringologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 4,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Demência de Lewy",
+    "questoes_count": 4,
+    "areas": [
+      "Neurologia e Neurocirurgia",
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 4,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Doença de Fabry",
+    "questoes_count": 4,
+    "areas": [
+      "Hematologia",
+      "Nefrologia",
+      "Neurologia e Neurocirurgia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 4,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Cowden",
+    "questoes_count": 4,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 4,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Liddle",
+    "questoes_count": 4,
+    "areas": [
+      "Nefrologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 4,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Gitelman",
+    "questoes_count": 4,
+    "areas": [
+      "Nefrologia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 4,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Estenose Tricúspide",
+    "questoes_count": 4,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Endocrinologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 4,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Felty",
+    "questoes_count": 4,
+    "areas": [
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 4,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Weber",
+    "questoes_count": 4,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Neurologia e Neurocirurgia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 4,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Miosite por Corpos de Inclusão",
+    "questoes_count": 4,
+    "areas": [
+      "Dermatologia",
+      "Neurologia e Neurocirurgia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 4,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Noonan",
+    "questoes_count": 3,
+    "areas": [
+      "Ginecologia e Obstetrícia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 3,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Trombose do Seio Venoso",
+    "questoes_count": 3,
+    "areas": [
+      "Hematologia",
+      "Neurologia e Neurocirurgia",
+      "Otorrinolaringologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 3,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Status Epilepticus",
+    "questoes_count": 3,
+    "areas": [
+      "Neurologia e Neurocirurgia",
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 3,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Eisenmenger",
+    "questoes_count": 3,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 3,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Alagille",
+    "questoes_count": 3,
+    "areas": [
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 3,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Beckwith-Wiedemann",
+    "questoes_count": 3,
+    "areas": [
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 3,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Caplan",
+    "questoes_count": 3,
+    "areas": [
+      "Infecciologia e Microbiologia",
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 3,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Carcinoma do Colo do Útero",
+    "questoes_count": 3,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia",
+      "Hematologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 3,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Millard-Gubler",
+    "questoes_count": 3,
+    "areas": [
+      "Neurologia e Neurocirurgia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 3,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Parinaud",
+    "questoes_count": 2,
+    "areas": [
+      "Neurologia e Neurocirurgia",
+      "Oftalmologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 2,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Neuromielite Óptica",
+    "questoes_count": 2,
+    "areas": [
+      "Neurologia e Neurocirurgia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 2,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Insuficiência Hipofisária",
+    "questoes_count": 2,
+    "areas": [
+      "Endocrinologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 2,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Takotsubo",
+    "questoes_count": 2,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 2,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Meigs",
+    "questoes_count": 2,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral",
+      "Ginecologia e Obstetrícia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 2,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Brown-Séquard",
+    "questoes_count": 2,
+    "areas": [
+      "Neurologia e Neurocirurgia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 2,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Sepsis Neonatal",
+    "questoes_count": 1,
+    "areas": [
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Raynaud",
+    "questoes_count": 1,
+    "areas": [
+      "Reumatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Angelman",
+    "questoes_count": 1,
+    "areas": [
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Kawasaki",
+    "questoes_count": 1,
+    "areas": [
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de DiGeorge",
+    "questoes_count": 1,
+    "areas": [
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Wiskott-Aldrich",
+    "questoes_count": 1,
+    "areas": [
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Sheehan",
+    "questoes_count": 1,
+    "areas": [
+      "Ginecologia e Obstetrícia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Williams",
+    "questoes_count": 1,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Wolf-Parkinson-White",
+    "questoes_count": 1,
+    "areas": [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "HIV/SIDA",
+    "questoes_count": 1,
+    "areas": [
+      "Gastroenterologia e Cirurgia Geral"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Kleine-Levin",
+    "questoes_count": 1,
+    "areas": [
+      "Neurologia e Neurocirurgia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Carcinoma do Ovário",
+    "questoes_count": 1,
+    "areas": [
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Tourette",
+    "questoes_count": 1,
+    "areas": [
+      "Psiquiatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Romano-Ward",
+    "questoes_count": 1,
+    "areas": [
+      "Pediatria"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Carcinoma do Testículo",
+    "questoes_count": 1,
+    "areas": [
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Löffler",
+    "questoes_count": 1,
+    "areas": [
+      "Pneumologia e Cirurgia Torácica"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Síndrome de Von Hippel-Lindau",
+    "questoes_count": 1,
+    "areas": [
+      "Urologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Carcinoma da Tiróide",
+    "questoes_count": 1,
+    "areas": [
+      "Neurologia e Neurocirurgia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Neuralgia do Trigémio",
+    "questoes_count": 1,
+    "areas": [
+      "Neurologia e Neurocirurgia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  },
+  {
+    "disease": "Roseola Infantum",
+    "questoes_count": 1,
+    "areas": [
+      "Dermatologia"
+    ],
+    "dificuldades": {
+      "fácil": 0,
+      "média": 1,
+      "difícil": 0
+    }
+  }
+]

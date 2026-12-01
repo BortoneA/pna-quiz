@@ -1,0 +1,5061 @@
+{
+  "shard": 5,
+  "range": "4000..5072",
+  "totalAudited": 1073,
+  "cleanCount": 735,
+  "cleanPercentage": "68.50%",
+  "issuesCount": 338,
+  "issueTypeCounts": {
+    "SPELLING_ERROR": 354,
+    "DUPLICATE_WORD": 28,
+    "SPACE_BEFORE_PUNCTUATION": 12,
+    "UNBALANCED_PARENS": 2,
+    "ABRUPT_ENDING": 9
+  },
+  "flaggedQuestions": [
+    {
+      "index": 4001,
+      "id": "SIM2023-23-051",
+      "length": 952,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4002,
+      "id": "SIM2023-23-052",
+      "length": 898,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4009,
+      "id": "SIM2023-23-059",
+      "length": 1663,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4010,
+      "id": "SIM2023-23-060",
+      "length": 1396,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4012,
+      "id": "SIM2023-23-062",
+      "length": 1078,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4013,
+      "id": "SIM2023-23-063",
+      "length": 917,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4017,
+      "id": "SIM2023-23-067",
+      "length": 1134,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4018,
+      "id": "SIM2023-23-068",
+      "length": 1567,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4019,
+      "id": "SIM2023-23-069",
+      "length": 951,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4020,
+      "id": "SIM2023-23-070",
+      "length": 1226,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4021,
+      "id": "SIM2023-23-071",
+      "length": 1221,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4025,
+      "id": "SIM2023-23-075",
+      "length": 1452,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4030,
+      "id": "SIM2023-23-080",
+      "length": 1356,
+      "isClean": false,
+      "issuesCount": 3,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"a a\"",
+          "snippet": "raço esquerdo. Começa a gritar a dizer “Ago"
+        },
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"a a\"",
+          "snippet": "ue o assistem. Começa a suspeitar que possa"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4032,
+      "id": "SIM2023-23-082",
+      "length": 889,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4040,
+      "id": "SIM2023-23-090",
+      "length": 890,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4041,
+      "id": "SIM2023-23-091",
+      "length": 1156,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"da da\"",
+          "snippet": "r, distalmente à saída da artéria cólica médi"
+        }
+      ]
+    },
+    {
+      "index": 4042,
+      "id": "SIM2023-23-092",
+      "length": 1029,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4045,
+      "id": "SIM2023-23-095",
+      "length": 840,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4049,
+      "id": "SIM2023-23-099",
+      "length": 953,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"na na\"",
+          "snippet": "sentava 3.6 g/proteína na urina em 24h. O méd"
+        }
+      ]
+    },
+    {
+      "index": 4055,
+      "id": "SIM2023-23-105",
+      "length": 1105,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4060,
+      "id": "SIM2023-23-110",
+      "length": 830,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4061,
+      "id": "SIM2023-23-111",
+      "length": 1005,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4064,
+      "id": "SIM2023-23-114",
+      "length": 738,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4070,
+      "id": "SIM2023-23-120",
+      "length": 405,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4072,
+      "id": "SIM2023-23-122",
+      "length": 1085,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4073,
+      "id": "SIM2023-23-123",
+      "length": 1172,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4074,
+      "id": "SIM2023-23-124",
+      "length": 826,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": "apendicectomia. A mãe e o avô paterno foram"
+        }
+      ]
+    },
+    {
+      "index": 4078,
+      "id": "SIM2023-23-128",
+      "length": 1079,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4079,
+      "id": "SIM2023-23-129",
+      "length": 1117,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4080,
+      "id": "SIM2023-23-130",
+      "length": 934,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4081,
+      "id": "SIM2023-23-131",
+      "length": 1128,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": "a presença da sua mãe e pede para que a mes"
+        }
+      ]
+    },
+    {
+      "index": 4082,
+      "id": "SIM2023-23-132",
+      "length": 1159,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4083,
+      "id": "SIM2023-23-133",
+      "length": 734,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4084,
+      "id": "SIM2023-23-134",
+      "length": 1057,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4090,
+      "id": "SIM2023-23-140",
+      "length": 1085,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4091,
+      "id": "SIM2023-23-141",
+      "length": 988,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4092,
+      "id": "SIM2023-23-142",
+      "length": 932,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4093,
+      "id": "SIM2023-23-143",
+      "length": 921,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4098,
+      "id": "SIM2023-23-148",
+      "length": 865,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"o o\"",
+          "snippet": "anos. À sua avaliação o paciente mantém-se "
+        }
+      ]
+    },
+    {
+      "index": 4101,
+      "id": "SIM2023-24-001",
+      "length": 998,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4111,
+      "id": "SIM2023-24-011",
+      "length": 2061,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"clínico\" (encontrado: \"clinico\")",
+          "correct": "clínico"
+        }
+      ]
+    },
+    {
+      "index": 4115,
+      "id": "SIM2023-24-015",
+      "length": 1463,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4122,
+      "id": "SIM2023-24-022",
+      "length": 939,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4124,
+      "id": "SIM2023-24-024",
+      "length": 570,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4129,
+      "id": "SIM2023-24-029",
+      "length": 1588,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4132,
+      "id": "SIM2023-24-032",
+      "length": 1141,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4138,
+      "id": "SIM2023-24-038",
+      "length": 786,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4139,
+      "id": "SIM2023-24-039",
+      "length": 1193,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4140,
+      "id": "SIM2023-24-040",
+      "length": 1380,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4142,
+      "id": "SIM2023-24-042",
+      "length": 970,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4146,
+      "id": "SIM2023-24-047",
+      "length": 660,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4153,
+      "id": "SIM2023-24-054",
+      "length": 917,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4155,
+      "id": "SIM2023-24-056",
+      "length": 1037,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4158,
+      "id": "SIM2023-24-059",
+      "length": 1422,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPACE_BEFORE_PUNCTUATION",
+          "desc": "Espaço antes de pontuação (ex: \"palavra ,\")"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia cardiopatia (encontrado: \"cardiopatia\")",
+          "correct": "cardiopatia"
+        }
+      ]
+    },
+    {
+      "index": 4166,
+      "id": "SIM2023-24-067",
+      "length": 1382,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4171,
+      "id": "SIM2023-24-072",
+      "length": 1661,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4177,
+      "id": "SIM2023-24-078",
+      "length": 858,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4178,
+      "id": "SIM2023-24-079",
+      "length": 920,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPACE_BEFORE_PUNCTUATION",
+          "desc": "Espaço antes de pontuação (ex: \"palavra ,\")"
+        }
+      ]
+    },
+    {
+      "index": 4181,
+      "id": "SIM2023-24-082",
+      "length": 777,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4183,
+      "id": "SIM2023-24-084",
+      "length": 753,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPACE_BEFORE_PUNCTUATION",
+          "desc": "Espaço antes de pontuação (ex: \"palavra ,\")"
+        }
+      ]
+    },
+    {
+      "index": 4186,
+      "id": "SIM2023-24-087",
+      "length": 1000,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4187,
+      "id": "SIM2023-24-088",
+      "length": 1765,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPACE_BEFORE_PUNCTUATION",
+          "desc": "Espaço antes de pontuação (ex: \"palavra ,\")"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4190,
+      "id": "SIM2023-24-091",
+      "length": 638,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4196,
+      "id": "SIM2023-24-097",
+      "length": 1433,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4200,
+      "id": "SIM2023-24-101",
+      "length": 851,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4213,
+      "id": "SIM2023-24-114",
+      "length": 954,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPACE_BEFORE_PUNCTUATION",
+          "desc": "Espaço antes de pontuação (ex: \"palavra ,\")"
+        }
+      ]
+    },
+    {
+      "index": 4217,
+      "id": "SIM2023-24-118",
+      "length": 1308,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4221,
+      "id": "SIM2023-24-122",
+      "length": 666,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"diagnóstica\" (encontrado: \"diagnostica\")",
+          "correct": "diagnóstica"
+        }
+      ]
+    },
+    {
+      "index": 4224,
+      "id": "SIM2023-24-125",
+      "length": 1271,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4225,
+      "id": "SIM2023-24-126",
+      "length": 1611,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4237,
+      "id": "SIM2023-24-138",
+      "length": 761,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4250,
+      "id": "SIM2023-25-001",
+      "length": 1377,
+      "isClean": false,
+      "issuesCount": 3,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia cardiopatia (encontrado: \"cardiopatia\")",
+          "correct": "cardiopatia"
+        }
+      ]
+    },
+    {
+      "index": 4252,
+      "id": "SIM2023-25-003",
+      "length": 1004,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4253,
+      "id": "SIM2023-25-004",
+      "length": 1078,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4256,
+      "id": "SIM2023-25-007",
+      "length": 2195,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4258,
+      "id": "SIM2023-25-009",
+      "length": 877,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4259,
+      "id": "SIM2023-25-010",
+      "length": 1091,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4261,
+      "id": "SIM2023-25-012",
+      "length": 1440,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4263,
+      "id": "SIM2023-25-014",
+      "length": 855,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4264,
+      "id": "SIM2023-25-015",
+      "length": 817,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4269,
+      "id": "SIM2023-25-020",
+      "length": 846,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4270,
+      "id": "SIM2023-25-021",
+      "length": 980,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4271,
+      "id": "SIM2023-25-022",
+      "length": 1246,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4273,
+      "id": "SIM2023-25-024",
+      "length": 805,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4275,
+      "id": "SIM2023-25-026",
+      "length": 960,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4277,
+      "id": "SIM2023-25-028",
+      "length": 969,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": "ligna colorretal (mãe e dois irmãos). O exa"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4279,
+      "id": "SIM2023-25-030",
+      "length": 805,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4284,
+      "id": "SIM2023-25-035",
+      "length": 939,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4288,
+      "id": "SIM2023-25-039",
+      "length": 1032,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4289,
+      "id": "SIM2023-25-040",
+      "length": 1360,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4292,
+      "id": "SIM2023-25-043",
+      "length": 868,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4293,
+      "id": "SIM2023-25-044",
+      "length": 1004,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4298,
+      "id": "SIM2023-25-049",
+      "length": 886,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4301,
+      "id": "SIM2023-25-052",
+      "length": 932,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"se se\"",
+          "snippet": "e diz: «Quero saber se se pode excluir que eu"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4303,
+      "id": "SIM2023-25-054",
+      "length": 1199,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4304,
+      "id": "SIM2023-25-055",
+      "length": 750,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4307,
+      "id": "SIM2023-25-058",
+      "length": 1472,
+      "isClean": false,
+      "issuesCount": 3,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4308,
+      "id": "SIM2023-25-059",
+      "length": 768,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": "m complicações. A mãe e o recém-nascido tiv"
+        }
+      ]
+    },
+    {
+      "index": 4312,
+      "id": "SIM2023-25-063",
+      "length": 1094,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4313,
+      "id": "SIM2023-25-064",
+      "length": 1346,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia intramuscular (encontrado: \"intramuscular\")",
+          "correct": "intramuscular"
+        }
+      ]
+    },
+    {
+      "index": 4314,
+      "id": "SIM2023-25-065",
+      "length": 702,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4317,
+      "id": "SIM2023-25-068",
+      "length": 1131,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4318,
+      "id": "SIM2023-25-069",
+      "length": 758,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4319,
+      "id": "SIM2023-25-070",
+      "length": 481,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4321,
+      "id": "SIM2023-25-072",
+      "length": 1543,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4322,
+      "id": "SIM2023-25-073",
+      "length": 1007,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4327,
+      "id": "SIM2023-25-078",
+      "length": 700,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4328,
+      "id": "SIM2023-25-079",
+      "length": 1439,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4329,
+      "id": "SIM2023-25-080",
+      "length": 691,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4330,
+      "id": "SIM2023-25-081",
+      "length": 1301,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4332,
+      "id": "SIM2023-25-083",
+      "length": 965,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4335,
+      "id": "SIM2023-25-086",
+      "length": 748,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4337,
+      "id": "SIM2023-25-088",
+      "length": 1186,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4338,
+      "id": "SIM2023-25-089",
+      "length": 1136,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4339,
+      "id": "SIM2023-25-090",
+      "length": 1252,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4343,
+      "id": "SIM2023-25-094",
+      "length": 952,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4344,
+      "id": "SIM2023-25-095",
+      "length": 1173,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4345,
+      "id": "SIM2023-25-096",
+      "length": 1532,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4346,
+      "id": "SIM2023-25-097",
+      "length": 677,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4347,
+      "id": "SIM2023-25-098",
+      "length": 1320,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4350,
+      "id": "SIM2023-25-101",
+      "length": 889,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4351,
+      "id": "SIM2023-25-102",
+      "length": 1463,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4352,
+      "id": "SIM2023-25-103",
+      "length": 1040,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4356,
+      "id": "SIM2023-25-107",
+      "length": 1184,
+      "isClean": false,
+      "issuesCount": 3,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4358,
+      "id": "SIM2023-25-109",
+      "length": 1797,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4359,
+      "id": "SIM2023-25-110",
+      "length": 916,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4362,
+      "id": "SIM2023-25-113",
+      "length": 1014,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4364,
+      "id": "SIM2023-25-115",
+      "length": 946,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4365,
+      "id": "SIM2023-25-116",
+      "length": 627,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4366,
+      "id": "SIM2023-25-117",
+      "length": 1680,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4370,
+      "id": "SIM2023-25-121",
+      "length": 992,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4371,
+      "id": "SIM2023-25-122",
+      "length": 953,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4372,
+      "id": "SIM2023-25-123",
+      "length": 1261,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4373,
+      "id": "SIM2023-25-124",
+      "length": 1005,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4374,
+      "id": "SIM2023-25-125",
+      "length": 1015,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4375,
+      "id": "SIM2023-25-126",
+      "length": 1212,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4376,
+      "id": "SIM2023-25-127",
+      "length": 1074,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4377,
+      "id": "SIM2023-25-128",
+      "length": 968,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4378,
+      "id": "SIM2023-25-129",
+      "length": 2289,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4379,
+      "id": "SIM2023-25-130",
+      "length": 841,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4380,
+      "id": "SIM2023-25-131",
+      "length": 1160,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4384,
+      "id": "SIM2023-25-135",
+      "length": 987,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4385,
+      "id": "SIM2023-25-136",
+      "length": 1036,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4386,
+      "id": "SIM2023-25-137",
+      "length": 1375,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4388,
+      "id": "SIM2023-25-139",
+      "length": 949,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4391,
+      "id": "SIM2023-25-142",
+      "length": 1510,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4392,
+      "id": "SIM2023-25-143",
+      "length": 1377,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4396,
+      "id": "SIM2023-25-147",
+      "length": 874,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": " de morte súbita (mãe e tio). Os sinais vit"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4398,
+      "id": "SIM2023-25-149",
+      "length": 910,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4402,
+      "id": "SIM2023-26-003",
+      "length": 1496,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4404,
+      "id": "SIM2023-26-005",
+      "length": 885,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4408,
+      "id": "SIM2023-26-009",
+      "length": 1072,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPACE_BEFORE_PUNCTUATION",
+          "desc": "Espaço antes de pontuação (ex: \"palavra ,\")"
+        }
+      ]
+    },
+    {
+      "index": 4409,
+      "id": "SIM2023-26-010",
+      "length": 1154,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4411,
+      "id": "SIM2023-26-012",
+      "length": 1315,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4412,
+      "id": "SIM2023-26-013",
+      "length": 1069,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"Eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4428,
+      "id": "SIM2023-26-029",
+      "length": 776,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4429,
+      "id": "SIM2023-26-030",
+      "length": 1092,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4442,
+      "id": "SIM2023-26-043",
+      "length": 1158,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"o o\"",
+          "snippet": "l 10 mg. À observação o doente apresenta-se"
+        }
+      ]
+    },
+    {
+      "index": 4444,
+      "id": "SIM2023-26-045",
+      "length": 1262,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4445,
+      "id": "SIM2023-26-046",
+      "length": 890,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4448,
+      "id": "SIM2023-26-049",
+      "length": 1036,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4453,
+      "id": "SIM2023-26-054",
+      "length": 564,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4460,
+      "id": "SIM2023-26-061",
+      "length": 740,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4461,
+      "id": "SIM2023-26-062",
+      "length": 815,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4464,
+      "id": "SIM2023-26-065",
+      "length": 627,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4467,
+      "id": "SIM2023-26-068",
+      "length": 921,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4469,
+      "id": "SIM2023-26-070",
+      "length": 1191,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4470,
+      "id": "SIM2023-26-071",
+      "length": 834,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4478,
+      "id": "SIM2023-26-079",
+      "length": 991,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4479,
+      "id": "SIM2023-26-080",
+      "length": 570,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4482,
+      "id": "SIM2023-26-083",
+      "length": 1489,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4483,
+      "id": "SIM2023-26-084",
+      "length": 1414,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4484,
+      "id": "SIM2023-26-085",
+      "length": 874,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "UNBALANCED_PARENS",
+          "desc": "Parênteses desbalanceados (2 abertos vs 1 fechados)"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4486,
+      "id": "SIM2023-26-087",
+      "length": 1007,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4489,
+      "id": "SIM2023-26-090",
+      "length": 1320,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4492,
+      "id": "SIM2023-26-093",
+      "length": 1135,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4497,
+      "id": "SIM2023-26-098",
+      "length": 1004,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4509,
+      "id": "SIM2023-26-110",
+      "length": 1793,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4515,
+      "id": "SIM2023-26-116",
+      "length": 947,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4519,
+      "id": "SIM2023-26-120",
+      "length": 2096,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"clínico\" (encontrado: \"clinico\")",
+          "correct": "clínico"
+        }
+      ]
+    },
+    {
+      "index": 4521,
+      "id": "SIM2023-26-122",
+      "length": 796,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4524,
+      "id": "SIM2023-26-125",
+      "length": 1207,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4525,
+      "id": "SIM2023-26-126",
+      "length": 1443,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4527,
+      "id": "SIM2023-26-128",
+      "length": 1266,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4529,
+      "id": "SIM2023-26-130",
+      "length": 1016,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4531,
+      "id": "SIM2023-26-132",
+      "length": 774,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4539,
+      "id": "SIM2023-26-140",
+      "length": 796,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4547,
+      "id": "SIM2023-26-148",
+      "length": 1343,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4560,
+      "id": "SIM2023-27-011",
+      "length": 558,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"a a\"",
+          "snippet": "começar porque começa a ver umas luzes azui"
+        }
+      ]
+    },
+    {
+      "index": 4562,
+      "id": "SIM2023-27-013",
+      "length": 604,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4568,
+      "id": "SIM2023-27-019",
+      "length": 608,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4569,
+      "id": "SIM2023-27-020",
+      "length": 837,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4572,
+      "id": "SIM2023-27-023",
+      "length": 1209,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"Medica\")",
+          "correct": "médica"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia cardiopatia (encontrado: \"cardiopatia\")",
+          "correct": "cardiopatia"
+        }
+      ]
+    },
+    {
+      "index": 4573,
+      "id": "SIM2023-27-024",
+      "length": 398,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4576,
+      "id": "SIM2023-27-027",
+      "length": 945,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4579,
+      "id": "SIM2023-27-030",
+      "length": 433,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "ABRUPT_ENDING",
+          "desc": "Enunciado termina abruptamente sem pontuação conclusiva válida"
+        }
+      ]
+    },
+    {
+      "index": 4584,
+      "id": "SIM2023-27-035",
+      "length": 945,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "ABRUPT_ENDING",
+          "desc": "Enunciado termina abruptamente sem pontuação conclusiva válida"
+        }
+      ]
+    },
+    {
+      "index": 4585,
+      "id": "SIM2023-27-036",
+      "length": 569,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4598,
+      "id": "SIM2023-27-049",
+      "length": 735,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4600,
+      "id": "SIM2023-27-052",
+      "length": 734,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4602,
+      "id": "SIM2023-27-054",
+      "length": 490,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4603,
+      "id": "SIM2023-27-055",
+      "length": 440,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4605,
+      "id": "SIM2023-27-057",
+      "length": 1469,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4611,
+      "id": "SIM2023-27-063",
+      "length": 595,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4619,
+      "id": "SIM2023-27-071",
+      "length": 1281,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4624,
+      "id": "SIM2023-27-076",
+      "length": 1241,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4625,
+      "id": "SIM2023-27-077",
+      "length": 969,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4626,
+      "id": "SIM2023-27-078",
+      "length": 277,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "ABRUPT_ENDING",
+          "desc": "Enunciado termina abruptamente sem pontuação conclusiva válida"
+        }
+      ]
+    },
+    {
+      "index": 4627,
+      "id": "SIM2023-27-079",
+      "length": 935,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4631,
+      "id": "SIM2023-27-083",
+      "length": 1179,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4633,
+      "id": "SIM2023-27-085",
+      "length": 566,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4640,
+      "id": "SIM2023-27-092",
+      "length": 989,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "UNBALANCED_PARENS",
+          "desc": "Parênteses desbalanceados (1 abertos vs 2 fechados)"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"Medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4641,
+      "id": "SIM2023-27-093",
+      "length": 1079,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4645,
+      "id": "SIM2023-27-097",
+      "length": 511,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4648,
+      "id": "SIM2023-27-100",
+      "length": 469,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"a a\"",
+          "snippet": "ervical porque começa a sentir dificuldade "
+        }
+      ]
+    },
+    {
+      "index": 4651,
+      "id": "SIM2023-27-103",
+      "length": 1191,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4654,
+      "id": "SIM2023-27-106",
+      "length": 1093,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4659,
+      "id": "SIM2023-27-111",
+      "length": 753,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"o o\"",
+          "snippet": " funcional e isto não o impede de sair de c"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4669,
+      "id": "SIM2023-27-121",
+      "length": 769,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4672,
+      "id": "SIM2023-27-124",
+      "length": 663,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4681,
+      "id": "SIM2023-27-133",
+      "length": 618,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"a a\"",
+          "snippet": "esgar de dor e começa a chorar. Para espont"
+        }
+      ]
+    },
+    {
+      "index": 4691,
+      "id": "SIM2023-27-143",
+      "length": 660,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4693,
+      "id": "SIM2023-27-145",
+      "length": 920,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": "e os episódios. A mãe e uma tia materna tem"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4695,
+      "id": "SIM2023-27-147",
+      "length": 679,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4698,
+      "id": "SIM2023-27-150",
+      "length": 698,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4699,
+      "id": "SIM2023-28-001",
+      "length": 1177,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4703,
+      "id": "SIM2023-28-005",
+      "length": 1008,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4704,
+      "id": "SIM2023-28-006",
+      "length": 1387,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4706,
+      "id": "SIM2023-28-008",
+      "length": 1220,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4709,
+      "id": "SIM2023-28-011",
+      "length": 1680,
+      "isClean": false,
+      "issuesCount": 4,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"diagnóstica\" (encontrado: \"diagnostica\")",
+          "correct": "diagnóstica"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4710,
+      "id": "SIM2023-28-012",
+      "length": 797,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4713,
+      "id": "SIM2023-28-015",
+      "length": 1489,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4718,
+      "id": "SIM2023-28-020",
+      "length": 1525,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4721,
+      "id": "SIM2023-28-023",
+      "length": 1134,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4727,
+      "id": "SIM2023-28-029",
+      "length": 1054,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": "ares refere que a mãe e a tia materna têm a"
+        }
+      ]
+    },
+    {
+      "index": 4728,
+      "id": "SIM2023-28-030",
+      "length": 1276,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4733,
+      "id": "SIM2023-28-035",
+      "length": 669,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4736,
+      "id": "SIM2023-28-038",
+      "length": 855,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"a a\"",
+          "snippet": "ncia, a doente começa a apresentar importan"
+        }
+      ]
+    },
+    {
+      "index": 4738,
+      "id": "SIM2023-28-040",
+      "length": 799,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4739,
+      "id": "SIM2023-28-041",
+      "length": 1901,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4744,
+      "id": "SIM2023-28-046",
+      "length": 1397,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4750,
+      "id": "SIM2023-28-052",
+      "length": 664,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4752,
+      "id": "SIM2023-28-054",
+      "length": 1391,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4754,
+      "id": "SIM2023-28-056",
+      "length": 1359,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4757,
+      "id": "SIM2023-28-059",
+      "length": 1410,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4762,
+      "id": "SIM2023-28-064",
+      "length": 615,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": " capacidades como mãe e como mulher. Deixou"
+        }
+      ]
+    },
+    {
+      "index": 4768,
+      "id": "SIM2023-28-070",
+      "length": 1294,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4769,
+      "id": "SIM2023-28-071",
+      "length": 777,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4771,
+      "id": "SIM2023-28-073",
+      "length": 1230,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4775,
+      "id": "SIM2023-28-077",
+      "length": 1324,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"o o\"",
+          "snippet": "s no passado, mas não o ter feito no último"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4779,
+      "id": "SIM2023-28-081",
+      "length": 1308,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4783,
+      "id": "SIM2023-28-085",
+      "length": 792,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4786,
+      "id": "SIM2023-28-088",
+      "length": 933,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4792,
+      "id": "SIM2023-28-094",
+      "length": 1424,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4796,
+      "id": "SIM2023-28-098",
+      "length": 1623,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4797,
+      "id": "SIM2023-28-099",
+      "length": 1053,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4798,
+      "id": "SIM2023-28-100",
+      "length": 1027,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4807,
+      "id": "SIM2023-28-109",
+      "length": 2010,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4808,
+      "id": "SIM2023-28-110",
+      "length": 878,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4809,
+      "id": "SIM2023-28-111",
+      "length": 1323,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4810,
+      "id": "SIM2023-28-112",
+      "length": 1840,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4815,
+      "id": "SIM2023-28-117",
+      "length": 859,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia cardiopatia (encontrado: \"cardiopatia\")",
+          "correct": "cardiopatia"
+        }
+      ]
+    },
+    {
+      "index": 4817,
+      "id": "SIM2023-28-119",
+      "length": 813,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4818,
+      "id": "SIM2023-28-120",
+      "length": 1073,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4819,
+      "id": "SIM2023-28-121",
+      "length": 1299,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4825,
+      "id": "SIM2023-28-128",
+      "length": 1257,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4826,
+      "id": "SIM2023-28-129",
+      "length": 998,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPACE_BEFORE_PUNCTUATION",
+          "desc": "Espaço antes de pontuação (ex: \"palavra ,\")"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4830,
+      "id": "SIM2023-28-133",
+      "length": 743,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4832,
+      "id": "SIM2023-28-135",
+      "length": 1442,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4837,
+      "id": "SIM2023-28-140",
+      "length": 1056,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4838,
+      "id": "SIM2023-28-141",
+      "length": 1144,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4840,
+      "id": "SIM2023-28-143",
+      "length": 951,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4846,
+      "id": "SIM2023-28-149",
+      "length": 642,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4848,
+      "id": "SIM2023-29-076",
+      "length": 1187,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4853,
+      "id": "SIM2023-29-081",
+      "length": 1202,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"o o\"",
+          "snippet": "ias. À sua observação o recém-nascido apres"
+        }
+      ]
+    },
+    {
+      "index": 4856,
+      "id": "SIM2023-29-084",
+      "length": 644,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4860,
+      "id": "SIM2023-29-088",
+      "length": 588,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4861,
+      "id": "SIM2023-29-089",
+      "length": 896,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4862,
+      "id": "SIM2023-29-090",
+      "length": 1039,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4864,
+      "id": "SIM2023-29-092",
+      "length": 755,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4865,
+      "id": "SIM2023-29-093",
+      "length": 1408,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4876,
+      "id": "SIM2023-29-104",
+      "length": 823,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "ABRUPT_ENDING",
+          "desc": "Enunciado termina abruptamente sem pontuação conclusiva válida"
+        }
+      ]
+    },
+    {
+      "index": 4878,
+      "id": "SIM2023-29-106",
+      "length": 377,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "ABRUPT_ENDING",
+          "desc": "Enunciado termina abruptamente sem pontuação conclusiva válida"
+        }
+      ]
+    },
+    {
+      "index": 4879,
+      "id": "SIM2023-29-107",
+      "length": 691,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "ABRUPT_ENDING",
+          "desc": "Enunciado termina abruptamente sem pontuação conclusiva válida"
+        }
+      ]
+    },
+    {
+      "index": 4881,
+      "id": "SIM2023-29-109",
+      "length": 1149,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4882,
+      "id": "SIM2023-29-110",
+      "length": 1470,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPACE_BEFORE_PUNCTUATION",
+          "desc": "Espaço antes de pontuação (ex: \"palavra ,\")"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4884,
+      "id": "SIM2023-29-112",
+      "length": 734,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"e e\"",
+          "snippet": " A avó materna, a mãe e um tio materno tamb"
+        }
+      ]
+    },
+    {
+      "index": 4886,
+      "id": "SIM2023-29-114",
+      "length": 1205,
+      "isClean": false,
+      "issuesCount": 4,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"o o\"",
+          "snippet": " inocente. À palpação o abdómen é indolor e"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4887,
+      "id": "SIM2023-29-115",
+      "length": 902,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "ABRUPT_ENDING",
+          "desc": "Enunciado termina abruptamente sem pontuação conclusiva válida"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4890,
+      "id": "SIM2023-29-118",
+      "length": 401,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "ABRUPT_ENDING",
+          "desc": "Enunciado termina abruptamente sem pontuação conclusiva válida"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4893,
+      "id": "SIM2023-29-121",
+      "length": 620,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4897,
+      "id": "SIM2023-29-125",
+      "length": 923,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4900,
+      "id": "SIM2023-29-128",
+      "length": 1051,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4909,
+      "id": "SIM2023-29-137",
+      "length": 465,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4911,
+      "id": "SIM2023-29-139",
+      "length": 739,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4912,
+      "id": "SIM2023-29-140",
+      "length": 1210,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4913,
+      "id": "SIM2023-29-141",
+      "length": 762,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4915,
+      "id": "SIM2023-29-143",
+      "length": 353,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "ABRUPT_ENDING",
+          "desc": "Enunciado termina abruptamente sem pontuação conclusiva válida"
+        }
+      ]
+    },
+    {
+      "index": 4923,
+      "id": "SIM2023-30-001",
+      "length": 820,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4925,
+      "id": "SIM2023-30-003",
+      "length": 1172,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4929,
+      "id": "SIM2023-30-007",
+      "length": 858,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 4932,
+      "id": "SIM2023-30-010",
+      "length": 829,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4937,
+      "id": "SIM2023-30-015",
+      "length": 541,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4938,
+      "id": "SIM2023-30-016",
+      "length": 595,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"diagnóstica\" (encontrado: \"diagnostica\")",
+          "correct": "diagnóstica"
+        }
+      ]
+    },
+    {
+      "index": 4940,
+      "id": "SIM2023-30-018",
+      "length": 2113,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4945,
+      "id": "SIM2023-30-023",
+      "length": 687,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4946,
+      "id": "SIM2023-30-024",
+      "length": 750,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4955,
+      "id": "SIM2023-30-033",
+      "length": 901,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4958,
+      "id": "SIM2023-30-036",
+      "length": 679,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPACE_BEFORE_PUNCTUATION",
+          "desc": "Espaço antes de pontuação (ex: \"palavra ,\")"
+        }
+      ]
+    },
+    {
+      "index": 4963,
+      "id": "SIM2023-30-041",
+      "length": 868,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"o o\"",
+          "snippet": "e refere que o patrão o obrigou a ficar de "
+        }
+      ]
+    },
+    {
+      "index": 4969,
+      "id": "SIM2023-30-047",
+      "length": 815,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4976,
+      "id": "SIM2023-30-054",
+      "length": 771,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4978,
+      "id": "SIM2023-30-056",
+      "length": 783,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4979,
+      "id": "SIM2023-30-057",
+      "length": 701,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4984,
+      "id": "SIM2023-30-062",
+      "length": 2364,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4991,
+      "id": "SIM2023-30-069",
+      "length": 1438,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPACE_BEFORE_PUNCTUATION",
+          "desc": "Espaço antes de pontuação (ex: \"palavra ,\")"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4992,
+      "id": "SIM2023-30-070",
+      "length": 962,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4994,
+      "id": "SIM2023-30-072",
+      "length": 1001,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 4995,
+      "id": "SIM2023-30-073",
+      "length": 621,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 4996,
+      "id": "SIM2023-30-074",
+      "length": 575,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia cardiopatia (encontrado: \"cardiopatia\")",
+          "correct": "cardiopatia"
+        }
+      ]
+    },
+    {
+      "index": 5001,
+      "id": "SIM2023-30-079",
+      "length": 818,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 5003,
+      "id": "SIM2023-30-081",
+      "length": 617,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 5007,
+      "id": "SIM2023-30-085",
+      "length": 707,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPACE_BEFORE_PUNCTUATION",
+          "desc": "Espaço antes de pontuação (ex: \"palavra ,\")"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 5018,
+      "id": "SIM2023-30-096",
+      "length": 677,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 5026,
+      "id": "SIM2023-30-104",
+      "length": 962,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"hemoglobina\")",
+          "correct": "hemoglobina"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 5034,
+      "id": "SIM2023-30-112",
+      "length": 2126,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"que que\"",
+          "snippet": " ligar à PJ a dizer que que tenho um kilo de he"
+        }
+      ]
+    },
+    {
+      "index": 5036,
+      "id": "SIM2023-30-114",
+      "length": 1132,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 5039,
+      "id": "SIM2023-30-117",
+      "length": 597,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 5048,
+      "id": "SIM2023-30-126",
+      "length": 570,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 5051,
+      "id": "SIM2023-30-129",
+      "length": 1560,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPACE_BEFORE_PUNCTUATION",
+          "desc": "Espaço antes de pontuação (ex: \"palavra ,\")"
+        }
+      ]
+    },
+    {
+      "index": 5055,
+      "id": "SIM2023-30-133",
+      "length": 1200,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 5057,
+      "id": "SIM2023-30-135",
+      "length": 1466,
+      "isClean": false,
+      "issuesCount": 2,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"Eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        },
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Termo hemoglobina (encontrado: \"Hemoglobina\")",
+          "correct": "hemoglobina"
+        }
+      ]
+    },
+    {
+      "index": 5061,
+      "id": "SIM2023-30-139",
+      "length": 473,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    },
+    {
+      "index": 5062,
+      "id": "SIM2023-30-140",
+      "length": 922,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia de ECG (encontrado: \"eletrocardiograma\")",
+          "correct": "eletrocardiograma"
+        }
+      ]
+    },
+    {
+      "index": 5065,
+      "id": "SIM2023-30-143",
+      "length": 1341,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"uma uma\"",
+          "snippet": "desde há 2 anos por uma uma doença renal crónic"
+        }
+      ]
+    },
+    {
+      "index": 5066,
+      "id": "SIM2023-30-144",
+      "length": 1284,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Grafia cardiopatia (encontrado: \"cardiopatia\")",
+          "correct": "cardiopatia"
+        }
+      ]
+    },
+    {
+      "index": 5068,
+      "id": "SIM2023-30-146",
+      "length": 1300,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "DUPLICATE_WORD",
+          "desc": "Palavra duplicada consecutiva: \"a a\"",
+          "snippet": "do caminha, levando-a a claudicar, e apenas"
+        }
+      ]
+    },
+    {
+      "index": 5071,
+      "id": "SIM2023-30-149",
+      "length": 1493,
+      "isClean": false,
+      "issuesCount": 1,
+      "issues": [
+        {
+          "type": "SPELLING_ERROR",
+          "desc": "Falta de acento em \"médica\" (encontrado: \"medica\")",
+          "correct": "médica"
+        }
+      ]
+    }
+  ]
+}

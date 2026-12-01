@@ -1,0 +1,332 @@
+{
+  "analysis": {
+    "total": 5073,
+    "areas": {
+      "Neurologia e Neurocirurgia": 396,
+      "Pediatria": 750,
+      "Hematologia": 245,
+      "Ginecologia e Obstetrícia": 508,
+      "Gastroenterologia e Cirurgia Geral": 541,
+      "Psiquiatria": 462,
+      "Pneumologia e Cirurgia Torácica": 307,
+      "Cardiologia, Cirurgia Vascular e Cardiovascular": 399,
+      "Otorrinolaringologia": 130,
+      "Infecciologia e Microbiologia": 190,
+      "Nefrologia": 283,
+      "Endocrinologia": 242,
+      "Ortopedia": 93,
+      "Reumatologia": 183,
+      "Oftalmologia": 87,
+      "Urologia": 163,
+      "Dermatologia": 94
+    },
+    "command_types": {
+      "conduta_terapeutica": 1444,
+      "diagnostico_mais_provavel": 548,
+      "investigacao_exame_inicial": 2067,
+      "mecanismo_fisiopatologico": 119,
+      "rastreio_prevencao_epidemiologia": 54,
+      "fatores_risco_prognostico": 10,
+      "outros": 831
+    },
+    "clinical_elements": {
+      "idade_sexo": 4961,
+      "sinais_vitais_abg": 2355,
+      "exame_fisico": 2548,
+      "medicacao_previa": 3116,
+      "emergencia_agudo": 1951,
+      "cronico_ambulatorio": 2247
+    },
+    "distractor_traps": {
+      "conduta_intempestiva": 2629,
+      "exame_padrao_ouro_vs_inicial": 1204,
+      "contraindicacao_absoluta": 1312,
+      "dose_ou_tempo_inadequado": 0
+    },
+    "high_yield_topics": {
+      "Neurologia e Neurocirurgia > Esclerose Lateral Amiotrófica (ELA) e Doenças do Neurónio Motor": 15,
+      "Pediatria > Avaliação do Crescimento Estaturo-Ponderal e Marcos Psicomotores": 70,
+      "Neurologia e Neurocirurgia > Parkinsonismo e Perturbações do Movimento": 21,
+      "Hematologia > Défice de Vitamina B12 e Folato": 14,
+      "Ginecologia e Obstetrícia > Vulvovaginites e Doença Inflamatória Pélvica (DIP)": 23,
+      "Ginecologia e Obstetrícia > Abortamento, Gravidez Ectópica e Doença Trofoblástica": 64,
+      "Neurologia e Neurocirurgia > Demência e Doença de Alzheimer": 98,
+      "Neurologia e Neurocirurgia > AVC Isquémico e Hemorrágico": 30,
+      "Gastroenterologia e Cirurgia Geral > Cancro Colorretal, Cancro Gástrico e Hepatobiliopancreático": 61,
+      "Psiquiatria > Perturbação Depressiva Major, Distimia e Tratamento Antidepressivo": 148,
+      "Psiquiatria > Alcoolismo, Síndromes de Abstinência e Toxicodependências": 59,
+      "Psiquiatria > Anorexia e Bulimia Nervosa": 17,
+      "Pneumologia e Cirurgia Torácica > Síndrome de Apneia Obstrutiva do Sono (SAOS) e Ventilação Não-Invasiva": 20,
+      "Cardiologia, Cirurgia Vascular e Cardiovascular > Miocardiopatias e Doenças do Pericárdio": 17,
+      "Otorrinolaringologia > Otites, Hipoacusias e Síndromes Vertiginosas (VPPB, Menière)": 61,
+      "Neurologia e Neurocirurgia > Radiculopatias, Doenças da Coluna Vertebral e Compressão Medular": 21,
+      "Neurologia e Neurocirurgia > Coma, Morte Cerebral e Doente Crítico Neurológico": 33,
+      "Infecciologia e Microbiologia > Antibioterapia para Infecções Respiratórias Agudas": 56,
+      "Pediatria > Adaptação Neonatal, Icterícia e Patologia Respiratória Neonatal": 129,
+      "Cardiologia, Cirurgia Vascular e Cardiovascular > Insuficiência Cardíaca e Choque Cardiogénico": 116,
+      "Pneumologia e Cirurgia Torácica > Diagnóstico, Classificação de Gravidade e Tratamento da Asma": 34,
+      "Pneumologia e Cirurgia Torácica > Diagnóstico, Classificação GOLD e Manejo da DPOC": 33,
+      "Pneumologia e Cirurgia Torácica > Fibrose Pulmonar Idiopática e Sarcoidose Pulmonar": 74,
+      "Pneumologia e Cirurgia Torácica > Diagnóstico, Tratamento e Prevenção da Tuberculose Pulmonar": 11,
+      "Psiquiatria > Esquizofrenia e Outras Psicoses / Antipsicóticos": 39,
+      "Pneumologia e Cirurgia Torácica > Pneumonia Adquirida na Comunidade (PAC) e Estratificação de Risco": 16,
+      "Nefrologia > Estenose de Artéria Renal e Hipertensão Renovascular": 38,
+      "Endocrinologia > Diabetes Mellitus Tipo 2 e Antidiabéticos Não Insulínicos": 57,
+      "Nefrologia > Síndromes Nefrítica, Nefrótica e Glomerulonefrites": 48,
+      "Cardiologia, Cirurgia Vascular e Cardiovascular > Enfarte Agudo do Miocárdio e Síndromes Coronárias Agudas": 83,
+      "Pediatria > Febre Sem Foco, Sépsis Pediátrica e Infeções Neonatais": 40,
+      "Pediatria > Doenças Exantemáticas da Infância e Doença de Kawasaki": 221,
+      "Cardiologia, Cirurgia Vascular e Cardiovascular > Aneurismas, Disseção da Aorta e Doença Arterial Periférica": 32,
+      "Pediatria > Diarreia Aguda, Desidratação, EHP e Invaginação Intestinal": 40,
+      "Cardiologia, Cirurgia Vascular e Cardiovascular > Síncope e Doenças das Veias e Linfáticos": 4,
+      "Ginecologia e Obstetrícia > Pré-Eclâmpsia, Eclâmpsia e Síndrome HELLP": 12,
+      "Ginecologia e Obstetrícia > Hemorragia Pós-Parto e Complicações do Puerpério": 36,
+      "Gastroenterologia e Cirurgia Geral > Apendicite Aguda, Oclusão Intestinal e Abdómen Agudo": 35,
+      "Gastroenterologia e Cirurgia Geral > Diverticulite Aguda e Doença Diverticular do Cólon": 35,
+      "Psiquiatria > Perturbação de Ansiedade Generalizada, Pânico e Fobias": 78,
+      "Gastroenterologia e Cirurgia Geral > DRGE, Esofagites, Acalásia e Motilidade Esofágica": 51,
+      "Gastroenterologia e Cirurgia Geral > Doença Celíaca e Diarreia Crónica/Aguda": 15,
+      "Ginecologia e Obstetrícia > Fases do Parto, Distócias e Indicações de Cesariana": 39,
+      "Cardiologia, Cirurgia Vascular e Cardiovascular > Tromboembolismo Pulmonar e Doença Tromboembólica Venosa": 19,
+      "Gastroenterologia e Cirurgia Geral > Doença de Crohn e Colite Ulcerosa": 47,
+      "Gastroenterologia e Cirurgia Geral > Hemorroidas, Fissuras e Patologia Anorretal": 25,
+      "Nefrologia > Doença Renal Crónica e Terapêutica Renal de Substituição": 92,
+      "Gastroenterologia e Cirurgia Geral > Pancreatite Aguda e Crónica": 30,
+      "Endocrinologia > Patologia da Tiroide: Nódulos, Hipotiroidismo e Hipertiroidismo": 89,
+      "Infecciologia e Microbiologia > Diagnóstico, TARV e Infeções Oportunistas no VIH/SIDA": 31,
+      "Gastroenterologia e Cirurgia Geral > Cirrose, Hipertensão Portal e Insuficiência Hepática": 119,
+      "Ortopedia > Escala de Glasgow e Triagem no Trauma": 14,
+      "Psiquiatria > Perturbação Afetiva Bipolar e Terapêutica com Estabilizadores": 35,
+      "Psiquiatria > Delirium e Síndromes Confusionais Agudas no Idoso": 17,
+      "Infecciologia e Microbiologia > Sífilis, Uretrites e Úlceras Genitais": 4,
+      "Gastroenterologia e Cirurgia Geral > Complicações Cirúrgicas Pós-Operatórias e Cirurgia Bariátrica": 21,
+      "Pneumologia e Cirurgia Torácica > Bronquiectasias, Infeções Respiratórias e Insuficiência Respiratória Aguda": 50,
+      "Reumatologia > Gota Aguda, Hiperuricemia Crónica e Doença por Cristais de PFC": 49,
+      "Endocrinologia > Distúrbios do Cálcio e Paratiroide": 11,
+      "Reumatologia > Critérios Diagnósticos, Manifestações Articulares/Extra-articulares e DMARDs": 34,
+      "Infecciologia e Microbiologia > Zoonoses, Doença de Lyme, Rickettsioses e Febre de Origem Indeterminada": 23,
+      "Ortopedia > Deformidades Vertebrais da Criança e Adolescente (Escoliose)": 2,
+      "Pediatria > Bronquiolite Aguda, Laringotraqueíte e Pneumonia Pediátrica": 68,
+      "Oftalmologia > Perda Súbita e Gradual da Visão (Retinopatias, Oclusões Vasculares, DMRI)": 17,
+      "Urologia > Hiperplasia Benigna da Próstata e Cancro da Próstata": 60,
+      "Nefrologia > Doença Renal Policística Autossómica Dominante (DRPAD) e Quistos Renais": 9,
+      "Nefrologia > Injúria Renal Aguda: Diagnóstico, Estadiamento KDIGO e Tratamento": 51,
+      "Urologia > Neoplasias do Rim, Bexiga e Testículo": 18,
+      "Ginecologia e Obstetrícia > Classificação PALM-COEIN, Miomas e Hiperplasia Endometrial": 43,
+      "Ginecologia e Obstetrícia > Climatério, Menopausa e Incontinência Urinária Feminina": 41,
+      "Ginecologia e Obstetrícia > Cancro da Mama e Lesões Mamárias Benignas": 33,
+      "Urologia > Incontinência Urinária, Disfunção Miccional e Estenose Uretral": 54,
+      "Ginecologia e Obstetrícia > Ameaça de Parto Pré-Termo, Tocólise e Corticoterapia": 17,
+      "Ginecologia e Obstetrícia > Consultas Pré-Natais, Rastreios e Diagnóstico Pré-Natal": 70,
+      "Psiquiatria > Ética Médica, Consentimento Informado, Deontologia e Cuidados Paliativos": 9,
+      "Hematologia > Diagnóstico e Terapêutica da Anemia por Carência de Ferro": 62,
+      "Hematologia > Hemofilias, Doença de Von Willebrand e Anticoagulantes": 10,
+      "Hematologia > Anemia de Doença Crónica e da Doença Renal": 36,
+      "Hematologia > Linfoma de Hodgkin e Linfomas Não-Hodgkin B e T": 41,
+      "Infecciologia e Microbiologia > Infeções do Trato Urinário (ITU) e Pielonefrite Aguda": 1,
+      "Reumatologia > Vasculites de Grandes, Médios e Pequenos Vasos": 8,
+      "Pediatria > Programa Nacional de Vacinação e Vacinas na Criança": 57,
+      "Hematologia > Linfomas, Mieloma Múltiplo e Gamapatias Monoclonais": 1,
+      "Cardiologia, Cirurgia Vascular e Cardiovascular > Hipertensão Arterial Primária e Secundária": 59,
+      "Pediatria > Nefro-Urologia Pediátrica e ITU na Infância": 29,
+      "Psiquiatria > Insónia e Perturbações do Sono": 28,
+      "Urologia > Litíase Urinária e Cólica Nefrítica": 24,
+      "Otorrinolaringologia > Rinite, Rinossinusite Aguda/Crónica e Epistaxis": 35,
+      "Neurologia e Neurocirurgia > Tumores Cerebrais e RM do Sistema Nervoso Central": 25,
+      "Nefrologia > Alterações do Sódio, Potássio e Volume Extracelular": 13,
+      "Reumatologia > Polimialgia Reumática e Arterite de Células Gigantes": 5,
+      "Infecciologia e Microbiologia > Malária, Arboviroses e Parasitoses Tropicais": 12,
+      "Ortopedia > Lesões Ligamentares, Meniscais e Tendinopatias": 11,
+      "Neurologia e Neurocirurgia > Cefaleias Primárias e Secundárias": 34,
+      "Hematologia > Leucemia Mieloide e Linfoide Aguda": 22,
+      "Nefrologia > Acidose e Alcalose Metabólica e Respiratória": 20,
+      "Hematologia > PTI, PTT, CIVD e Trombocitopenias": 18,
+      "Pneumologia e Cirurgia Torácica > Cancro do Pulmão e Abordagem do Nódulo Pulmonar Solitário": 28,
+      "Infecciologia e Microbiologia > Infeções por Vírus Herpes, Citomegalovírus e Epstein-Barr (EBV)": 3,
+      "Neurologia e Neurocirurgia > Crises Epiléticas e Síndromes Epiléticos": 15,
+      "Endocrinologia > Dislipidemias e Risco Cardiovascular Metabólico": 26,
+      "Ortopedia > Fraturas e Luxações dos Membros Superiores e Inferiores": 43,
+      "Hematologia > Mieloma Múltiplo e Gamapatia Monoclonal de Significado Indeterminado (MGUS)": 14,
+      "Ginecologia e Obstetrícia > Rastreio do Cancro do Colo do Útero, HPV e Neoplasia Intraepitelial": 26,
+      "Pediatria > Neuropediatria, Crises Febris e Epilepsia na Infância": 27,
+      "Cardiologia, Cirurgia Vascular e Cardiovascular > Valvulopatias e Endocardite Infecciosa": 23,
+      "Dermatologia > Dermatite Atópica, de Contacto e Seborreica": 22,
+      "Psiquiatria > Agitação Psicomotora, Episódios Confusionais e Emergências Psiquiátricas no Internamento": 11,
+      "Neurologia e Neurocirurgia > Síndrome de Guillain-Barré e Neuropatias Periféricas": 42,
+      "Otorrinolaringologia > Faringoamigdalites, Complicações Supurativas, Laringologia e Massas Cervicais": 34,
+      "Neurologia e Neurocirurgia > Miastenia Gravis e Doenças da Junção Neuromuscular": 27,
+      "Cardiologia, Cirurgia Vascular e Cardiovascular > Disritmias Auriculares e Ventriculares": 42,
+      "Gastroenterologia e Cirurgia Geral > Hérnias Inguinais, Femorais e Parede Abdominal": 18,
+      "Ortopedia > Fraturas Vertebrais, Hérnia Discal e Compressão Radicular": 6,
+      "Gastroenterologia e Cirurgia Geral > Úlcera Péptica, Infeção por H. Pylori e HDA": 27,
+      "Pediatria > Emergências Pediátricas, Intoxicações e Acidentes": 12,
+      "Reumatologia > Espondilite Anquilosante, Artrite Psoriática e Reativa": 19,
+      "Oftalmologia > Diagnóstico Diferencial do Olho Vermelho (Conjuntivites, Uveítes, Glaucoma Agudo)": 70,
+      "Gastroenterologia e Cirurgia Geral > Hepatites Virais, Autoimunes e Doença Hepática Gordurosa": 18,
+      "Pneumologia e Cirurgia Torácica > Abordagem ao Derrame Pleural (Critérios de Light) e Pneumotórax": 41,
+      "Ginecologia e Obstetrícia > Infeções na Gravidez (TORCH, EGB, ITU na Gestação)": 24,
+      "Nefrologia > Nefrites Tubulointersticiais Agudas e Crónicas": 12,
+      "Urologia > Escroto Agudo (Torção Testicular, Epididimite)": 7,
+      "Infecciologia e Microbiologia > Meningites Bacterianas, Virais e Encefalites": 10,
+      "Reumatologia > Esclerodermia, Síndrome de Sjögren e Dermatomiosite": 24,
+      "Psiquiatria > TOC e Perturbação de Stress Pós-Traumático": 14,
+      "Dermatologia > Cancro Cutâneo Não-Melanoma e Melanoma Maligno": 33,
+      "Ginecologia e Obstetrícia > Métodos Contracetivos Hormonais, DIU e de Barreira": 30,
+      "Reumatologia > Artrite Séptica e Infeções Articulares": 14,
+      "Endocrinologia > Avaliação Nutricional, Obesidade e Distúrbios das Vitaminas": 4,
+      "Cardiologia, Cirurgia Vascular e Cardiovascular > Cardiopatias Congénitas no Adulto e Criança": 2,
+      "Ortopedia > Abordagem ao Politraumatizado e Síndrome Compartimental": 17,
+      "Reumatologia > Miopatias Inflamatórias, Esclerose Sistémica e Síndrome de Sjögren": 1,
+      "Dermatologia > Dermatoses Infecciosas (Bacterianas, Víricas, Micoses Cutâneas)": 26,
+      "Reumatologia > Osteoartrite / Artrose Periférica e Axial": 16,
+      "Gastroenterologia e Cirurgia Geral > Colelitíase, Colecistite Aguda e Colangite": 39,
+      "Infecciologia e Microbiologia > Critérios Diagnósticos de Sepsis e Abordagem Inicial na Primeira Hora": 16,
+      "Endocrinologia > Doenças da Hipófise e Hipotálamo": 6,
+      "Ginecologia e Obstetrícia > Rastreio, Diagnóstico e Tratamento do Diabetes Gestacional": 19,
+      "Endocrinologia > Diabetes Mellitus Tipo 1 e Complicações Agudas / Insulina": 18,
+      "Dermatologia > Psoríase, Líquen Plano e Pitiríase Rósea de Gibert": 3,
+      "Infecciologia e Microbiologia > Infeções Fúngicas Sistémicas e Infeções no Hospedeiro Imunodeprimido": 28,
+      "Neurologia e Neurocirurgia > Esclerose Múltipla (EM) e Doenças Desmielinizantes": 16,
+      "Hematologia > Hemoglobinopatias: Drepanocitose e Talassemias": 1,
+      "Ginecologia e Obstetrícia > Amenorreia, SOP e Infertilidade Conjugal": 26,
+      "Psiquiatria > Perturbações da Personalidade e do Comportamento": 7,
+      "Pediatria > Enurese Noturna: Diagnóstico e Tratamento (Alarme de Urina)": 57,
+      "Endocrinologia > Síndromes de Neoplasia Endócrina Múltipla (NEM)": 14,
+      "Hematologia > LMC, LLC, Policitemia Vera e Trombocitemia Essencial": 7,
+      "Hematologia > Hemoglobinopatias, Esferocitose e Hemólise Autoimune": 14,
+      "Cardiologia, Cirurgia Vascular e Cardiovascular > Paragem Cardiorrespiratória e Reanimação (SBV e SAV)": 2,
+      "Endocrinologia > Distúrbios das Glândulas Adrenais (Córtex e Medula)": 13,
+      "Endocrinologia > Patologia Hipofisária e Hipotalâmica": 4,
+      "Dermatologia > Urticária, Angioedema e Reações Graves a Fármacos (SSJ/NET)": 10,
+      "Neurologia e Neurocirurgia > Traumatismos Cranioencefálicos e Patologia Neurocirúrgica": 18,
+      "Reumatologia > Manifestações Clínicas, Autoanticorpos e Tratamento do LES": 12,
+      "Infecciologia e Microbiologia > Cistite Aguda, Pielonefrite e ITU Complicada": 6,
+      "Ginecologia e Obstetrícia > Cancro do Ovário e Neoplasias Ginecológicas": 5,
+      "Hematologia > Medicina Transfusional e Reações Pós-Transfusionais": 5,
+      "Neurologia e Neurocirurgia > Acidente Vascular Cerebral Isquémico e Hemorrágico": 1,
+      "Reumatologia > Artrite Reumatóide": 1
+    }
+  },
+  "top_topics": [
+    [
+      "Pediatria > Doenças Exantemáticas da Infância e Doença de Kawasaki",
+      221
+    ],
+    [
+      "Psiquiatria > Perturbação Depressiva Major, Distimia e Tratamento Antidepressivo",
+      148
+    ],
+    [
+      "Pediatria > Adaptação Neonatal, Icterícia e Patologia Respiratória Neonatal",
+      129
+    ],
+    [
+      "Gastroenterologia e Cirurgia Geral > Cirrose, Hipertensão Portal e Insuficiência Hepática",
+      119
+    ],
+    [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular > Insuficiência Cardíaca e Choque Cardiogénico",
+      116
+    ],
+    [
+      "Neurologia e Neurocirurgia > Demência e Doença de Alzheimer",
+      98
+    ],
+    [
+      "Nefrologia > Doença Renal Crónica e Terapêutica Renal de Substituição",
+      92
+    ],
+    [
+      "Endocrinologia > Patologia da Tiroide: Nódulos, Hipotiroidismo e Hipertiroidismo",
+      89
+    ],
+    [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular > Enfarte Agudo do Miocárdio e Síndromes Coronárias Agudas",
+      83
+    ],
+    [
+      "Psiquiatria > Perturbação de Ansiedade Generalizada, Pânico e Fobias",
+      78
+    ],
+    [
+      "Pneumologia e Cirurgia Torácica > Fibrose Pulmonar Idiopática e Sarcoidose Pulmonar",
+      74
+    ],
+    [
+      "Pediatria > Avaliação do Crescimento Estaturo-Ponderal e Marcos Psicomotores",
+      70
+    ],
+    [
+      "Ginecologia e Obstetrícia > Consultas Pré-Natais, Rastreios e Diagnóstico Pré-Natal",
+      70
+    ],
+    [
+      "Oftalmologia > Diagnóstico Diferencial do Olho Vermelho (Conjuntivites, Uveítes, Glaucoma Agudo)",
+      70
+    ],
+    [
+      "Pediatria > Bronquiolite Aguda, Laringotraqueíte e Pneumonia Pediátrica",
+      68
+    ],
+    [
+      "Ginecologia e Obstetrícia > Abortamento, Gravidez Ectópica e Doença Trofoblástica",
+      64
+    ],
+    [
+      "Hematologia > Diagnóstico e Terapêutica da Anemia por Carência de Ferro",
+      62
+    ],
+    [
+      "Gastroenterologia e Cirurgia Geral > Cancro Colorretal, Cancro Gástrico e Hepatobiliopancreático",
+      61
+    ],
+    [
+      "Otorrinolaringologia > Otites, Hipoacusias e Síndromes Vertiginosas (VPPB, Menière)",
+      61
+    ],
+    [
+      "Urologia > Hiperplasia Benigna da Próstata e Cancro da Próstata",
+      60
+    ],
+    [
+      "Psiquiatria > Alcoolismo, Síndromes de Abstinência e Toxicodependências",
+      59
+    ],
+    [
+      "Cardiologia, Cirurgia Vascular e Cardiovascular > Hipertensão Arterial Primária e Secundária",
+      59
+    ],
+    [
+      "Endocrinologia > Diabetes Mellitus Tipo 2 e Antidiabéticos Não Insulínicos",
+      57
+    ],
+    [
+      "Pediatria > Programa Nacional de Vacinação e Vacinas na Criança",
+      57
+    ],
+    [
+      "Pediatria > Enurese Noturna: Diagnóstico e Tratamento (Alarme de Urina)",
+      57
+    ],
+    [
+      "Infecciologia e Microbiologia > Antibioterapia para Infecções Respiratórias Agudas",
+      56
+    ],
+    [
+      "Urologia > Incontinência Urinária, Disfunção Miccional e Estenose Uretral",
+      54
+    ],
+    [
+      "Gastroenterologia e Cirurgia Geral > DRGE, Esofagites, Acalásia e Motilidade Esofágica",
+      51
+    ],
+    [
+      "Nefrologia > Injúria Renal Aguda: Diagnóstico, Estadiamento KDIGO e Tratamento",
+      51
+    ],
+    [
+      "Pneumologia e Cirurgia Torácica > Bronquiectasias, Infeções Respiratórias e Insuficiência Respiratória Aguda",
+      50
+    ]
+  ]
+}

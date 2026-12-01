@@ -6,9 +6,10 @@ import { QuestoesModule } from './questoes/questoes.module';
 import { ProgressoModule } from './progresso/progresso.module';
 import { QuizzesModule } from './quizzes/quizzes.module';
 import { AnalyticsModule } from './analytics/analytics.module';
+import { AiModule } from './ai/ai.module';
 
 @Module({
-  imports: [PrismaModule, QuestoesModule, ProgressoModule, QuizzesModule, AnalyticsModule],
+  imports: [PrismaModule, QuestoesModule, ProgressoModule, QuizzesModule, AnalyticsModule, AiModule],
   controllers: [AppController],
   providers: [AppService],
 })

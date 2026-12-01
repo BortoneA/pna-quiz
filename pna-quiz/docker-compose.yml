@@ -1,0 +1,67 @@
+version: '3.8'
+
+services:
+  # ─── 1. Banco de Dados PostgreSQL ─────────────────────────────
+  postgres:
+    image: postgres:16-alpine
+    container_name: pna-postgres
+    restart: always
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-pna_admin}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-pna_secure_password_2026}
+      POSTGRES_DB: ${POSTGRES_DB:-pna_quiz}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - pna-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-pna_admin} -d ${POSTGRES_DB:-pna_quiz}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # ─── 2. Backend NestJS (API REST + Prisma ORM) ───────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: pna-backend
+    restart: always
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-pna_admin}:${POSTGRES_PASSWORD:-pna_secure_password_2026}@postgres:5432/${POSTGRES_DB:-pna_quiz}?schema=public
+      PORT: 3001
+      NODE_ENV: production
+    ports:
+      - "3001:3001"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - pna-network
+
+  # ─── 3. Frontend Next.js 14 ──────────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: pna-frontend
+    restart: always
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:3001
+      NODE_ENV: production
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    networks:
+      - pna-network
+
+networks:
+  pna-network:
+    driver: bridge
+
+volumes:
+  postgres_data:
+    driver: local

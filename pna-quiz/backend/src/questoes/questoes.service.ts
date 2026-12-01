@@ -349,7 +349,55 @@ export class QuestoesService {
       }
     }
 
-    return this.getQuestaoById(id);
+    const updated = await this.getQuestaoById(id);
+
+    // Sincronizar alteração da questão com o Firebase Firestore (best-effort não bloqueante)
+    this.syncQuestaoToFirestore(updated).catch(() => null);
+
+    return updated;
+  }
+
+  private async syncQuestaoToFirestore(q: Awaited<ReturnType<QuestoesService['getQuestaoById']>>) {
+    try {
+      const fs = await import('fs');
+      const path = await import('path');
+      const rootDir = path.resolve(process.cwd(), '..', '..');
+      const keyPath = [
+        path.join(rootDir, 'scripts', 'serviceAccountKey.json'),
+        path.join(rootDir, 'serviceAccountKey.json'),
+      ].find((p) => fs.existsSync(p));
+      if (!keyPath) return;
+
+      const adminPath = path.join(rootDir, 'scripts', 'node_modules', 'firebase-admin');
+      if (!fs.existsSync(adminPath)) return;
+      // eslint-disable-next-line @typescript-eslint/no-var-requires
+      const admin = require(adminPath);
+      if (!admin.apps.length) {
+        const sa = JSON.parse(fs.readFileSync(keyPath, 'utf8'));
+        admin.initializeApp({ credential: admin.credential.cert(sa) });
+      }
+      const db = admin.firestore();
+      const altMap: Record<string, string> = {};
+      for (const a of q.alternativas || []) {
+        altMap[a.letra] = a.texto;
+      }
+      await db.collection('questoes').doc(q.id).set(
+        {
+          id: q.id,
+          enunciado: q.enunciado,
+          explicacao: q.explicacao || '',
+          respostaCorreta: q.respostaCorreta,
+          nivelDeDificuldade: q.nivelDeDificuldade,
+          area: q.subarea?.capitulo?.area?.nome || 'Geral',
+          subarea: q.subarea?.nome || null,
+          alternativas: altMap,
+          atualizadoEm: admin.firestore.FieldValue.serverTimestamp(),
+        },
+        { merge: true },
+      );
+    } catch {
+      // Silencioso caso credencial não esteja presente no ambiente
+    }
   }
 }
 

@@ -3,7 +3,15 @@
 import React, { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Navigation from '@/components/Navigation';
-import { apiFetch } from '@/utils/api';
+import SpellCheckModal from '@/components/SpellCheckModal';
+import ExplanationModal from '@/components/ExplanationModal';
+import {
+  apiFetch,
+  corrigirOrtografiaComAi,
+  gerarExplicacaoComAi,
+  OrtografiaResponse,
+  ExplicacaoResponse,
+} from '@/utils/api';
 
 interface Area {
   id: number;
@@ -34,6 +42,22 @@ interface Questao {
   nivelDeDificuldade: string;
   enunciado: string;
   respostaCorreta: string;
+  explicacao?: string | null;
+  doencaOuConjunto?: string | null;
+  subarea?: {
+    id: number;
+    nome: string;
+    codigo: string;
+    capitulo?: {
+      id: number;
+      nome: string;
+      numero: number;
+      area?: {
+        id: number;
+        nome: string;
+      };
+    };
+  } | null;
   alternativas: Array<{ letra: string; texto: string }>;
 }
 
@@ -68,6 +92,102 @@ export default function Explorar() {
   
   // Filtros ativos de navegação
   const [filtroAtivo, setFiltroAtivo] = useState<{ tipo: 'area' | 'capitulo' | 'subarea'; id: number; nome: string } | null>(null);
+
+  // Estados de IA e Auditoria
+  const [spellCheckModalOpen, setSpellCheckModalOpen] = useState(false);
+  const [spellCheckTarget, setSpellCheckTarget] = useState<Questao | null>(null);
+  const [spellCheckResult, setSpellCheckResult] = useState<OrtografiaResponse | null>(null);
+  const [spellCheckLoading, setSpellCheckLoading] = useState(false);
+  const [spellCheckError, setSpellCheckError] = useState<string | null>(null);
+
+  const [explanationModalOpen, setExplanationModalOpen] = useState(false);
+  const [explanationTarget, setExplanationTarget] = useState<Questao | null>(null);
+  const [explanationResult, setExplanationResult] = useState<ExplicacaoResponse | null>(null);
+  const [explanationLoading, setExplanationLoading] = useState(false);
+  const [explanationError, setExplanationError] = useState<string | null>(null);
+
+  const [explicacoesExpandidas, setExplicacoesExpandidas] = useState<Record<string, boolean>>({});
+  const [gabaritosRevelados, setGabaritosRevelados] = useState<Record<string, boolean>>({});
+  const [toast, setToast] = useState<{ mensagem: string; tipo: 'sucesso' | 'erro' } | null>(null);
+
+  const exibirToast = (mensagem: string, tipo: 'sucesso' | 'erro' = 'sucesso') => {
+    setToast({ mensagem, tipo });
+    setTimeout(() => {
+      setToast(null);
+    }, 4500);
+  };
+
+  const handleAbrirSpellCheck = async (q: Questao) => {
+    setSpellCheckTarget(q);
+    setSpellCheckResult(null);
+    setSpellCheckError(null);
+    setSpellCheckLoading(true);
+    setSpellCheckModalOpen(true);
+
+    try {
+      const res = await corrigirOrtografiaComAi(q.id, q.enunciado);
+      setSpellCheckResult(res);
+    } catch (err: any) {
+      setSpellCheckError(err.message || 'Falha ao processar correção com IA.');
+    } finally {
+      setSpellCheckLoading(false);
+    }
+  };
+
+  const handleReexecutarSpellCheck = async (chave?: string, model?: string) => {
+    if (!spellCheckTarget) return;
+    setSpellCheckError(null);
+    setSpellCheckLoading(true);
+
+    try {
+      const res = await corrigirOrtografiaComAi(spellCheckTarget.id, spellCheckTarget.enunciado, chave, model);
+      setSpellCheckResult(res);
+    } catch (err: any) {
+      setSpellCheckError(err.message || 'Falha ao processar correção com IA.');
+    } finally {
+      setSpellCheckLoading(false);
+    }
+  };
+
+  const handleAbrirExplicacao = async (q: Questao) => {
+    setExplanationTarget(q);
+    setExplanationResult(null);
+    setExplanationError(null);
+    setExplanationLoading(true);
+    setExplanationModalOpen(true);
+
+    try {
+      const res = await gerarExplicacaoComAi(q.id);
+      setExplanationResult(res);
+    } catch (err: any) {
+      setExplanationError(err.message || 'Falha ao gerar explicação com IA.');
+    } finally {
+      setExplanationLoading(false);
+    }
+  };
+
+  const handleReexecutarExplicacao = async (chave?: string, model?: string) => {
+    if (!explanationTarget) return;
+    setExplanationError(null);
+    setExplanationLoading(true);
+
+    try {
+      const res = await gerarExplicacaoComAi(explanationTarget.id, chave, model);
+      setExplanationResult(res);
+    } catch (err: any) {
+      setExplanationError(err.message || 'Falha ao gerar explicação com IA.');
+    } finally {
+      setExplanationLoading(false);
+    }
+  };
+
+  const toggleExplicacao = (id: string) => {
+    setExplicacoesExpandidas((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
+
+  const toggleGabarito = (id: string) => {
+    setGabaritosRevelados((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
 
   // Carregar áreas inicialmente
   useEffect(() => {
@@ -414,43 +534,162 @@ export default function Explorar() {
                   </p>
                 </div>
               ) : (
-                questoes.map((q) => (
-                  <div key={q.id} className="bg-surface-card rounded-3xl border border-surface-accent p-5 sm:p-6 space-y-3.5 shadow-md">
-                    <div className="flex flex-wrap items-center gap-1.5 text-xs font-semibold">
-                      <span className="bg-surface-accent text-white px-2.5 py-0.5 rounded-full text-[10px] font-bold">
-                        {q.id}
-                      </span>
-                      {q.anoDaProva && (
-                        <span className="bg-brand-indigo/15 text-brand-indigo px-2.5 py-0.5 rounded-full text-[10px] font-bold">
-                          Ano: {q.anoDaProva}
-                        </span>
-                      )}
-                      {q.nivelDeDificuldade && (
-                        <span className="bg-amber-500/15 text-amber-400 px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase">
-                          {q.nivelDeDificuldade}
-                        </span>
-                      )}
-                    </div>
+                questoes.map((q) => {
+                  const gabaritoRevelado = !!gabaritosRevelados[q.id];
+                  const explicacaoAberta = !!explicacoesExpandidas[q.id];
+                  const temExplicacao = !!q.explicacao?.trim();
 
-                    <p className="text-white text-xs sm:text-sm md:text-base leading-relaxed font-semibold">
-                      {q.enunciado}
-                    </p>
-
-                    <div className="space-y-2 pt-1">
-                      {q.alternativas.map((alt) => (
-                        <div
-                          key={alt.letra}
-                          className="flex items-start space-x-2.5 p-3 bg-surface-primary/60 border border-surface-accent/60 rounded-xl text-xs sm:text-sm text-text-secondary"
-                        >
-                          <span className="font-bold text-white bg-surface-accent w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">
-                            {alt.letra}
+                  return (
+                    <div
+                      key={q.id}
+                      className="bg-surface-card rounded-3xl border border-surface-accent p-5 sm:p-6 space-y-4 shadow-md transition-all hover:border-surface-accent/90"
+                    >
+                      {/* Metadados e Badges Superiores */}
+                      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-surface-accent/60 pb-3">
+                        <div className="flex flex-wrap items-center gap-1.5 text-xs font-semibold">
+                          <span className="bg-surface-accent text-white px-2.5 py-0.5 rounded-full text-[10px] font-bold">
+                            {q.id}
                           </span>
-                          <span className="leading-relaxed min-w-0 flex-1">{alt.texto}</span>
+                          {q.anoDaProva && (
+                            <span className="bg-brand-indigo/15 text-brand-indigo px-2.5 py-0.5 rounded-full text-[10px] font-bold">
+                              Ano: {q.anoDaProva}
+                            </span>
+                          )}
+                          {q.nivelDeDificuldade && (
+                            <span className="bg-amber-500/15 text-amber-400 px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase">
+                              {q.nivelDeDificuldade}
+                            </span>
+                          )}
+                          {q.subarea?.nome && (
+                            <span className="bg-white/5 text-text-secondary px-2.5 py-0.5 rounded-full text-[10px] font-medium max-w-[200px] sm:max-w-xs truncate">
+                              {q.subarea.nome}
+                            </span>
+                          )}
                         </div>
-                      ))}
+
+                        {/* Status da Explicação e Gabarito */}
+                        <div className="flex items-center space-x-2">
+                          {temExplicacao ? (
+                            <span className="bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2.5 py-0.5 rounded-full text-[10px] font-bold flex items-center space-x-1">
+                              <span className="material-symbols-outlined text-xs">verified</span>
+                              <span>Com Explicação</span>
+                            </span>
+                          ) : (
+                            <span className="bg-white/5 text-text-secondary border border-white/5 px-2.5 py-0.5 rounded-full text-[10px] font-bold flex items-center space-x-1">
+                              <span className="material-symbols-outlined text-xs">help_outline</span>
+                              <span>Sem Explicação</span>
+                            </span>
+                          )}
+
+                          <button
+                            onClick={() => toggleGabarito(q.id)}
+                            className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold border transition-all flex items-center space-x-1 ${
+                              gabaritoRevelado
+                                ? 'bg-amber-500/15 border-amber-500/30 text-amber-300'
+                                : 'bg-surface-primary border-surface-accent text-text-secondary hover:text-white'
+                            }`}
+                            title="Clique para revelar ou ocultar o gabarito"
+                          >
+                            <span className="material-symbols-outlined text-xs">
+                              {gabaritoRevelado ? 'visibility' : 'visibility_off'}
+                            </span>
+                            <span>{gabaritoRevelado ? `Gabarito: ${q.respostaCorreta}` : 'Gabarito'}</span>
+                          </button>
+                        </div>
+                      </div>
+
+                      {/* Enunciado */}
+                      <p className="text-white text-xs sm:text-sm md:text-base leading-relaxed font-semibold">
+                        {q.enunciado}
+                      </p>
+
+                      {/* Alternativas */}
+                      <div className="space-y-2 pt-1">
+                        {q.alternativas.map((alt) => {
+                          const isCorreta = gabaritoRevelado && alt.letra === q.respostaCorreta;
+                          return (
+                            <div
+                              key={alt.letra}
+                              className={`flex items-start space-x-2.5 p-3 rounded-xl text-xs sm:text-sm transition-all ${
+                                isCorreta
+                                  ? 'bg-emerald-500/15 border border-emerald-500/40 text-emerald-100 shadow-sm'
+                                  : 'bg-surface-primary/60 border border-surface-accent/60 text-text-secondary'
+                              }`}
+                            >
+                              <span
+                                className={`font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs ${
+                                  isCorreta
+                                    ? 'bg-emerald-500 text-black font-black'
+                                    : 'bg-surface-accent text-white'
+                                }`}
+                              >
+                                {alt.letra}
+                              </span>
+                              <span className="leading-relaxed min-w-0 flex-1">{alt.texto}</span>
+                              {isCorreta && (
+                                <span className="bg-emerald-400 text-black text-[9px] font-black px-1.5 py-0.5 rounded uppercase tracking-wider shrink-0">
+                                  Correta
+                                </span>
+                              )}
+                            </div>
+                          );
+                        })}
+                      </div>
+
+                      {/* Explicação Cadastrada (Acordeão) */}
+                      {temExplicacao && (
+                        <div className="pt-1">
+                          <button
+                            onClick={() => toggleExplicacao(q.id)}
+                            className="text-xs font-bold text-brand-indigo hover:text-brand-indigo/80 flex items-center space-x-1.5 transition-all"
+                          >
+                            <span className="material-symbols-outlined text-sm">
+                              {explicacaoAberta ? 'expand_less' : 'expand_more'}
+                            </span>
+                            <span>{explicacaoAberta ? 'Ocultar Explicação Cadastrada' : 'Ver Explicação Cadastrada'}</span>
+                          </button>
+
+                          {explicacaoAberta && (
+                            <div className="mt-2.5 p-4 rounded-2xl bg-surface-primary/80 border border-brand-indigo/20 text-xs sm:text-sm text-text-secondary leading-relaxed whitespace-pre-line space-y-2 animate-fade-in">
+                              <p className="text-white/90 font-medium">{q.explicacao}</p>
+                            </div>
+                          )}
+                        </div>
+                      )}
+
+                      {/* Barra de Ações com IA (Exclusivo Banco de Dados) */}
+                      <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-surface-accent/60">
+                        <span className="text-[11px] font-bold text-text-secondary/70 uppercase tracking-wider flex items-center space-x-1">
+                          <span className="material-symbols-outlined text-xs">smart_toy</span>
+                          <span>Assistente IA (Gemini):</span>
+                        </span>
+
+                        <div className="flex flex-wrap items-center gap-2">
+                          {/* Botão Corrigir Ortografia */}
+                          <button
+                            onClick={() => handleAbrirSpellCheck(q)}
+                            className="bg-amber-500/10 hover:bg-amber-500/20 active:scale-95 text-amber-300 border border-amber-500/30 px-3.5 py-2 rounded-xl text-xs font-bold transition-all flex items-center space-x-1.5 shadow-sm"
+                            title="Revisar ortografia do enunciado sem alterar dados médicos"
+                          >
+                            <span className="material-symbols-outlined text-base">spellcheck</span>
+                            <span>Corrigir Enunciado (IA)</span>
+                          </button>
+
+                          {/* Botão Gerar Explicação */}
+                          <button
+                            onClick={() => handleAbrirExplicacao(q)}
+                            className="bg-brand-indigo/15 hover:bg-brand-indigo/25 active:scale-95 text-brand-indigo border border-brand-indigo/35 px-3.5 py-2 rounded-xl text-xs font-bold transition-all flex items-center space-x-1.5 shadow-sm"
+                            title="Elaborar explicação médica completa nas 5 seções do PNA"
+                          >
+                            <span className="material-symbols-outlined text-base">neurology</span>
+                            <span>{temExplicacao ? 'Atualizar Explicação (IA)' : 'Criar Explicação (IA)'}</span>
+                          </button>
+                        </div>
+                      </div>
+
                     </div>
-                  </div>
-                ))
+                  );
+                })
               )}
 
               {/* Paginação */}
@@ -481,6 +720,60 @@ export default function Explorar() {
           </section>
         </div>
       </main>
+
+      {/* Modais de IA e Aprovação */}
+      {spellCheckTarget && (
+        <SpellCheckModal
+          isOpen={spellCheckModalOpen}
+          onClose={() => setSpellCheckModalOpen(false)}
+          questaoId={spellCheckTarget.id}
+          enunciadoAtual={spellCheckTarget.enunciado}
+          sugestao={spellCheckResult}
+          carregando={spellCheckLoading}
+          erro={spellCheckError}
+          onSalvarSucesso={(novoEnunciado) => {
+            setQuestoes((prev) =>
+              prev.map((item) =>
+                item.id === spellCheckTarget.id ? { ...item, enunciado: novoEnunciado } : item,
+              ),
+            );
+            exibirToast(`Enunciado da questão ${spellCheckTarget.id} revisado e salvo no banco!`);
+          }}
+          onReexecutar={handleReexecutarSpellCheck}
+        />
+      )}
+
+      {explanationTarget && (
+        <ExplanationModal
+          isOpen={explanationModalOpen}
+          onClose={() => setExplanationModalOpen(false)}
+          questaoId={explanationTarget.id}
+          enunciado={explanationTarget.enunciado}
+          alternativas={explanationTarget.alternativas}
+          respostaCorreta={explanationTarget.respostaCorreta}
+          explicacaoAtual={explanationTarget.explicacao}
+          explicacaoGerada={explanationResult}
+          carregando={explanationLoading}
+          erro={explanationError}
+          onSalvarSucesso={(novaExplicacao) => {
+            setQuestoes((prev) =>
+              prev.map((item) =>
+                item.id === explanationTarget.id ? { ...item, explicacao: novaExplicacao } : item,
+              ),
+            );
+            exibirToast(`Explicação estruturada da questão ${explanationTarget.id} gravada com sucesso!`);
+          }}
+          onRegenerar={handleReexecutarExplicacao}
+        />
+      )}
+
+      {/* Toast Flutuante de Feedback */}
+      {toast && (
+        <div className="fixed bottom-6 right-6 z-50 flex items-center space-x-2.5 bg-surface-card border border-emerald-500/40 text-emerald-300 px-4 py-3 rounded-2xl shadow-2xl backdrop-blur-md">
+          <span className="material-symbols-outlined text-lg text-emerald-400">check_circle</span>
+          <span className="text-xs font-bold">{toast.mensagem}</span>
+        </div>
+      )}
     </div>
   );
 }

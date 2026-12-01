@@ -75,7 +75,7 @@ async function carregarDados() {
 
   console.log(`  -> Lendo ${path.basename(syncJsonPath)}...`);
   const rawQuestoes = JSON.parse(fs.readFileSync(syncJsonPath, 'utf8'));
-  const questoes = rawQuestoes.questoes || [];
+  const questoes = Array.isArray(rawQuestoes) ? rawQuestoes : (rawQuestoes.questoes || []);
   console.log(`  -> Total de questões carregadas: ${questoes.length}`);
 
   let taxonomia = {};
@@ -84,7 +84,15 @@ async function carregarDados() {
     taxonomia = JSON.parse(fs.readFileSync(taxonomiaJsonPath, 'utf8'));
   }
 
-  return { questoes, taxonomia };
+  let conquistas = [];
+  const conquistasDistPath = path.join(rootDir, 'pna-quiz', 'backend', 'dist', 'progresso', 'conquistas.catalogo.js');
+  if (fs.existsSync(conquistasDistPath)) {
+    const mod = require(conquistasDistPath);
+    conquistas = mod.CATALOGO_CONQUISTAS || [];
+    console.log(`  -> Total de conquistas carregadas: ${conquistas.length}`);
+  }
+
+  return { questoes, taxonomia, conquistas };
 }
 
 async function sincronizarTaxonomia(db, taxonomia) {
@@ -121,10 +129,25 @@ async function sincronizarTaxonomia(db, taxonomia) {
   console.log(`  -> ${areas.length} áreas médicas sincronizadas com sucesso em 'taxonomia_areas'.`);
 }
 
-async function sincronizarQuestoes(db, questoes) {
+async function sincronizarConquistas(db, conquistas) {
+  if (!conquistas || conquistas.length === 0) return;
+  console.log(`[3.5/4] Sincronizando ${conquistas.length} Conquistas em 'conquistas_catalogo'...`);
+  const batch = db.batch();
+  for (const c of conquistas) {
+    const docRef = db.collection('conquistas_catalogo').doc(c.codigo);
+    batch.set(docRef, {
+      ...c,
+      atualizadoEm: admin.firestore.FieldValue.serverTimestamp(),
+    }, { merge: true });
+  }
+  await batch.commit();
+  console.log(`  -> ${conquistas.length} conquistas sincronizadas com sucesso.`);
+}
+
+async function sincronizarQuestoes(db, questoes, totalConquistas) {
   console.log(`[4/4] Sincronizando ${questoes.length} Questões Médicas com o Cloud Firestore...`);
 
-  const BATCH_SIZE = 400; // Limite seguro abaixo de 500
+  const BATCH_SIZE = 200; // Seguro para payload com explicações completas em 5 seções
   const totalLotes = Math.ceil(questoes.length / BATCH_SIZE);
   let processadas = 0;
 
@@ -170,6 +193,8 @@ async function sincronizarQuestoes(db, questoes) {
     versao: 'PNA 4ª Edição',
     dataset: 'PNA_MED_PORTUGAL_MASTER',
     totalQuestoes: questoes.length,
+    totalConquistas: totalConquistas || 0,
+    explicacoesCompletas: true,
     sincronizadoEm: admin.firestore.FieldValue.serverTimestamp(),
     status: 'COMPLETO'
   }, { merge: true });
@@ -180,9 +205,10 @@ async function sincronizarQuestoes(db, questoes) {
 async function main() {
   try {
     const db = await initFirebase();
-    const { questoes, taxonomia } = await carregarDados();
+    const { questoes, taxonomia, conquistas } = await carregarDados();
     await sincronizarTaxonomia(db, taxonomia);
-    await sincronizarQuestoes(db, questoes);
+    await sincronizarConquistas(db, conquistas);
+    await sincronizarQuestoes(db, questoes, conquistas.length);
 
     console.log('\n============================================================');
     console.log('   SINCRONIZAÇÃO FINALIZADA COM SUCESSO!');

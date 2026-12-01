@@ -1,18 +1,23 @@
 'use client';
 
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import GlobalSearchModal from './GlobalSearchModal';
+import ReferenceValuesModal from './ReferenceValuesModal';
 
 export default function Navigation() {
   const pathname = usePathname();
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [refOpen, setRefOpen] = useState(false);
 
   const navItems = [
     { name: 'Início', path: '/', icon: 'dashboard' },
     { name: 'Explorar', path: '/explorar', icon: 'travel_explore' },
-    { name: 'Quizzes', path: '/quizzes', icon: 'bolt' },
-    { name: 'Desempenho', path: '/desempenho', icon: 'analytics' },
-    { name: 'Conquistas', path: '/conquistas', icon: 'military_tech' },
+    { name: 'Quiz Rápido', path: '/quizzes/rapido', icon: 'flash_on' },
+    { name: 'Treinos', path: '/quizzes', icon: 'quiz' },
+    { name: 'Desempenho', path: '/desempenho', icon: 'insights' },
+    { name: 'Conquistas', path: '/conquistas', icon: 'emoji_events' },
   ];
 
   const isActive = (path: string) => {
@@ -20,92 +25,145 @@ export default function Navigation() {
     return pathname.startsWith(path);
   };
 
+  // Atalhos Globais: Cmd+K / Ctrl+K (Busca) e Alt+R (Valores de Referência)
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
+        e.preventDefault();
+        setSearchOpen(prev => !prev);
+      }
+      if (e.altKey && (e.key === 'r' || e.key === 'R')) {
+        e.preventDefault();
+        setRefOpen(prev => !prev);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, []);
+
   return (
     <>
+      <GlobalSearchModal isOpen={searchOpen} onClose={() => setSearchOpen(false)} />
+      <ReferenceValuesModal isOpen={refOpen} onClose={() => setRefOpen(false)} />
+
       {/* ─── BARRA SUPERIOR DESKTOP (MD+) ────────────────────────────── */}
-      <header className="hidden md:flex items-center justify-between px-8 py-3.5 glass-nav sticky top-0 z-50 transition-all">
+      <header className="hidden md:flex items-center justify-between px-6 lg:px-8 py-3.5 clean-nav sticky top-0 z-40 transition-all">
         <Link href="/" className="flex items-center space-x-3 group">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-indigo via-indigo-500 to-yellow-400 p-0.5 shadow-lg shadow-indigo-500/20 group-hover:scale-105 transition-transform">
-            <div className="w-full h-full bg-surface-primary rounded-[10px] flex items-center justify-center">
-              <span className="material-symbols-outlined text-yellow-400 text-2xl">bolt</span>
-            </div>
+          <div className="w-9 h-9 rounded-lg bg-blue-600/15 border border-blue-500/30 flex items-center justify-center text-blue-400 group-hover:border-blue-400 transition-colors">
+            <span className="material-symbols-outlined text-xl">medical_services</span>
           </div>
           <div className="flex flex-col">
-            <span className="text-lg font-black tracking-wider text-white leading-none">PNA QUIZ</span>
-            <span className="text-[10px] font-bold text-yellow-400/80 tracking-widest uppercase mt-0.5">Edição 4ª — APNA</span>
+            <div className="flex items-center space-x-2">
+              <span className="text-base font-bold tracking-tight text-white leading-none">PNA QUIZ</span>
+              <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-blue-950 text-blue-300 border border-blue-800/40">4ª Edição</span>
+            </div>
+            <span className="text-[11px] font-medium text-slate-400 mt-0.5">Manuais de Especialidades APNA</span>
           </div>
         </Link>
 
-        <nav className="flex space-x-2 bg-surface-primary/60 p-1.5 rounded-2xl border border-white/5 backdrop-blur-md">
+        {/* Links Centrais */}
+        <nav className="flex space-x-1 bg-slate-900/80 p-1 rounded-xl border border-slate-800">
           {navItems.map((item) => {
             const active = isActive(item.path);
             return (
               <Link
                 key={item.path}
                 href={item.path}
-                className={`flex items-center space-x-2 px-4 py-2 rounded-xl text-xs font-bold transition-all duration-200 ${
+                className={`flex items-center space-x-2 px-3 py-1.5 rounded-lg text-xs font-medium transition-all ${
                   active
-                    ? 'bg-brand-indigo text-white shadow-md shadow-indigo-500/25 scale-[1.02]'
-                    : 'text-text-secondary hover:text-white hover:bg-white/5'
+                    ? 'bg-blue-600 text-white shadow-sm'
+                    : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/60'
                 }`}
               >
-                <span className={`material-symbols-outlined text-lg ${active ? 'text-yellow-400' : ''}`}>{item.icon}</span>
+                <span className="material-symbols-outlined text-base">{item.icon}</span>
                 <span>{item.name}</span>
               </Link>
             );
           })}
         </nav>
 
-        {/* Status Conexão / Nuvem */}
-        <div className="flex items-center space-x-2.5 text-xs text-text-secondary bg-surface-primary/80 px-3.5 py-2 rounded-xl border border-white/5 shadow-inner">
-          <span className="relative flex h-2.5 w-2.5">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-            <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
-          </span>
-          <span className="font-bold text-white text-[11px]">Firebase Cloud Sincronizado</span>
+        {/* Ferramentas e Atalhos Rápidos */}
+        <div className="flex items-center space-x-2.5">
+          {/* Botão Busca Cmd+K */}
+          <button
+            onClick={() => setSearchOpen(true)}
+            className="flex items-center space-x-2 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 hover:text-slate-200 hover:border-slate-700 transition-all text-xs"
+            title="Pesquisar questões (Ctrl+K)"
+          >
+            <span className="material-symbols-outlined text-sm">search</span>
+            <span>Buscar</span>
+            <kbd className="px-1 py-0.5 text-[10px] rounded bg-slate-800 font-mono text-slate-400 border border-slate-700">⌘K</kbd>
+          </button>
+
+          {/* Botão Valores Referência Alt+R */}
+          <button
+            onClick={() => setRefOpen(true)}
+            className="flex items-center space-x-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 hover:text-blue-400 hover:border-blue-500/40 transition-all text-xs"
+            title="Tabela de Valores de Referência (Alt+R)"
+          >
+            <span className="material-symbols-outlined text-sm">biotechnology</span>
+            <span>Valores Ref.</span>
+          </button>
+
+          {/* Selo do Banco Oficial */}
+          <div className="hidden lg:flex items-center space-x-2 text-xs text-slate-400 bg-slate-900/90 px-3 py-1.5 rounded-lg border border-slate-800">
+            <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
+            <span className="font-medium text-slate-300 text-[11px]">5.073 Questões</span>
+          </div>
         </div>
       </header>
 
       {/* ─── BARRA SUPERIOR MOBILE (< MD) ────────────────────────────── */}
-      <header className="flex md:hidden items-center justify-between px-4 py-2.5 glass-nav sticky top-0 z-40">
+      <header className="flex md:hidden items-center justify-between px-4 py-3 clean-nav sticky top-0 z-40">
         <Link href="/" className="flex items-center space-x-2.5">
-          <div className="w-8 h-8 rounded-lg bg-gradient-to-tr from-brand-indigo to-yellow-400 p-0.5 shadow-md shadow-indigo-500/20">
-            <div className="w-full h-full bg-surface-primary rounded-[6px] flex items-center justify-center">
-              <span className="material-symbols-outlined text-yellow-400 text-lg">bolt</span>
-            </div>
+          <div className="w-8 h-8 rounded-lg bg-blue-600/15 border border-blue-500/30 flex items-center justify-center text-blue-400">
+            <span className="material-symbols-outlined text-lg">medical_services</span>
           </div>
           <div className="flex flex-col">
-            <span className="text-sm font-black tracking-wider text-white leading-none">PNA QUIZ</span>
-            <span className="text-[9px] font-bold text-yellow-400/90 tracking-widest uppercase">4ª Edição APNA</span>
+            <div className="flex items-center space-x-1.5">
+              <span className="text-sm font-bold text-white leading-none">PNA QUIZ</span>
+              <span className="text-[9px] font-semibold px-1 rounded bg-blue-950 text-blue-300 border border-blue-800/40">4ª Ed.</span>
+            </div>
+            <span className="text-[10px] text-slate-400 mt-0.5">5.073 Questões</span>
           </div>
         </Link>
 
-        <div className="flex items-center space-x-1.5 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[10px] font-bold">
-          <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-          <span>Nuvem Ativa</span>
+        <div className="flex items-center space-x-2">
+          <button
+            onClick={() => setSearchOpen(true)}
+            className="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 active:scale-95 flex items-center justify-center transition-transform"
+            title="Buscar questões"
+            aria-label="Buscar questões"
+          >
+            <span className="material-symbols-outlined text-xl">search</span>
+          </button>
+          <button
+            onClick={() => setRefOpen(true)}
+            className="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 active:scale-95 flex items-center justify-center transition-transform"
+            title="Valores de Referência"
+            aria-label="Valores de Referência"
+          >
+            <span className="material-symbols-outlined text-xl">biotechnology</span>
+          </button>
         </div>
       </header>
 
-      {/* ─── BARRA INFERIOR FLUTUANTE MOBILE (TOUCH FRIENDLY) ────────── */}
-      <nav className="md:hidden fixed bottom-3 left-3 right-3 bg-slate-900/95 border border-white/10 flex justify-between items-center py-1.5 px-1.5 z-50 shadow-2xl rounded-2xl backdrop-blur-xl safe-bottom">
+      {/* ─── BARRA INFERIOR MOBILE ──────────────────────────────────── */}
+      <nav className="md:hidden fixed bottom-0 left-0 right-0 bg-[#05070B]/95 border-t border-slate-800/90 flex justify-around items-center pt-1.5 pb-[max(0.5rem,env(safe-area-inset-bottom))] px-1 z-40 backdrop-blur-xl">
         {navItems.map((item) => {
           const active = isActive(item.path);
           return (
             <Link
               key={item.path}
               href={item.path}
-              className={`flex-1 flex flex-col items-center justify-center py-1.5 px-1 min-h-[46px] rounded-xl text-[10px] font-bold transition-all active:scale-95 ${
+              className={`flex-1 min-h-[44px] flex flex-col items-center justify-center py-1 px-0.5 rounded-xl text-[9.5px] font-medium transition-all active:scale-95 ${
                 active
-                  ? 'text-yellow-400 bg-white/10 shadow-sm'
-                  : 'text-text-secondary hover:text-white'
+                  ? 'text-blue-400 bg-blue-500/10'
+                  : 'text-slate-400 hover:text-slate-200'
               }`}
             >
-              <span className={`material-symbols-outlined text-xl ${active ? 'text-yellow-400 scale-110' : ''}`}>
-                {item.icon}
-              </span>
-              <span className="tracking-tight mt-0.5 truncate max-w-[58px] text-center leading-none">
-                {item.name}
-              </span>
+              <span className="material-symbols-outlined text-[20px] mb-0.5">{item.icon}</span>
+              <span className="truncate max-w-full leading-tight">{item.name === 'Quiz Rápido' ? 'Rápido' : item.name}</span>
             </Link>
           );
         })}

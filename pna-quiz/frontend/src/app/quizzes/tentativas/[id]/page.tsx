@@ -3,7 +3,16 @@
 import React, { useEffect, useState } from 'react';
 import { useParams } from 'next/navigation';
 import Navigation from '@/components/Navigation';
-import { apiFetch } from '@/utils/api';
+import SpellCheckModal from '@/components/SpellCheckModal';
+import ExplanationModal from '@/components/ExplanationModal';
+import ClinicalExplanationView from '@/components/ClinicalExplanationView';
+import {
+  apiFetch,
+  corrigirOrtografiaComAi,
+  gerarExplicacaoComAi,
+  OrtografiaResponse,
+  ExplicacaoResponse,
+} from '@/utils/api';
 import Link from 'next/link';
 
 interface Alternativa {
@@ -49,6 +58,120 @@ export default function RevisarTentativa() {
   const { id: tentativaId } = useParams() as { id: string };
   const [tentativa, setTentativa] = useState<Tentativa | null>(null);
   const [carregando, setCarregando] = useState(true);
+
+  // Estados de IA na Revisão
+  const [spellCheckTarget, setSpellCheckTarget] = useState<Questao | null>(null);
+  const [spellCheckModalOpen, setSpellCheckModalOpen] = useState(false);
+  const [spellCheckResult, setSpellCheckResult] = useState<OrtografiaResponse | null>(null);
+  const [spellCheckLoading, setSpellCheckLoading] = useState(false);
+  const [spellCheckError, setSpellCheckError] = useState<string | null>(null);
+
+  const [explanationTarget, setExplanationTarget] = useState<Questao | null>(null);
+  const [explanationModalOpen, setExplanationModalOpen] = useState(false);
+  const [explanationResult, setExplanationResult] = useState<ExplicacaoResponse | null>(null);
+  const [explanationLoading, setExplanationLoading] = useState(false);
+  const [explanationError, setExplanationError] = useState<string | null>(null);
+
+  const [toast, setToast] = useState<{ mensagem: string; tipo: 'sucesso' | 'erro' } | null>(null);
+
+  const exibirToast = (mensagem: string, tipo: 'sucesso' | 'erro' = 'sucesso') => {
+    setToast({ mensagem, tipo });
+    setTimeout(() => {
+      setToast(null);
+    }, 4500);
+  };
+
+  const handleAbrirSpellCheck = async (q: Questao) => {
+    setSpellCheckTarget(q);
+    setSpellCheckResult(null);
+    setSpellCheckError(null);
+    setSpellCheckLoading(true);
+    setSpellCheckModalOpen(true);
+
+    try {
+      const res = await corrigirOrtografiaComAi(q.id, q.enunciado);
+      setSpellCheckResult(res);
+    } catch (err: any) {
+      setSpellCheckError(err.message || 'Falha ao processar correção ortográfica.');
+    } finally {
+      setSpellCheckLoading(false);
+    }
+  };
+
+  const handleReexecutarSpellCheck = async (chave?: string, model?: string) => {
+    if (!spellCheckTarget) return;
+    setSpellCheckError(null);
+    setSpellCheckLoading(true);
+
+    try {
+      const res = await corrigirOrtografiaComAi(spellCheckTarget.id, spellCheckTarget.enunciado, chave, model);
+      setSpellCheckResult(res);
+    } catch (err: any) {
+      setSpellCheckError(err.message || 'Falha ao processar correção ortográfica.');
+    } finally {
+      setSpellCheckLoading(false);
+    }
+  };
+
+  const handleAbrirExplicacao = async (q: Questao) => {
+    setExplanationTarget(q);
+    setExplanationResult(null);
+    setExplanationError(null);
+    setExplanationLoading(true);
+    setExplanationModalOpen(true);
+
+    try {
+      const res = await gerarExplicacaoComAi(q.id);
+      setExplanationResult(res);
+    } catch (err: any) {
+      setExplanationError(err.message || 'Falha ao gerar explicação médica.');
+    } finally {
+      setExplanationLoading(false);
+    }
+  };
+
+  const handleReexecutarExplicacao = async (chave?: string, model?: string) => {
+    if (!explanationTarget) return;
+    setExplanationError(null);
+    setExplanationLoading(true);
+
+    try {
+      const res = await gerarExplicacaoComAi(explanationTarget.id, chave, model);
+      setExplanationResult(res);
+    } catch (err: any) {
+      setExplanationError(err.message || 'Falha ao gerar explicação médica.');
+    } finally {
+      setExplanationLoading(false);
+    }
+  };
+
+  const handleAprovarSpellCheck = (enunciadoCorrigido: string) => {
+    if (!spellCheckTarget || !tentativa) return;
+    setTentativa({
+      ...tentativa,
+      respostas: tentativa.respostas.map((r) =>
+        r.questao.id === spellCheckTarget.id
+          ? { ...r, questao: { ...r.questao, enunciado: enunciadoCorrigido } }
+          : r
+      ),
+    });
+    setSpellCheckModalOpen(false);
+    exibirToast('Enunciado corrigido e salvo no banco de dados com sucesso!');
+  };
+
+  const handleAprovarExplicacao = (novaExplicacao: string) => {
+    if (!explanationTarget || !tentativa) return;
+    setTentativa({
+      ...tentativa,
+      respostas: tentativa.respostas.map((r) =>
+        r.questao.id === explanationTarget.id
+          ? { ...r, questao: { ...r.questao, explicacao: novaExplicacao } }
+          : r
+      ),
+    });
+    setExplanationModalOpen(false);
+    exibirToast('Explicação clínica salva no banco de dados com sucesso!');
+  };
 
   useEffect(() => {
     apiFetch<Tentativa>(`/api/tentativas/${tentativaId}`)
@@ -105,9 +228,9 @@ export default function RevisarTentativa() {
     <div className="min-h-screen bg-surface-primary pb-24 md:pb-6">
       <Navigation />
 
-      <main className="max-w-4xl mx-auto px-4 md:px-8 py-8 space-y-8">
+      <main className="max-w-4xl mx-auto px-3.5 sm:px-4 md:px-8 py-5 sm:py-8 space-y-6 sm:space-y-8">
         {/* Banner de Resultados */}
-        <section className="bg-surface-card p-6 md:p-8 rounded-2xl border border-surface-accent space-y-6">
+        <section className="bg-surface-card p-4 sm:p-6 md:p-8 rounded-2xl border border-surface-accent space-y-5 sm:space-y-6">
           <div className="flex justify-between items-start">
             <div className="space-y-1">
               <h2 className="text-xl md:text-2xl font-black text-white">Resumo do Desempenho</h2>
@@ -164,21 +287,41 @@ export default function RevisarTentativa() {
             {tentativa.respostas.map((resp, index) => {
               const q = resp.questao;
               return (
-                <div key={resp.id} className="bg-surface-card rounded-2xl border border-surface-accent p-6 space-y-4 shadow-sm">
+                <div key={resp.id} className="bg-surface-card rounded-2xl border border-surface-accent p-4 sm:p-6 space-y-4 shadow-sm">
                   {/* Cabeçalho da questão */}
-                  <div className="flex items-center justify-between">
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                     <span className="text-xs font-semibold text-text-secondary">
                       Questão {index + 1} de {tentativa.totalQuestoes}
                     </span>
-                    <span
-                      className={`inline-block px-3 py-1 rounded-full text-xs font-bold ${
-                        resp.correta
-                          ? 'bg-feedback-success/20 text-feedback-success'
-                          : 'bg-feedback-danger/20 text-feedback-danger'
-                      }`}
-                    >
-                      {resp.correta ? 'Acertou' : 'Errou'}
-                    </span>
+                    <div className="flex items-center flex-wrap gap-2">
+                      <button
+                        onClick={() => handleAbrirSpellCheck(q)}
+                        className="px-2.5 py-1 text-[11px] font-semibold text-amber-300 hover:text-white bg-amber-950/40 hover:bg-amber-900/60 border border-amber-800/50 rounded-lg flex items-center space-x-1 transition-all active:scale-95"
+                        title="Corrigir erros ortográficos sem alterar o sentido clínico"
+                      >
+                        <span className="material-symbols-outlined text-[13px]">spellcheck</span>
+                        <span>Ortografia (IA)</span>
+                      </button>
+
+                      <button
+                        onClick={() => handleAbrirExplicacao(q)}
+                        className="px-2.5 py-1 text-[11px] font-semibold text-indigo-300 hover:text-white bg-indigo-950/40 hover:bg-indigo-900/60 border border-indigo-800/50 rounded-lg flex items-center space-x-1 transition-all active:scale-95"
+                        title="Gerar ou auditar explicação médica no modelo PNA"
+                      >
+                        <span className="material-symbols-outlined text-[13px]">neurology</span>
+                        <span>Explicação PNA (IA)</span>
+                      </button>
+
+                      <span
+                        className={`inline-block px-3 py-1 rounded-full text-xs font-bold ${
+                          resp.correta
+                            ? 'bg-feedback-success/20 text-feedback-success'
+                            : 'bg-feedback-danger/20 text-feedback-danger'
+                        }`}
+                      >
+                        {resp.correta ? 'Acertou' : 'Errou'}
+                      </span>
+                    </div>
                   </div>
 
                   {/* Enunciado */}
@@ -221,24 +364,85 @@ export default function RevisarTentativa() {
                     })}
                   </div>
 
-                  {/* Explicação Clínica */}
-                  {q.explicacao && (
-                    <div className="mt-4 p-4 bg-surface-primary/80 border border-surface-accent/70 rounded-xl space-y-2.5">
-                      <h4 className="text-xs font-bold text-brand-indigo uppercase tracking-wider flex items-center space-x-1">
-                        <span className="material-symbols-outlined text-sm">clinical_notes</span>
-                        <span>Raciocínio Clínico & Explicação</span>
-                      </h4>
-                      <p className="text-text-secondary text-xs md:text-sm leading-relaxed whitespace-pre-line font-medium">
-                        {q.explicacao}
-                      </p>
+                  {/* Explicação Clínica e Análise de Alternativas */}
+                  <div className="mt-4 space-y-2.5">
+                    <div className="flex items-center justify-between">
+                      <span className="text-[11px] font-semibold text-slate-400">
+                        Gabarito Oficial e Revisão Clínica
+                      </span>
+                      <button
+                        onClick={() => handleAbrirExplicacao(q)}
+                        className="text-[11px] text-amber-400 hover:text-amber-300 font-semibold flex items-center space-x-1 transition-colors"
+                      >
+                        <span className="material-symbols-outlined text-xs">auto_awesome</span>
+                        <span>{q.explicacao ? 'Aprimorar com IA' : 'Gerar Explicação PNA'}</span>
+                      </button>
                     </div>
-                  )}
+                    {q.explicacao ? (
+                      <ClinicalExplanationView
+                        explicacao={q.explicacao}
+                        respostaCorreta={q.respostaCorreta}
+                        alternativas={q.alternativas}
+                      />
+                    ) : (
+                      <div className="p-4 bg-surface-primary/80 border border-surface-accent/70 rounded-xl">
+                        <p className="text-text-secondary/60 text-xs italic">
+                          Nenhuma explicação cadastrada para esta questão ainda. Clique em "Gerar Explicação PNA" para criar com o Gemini.
+                        </p>
+                      </div>
+                    )}
+                  </div>
                 </div>
               );
             })}
           </div>
         </section>
       </main>
+
+      {/* Modal de Correção Ortográfica */}
+      {spellCheckTarget && (
+        <SpellCheckModal
+          isOpen={spellCheckModalOpen}
+          onClose={() => setSpellCheckModalOpen(false)}
+          questaoId={spellCheckTarget.id}
+          enunciadoOriginal={spellCheckTarget.enunciado}
+          resultado={spellCheckResult}
+          loading={spellCheckLoading}
+          erro={spellCheckError}
+          onReexecutar={handleReexecutarSpellCheck}
+          onAprovado={handleAprovarSpellCheck}
+        />
+      )}
+
+      {/* Modal de Explicação PNA */}
+      {explanationTarget && (
+        <ExplanationModal
+          isOpen={explanationModalOpen}
+          onClose={() => setExplanationModalOpen(false)}
+          questaoId={explanationTarget.id}
+          resultado={explanationResult}
+          loading={explanationLoading}
+          erro={explanationError}
+          onReexecutar={handleReexecutarExplicacao}
+          onAprovado={handleAprovarExplicacao}
+        />
+      )}
+
+      {/* Toast Notification */}
+      {toast && (
+        <div
+          className={`fixed bottom-6 right-6 z-50 flex items-center space-x-2 px-4 py-3 rounded-xl shadow-2xl border text-sm font-medium animate-in fade-in slide-in-from-bottom-3 duration-200 ${
+            toast.tipo === 'sucesso'
+              ? 'bg-emerald-950/95 border-emerald-500/50 text-emerald-200'
+              : 'bg-red-950/95 border-red-500/50 text-red-200'
+          }`}
+        >
+          <span className="material-symbols-outlined text-base">
+            {toast.tipo === 'sucesso' ? 'check_circle' : 'error'}
+          </span>
+          <span>{toast.mensagem}</span>
+        </div>
+      )}
     </div>
   );
 }

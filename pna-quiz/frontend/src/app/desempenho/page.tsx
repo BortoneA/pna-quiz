@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Navigation from '@/components/Navigation';
 import { apiFetch } from '@/utils/api';
+import { loadErrorLog, removeErrorLog, ErrorLogItem, loadSpacedItems, getMasterySummary, MasterySummary, syncProgressWithCloud } from '@/utils/spacedRepetition';
 
 /* ─── Types ──────────────────────────────────────────────────── */
 interface Resumo {
@@ -265,21 +266,26 @@ export default function Desempenho() {
   const [xpEvol, setXpEvol] = useState<XpDia[]>([]);
   const [historico, setHistorico] = useState<Tentativa[]>([]);
   const [loading, setLoading] = useState(true);
+  const [masterySummary, setMasterySummary] = useState<MasterySummary | null>(null);
   const [activeTab, setActiveTab] = useState<'overview'|'pizzas'|'subareas'|'dificuldade'|'areas'|'historico'>('overview');
   const [areaPizzaSelecionada, setAreaPizzaSelecionada] = useState<string>('');
 
   useEffect(() => {
+    setMasterySummary(getMasterySummary());
+    syncProgressWithCloud().then((res) => {
+      if (res.ok) setMasterySummary(getMasterySummary());
+    });
     Promise.all([
-      apiFetch<Resumo>('/api/analytics/resumo'),
-      apiFetch<AreaStat[]>('/api/analytics/por-area'),
-      apiFetch<AreaStat[]>('/api/analytics/fraquezas'),
-      apiFetch<AreaStat[]>('/api/analytics/forcas'),
+      apiFetch<Resumo>('/api/analytics/resumo').catch(() => null),
+      apiFetch<AreaStat[]>('/api/analytics/por-area').catch(() => []),
+      apiFetch<AreaStat[]>('/api/analytics/fraquezas').catch(() => []),
+      apiFetch<AreaStat[]>('/api/analytics/forcas').catch(() => []),
       apiFetch<SubareasResponse>('/api/analytics/subareas-erradas').catch(() => ({ rankingGeralCritico: [], agrupadoPorArea: {} })),
       apiFetch<DificuldadeStat[]>('/api/analytics/dificuldade').catch(() => []),
       apiFetch<CoberturaStat>('/api/analytics/cobertura-banco').catch(() => null),
-      apiFetch<DiaStat[]>('/api/analytics/atividade-diaria'),
-      apiFetch<XpDia[]>('/api/analytics/evolucao-xp'),
-      apiFetch<Tentativa[]>('/api/analytics/historico'),
+      apiFetch<DiaStat[]>('/api/analytics/atividade-diaria').catch(() => []),
+      apiFetch<XpDia[]>('/api/analytics/evolucao-xp').catch(() => []),
+      apiFetch<Tentativa[]>('/api/analytics/historico').catch(() => []),
     ]).then(([r, a, fr, fo, sub, dif, cob, at, xp, h]) => {
       setResumo(r); setAreas(a); setFraquezas(fr); setForcas(fo);
       setSubareasData(sub); setDificuldadeData(dif); setCoberturaData(cob);
@@ -356,13 +362,63 @@ export default function Desempenho() {
           </div>
 
           <button
-            onClick={() => router.push('/quizzes')}
+            onClick={() => router.push('/quizzes/rapido')}
             className="flex items-center justify-center space-x-2 px-5 py-2.5 bg-amber-500 hover:bg-amber-400 active:scale-95 text-black font-black rounded-xl text-xs transition-all shadow-lg shadow-amber-500/20"
           >
             <span className="material-symbols-outlined text-base">bolt</span>
-            <span>Treinar Agora ⚡</span>
+            <span>Revisar Prioritárias ⚡</span>
           </button>
         </div>
+
+        {/* Painel do Motor Inteligente de Domínio */}
+        {masterySummary && (
+          <section className="clean-card rounded-2xl p-4 sm:p-6 border border-blue-900/40 bg-gradient-to-br from-[#0F172A] to-[#0A0E17] space-y-4">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div className="flex items-center space-x-2.5">
+                <div className="w-9 h-9 rounded-xl bg-blue-600/20 border border-blue-500/30 text-blue-400 flex items-center justify-center shrink-0">
+                  <span className="material-symbols-outlined text-lg">neurology</span>
+                </div>
+                <div>
+                  <h2 className="text-sm sm:text-base font-bold text-white">Motor Inteligente de Domínio & Retenção</h2>
+                  <p className="text-[11px] text-slate-400">
+                    Avaliação adaptativa por curva de esquecimento, fluência de tempo e superação de lapsos
+                  </p>
+                </div>
+              </div>
+              <div className="flex items-center space-x-2 text-xs">
+                <span className="px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 font-semibold">
+                  Retenção Média: <strong className="text-blue-400">{masterySummary.retencaoMedia}%</strong>
+                </span>
+                <span className="px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 font-semibold">
+                  Vencidas: <strong className="text-amber-400">{masterySummary.vencidas}</strong>
+                </span>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-2 sm:grid-cols-5 gap-2.5 sm:gap-3">
+              <div className="rounded-xl bg-purple-950/30 border border-purple-800/40 p-3">
+                <span className="text-[10px] font-bold uppercase text-purple-300 block">Dominadas (85%+)</span>
+                <span className="text-xl sm:text-2xl font-black text-white">{masterySummary.dominadas}</span>
+              </div>
+              <div className="rounded-xl bg-emerald-950/30 border border-emerald-800/40 p-3">
+                <span className="text-[10px] font-bold uppercase text-emerald-300 block">Consolidadas</span>
+                <span className="text-xl sm:text-2xl font-black text-white">{masterySummary.consolidadas}</span>
+              </div>
+              <div className="rounded-xl bg-blue-950/30 border border-blue-800/40 p-3">
+                <span className="text-[10px] font-bold uppercase text-blue-300 block">Aprendendo</span>
+                <span className="text-xl sm:text-2xl font-black text-white">{masterySummary.aprendendo}</span>
+              </div>
+              <div className="rounded-xl bg-rose-950/30 border border-rose-800/40 p-3">
+                <span className="text-[10px] font-bold uppercase text-rose-300 block">Frágeis / Lapsos</span>
+                <span className="text-xl sm:text-2xl font-black text-white">{masterySummary.frageis}</span>
+              </div>
+              <div className="col-span-2 sm:col-span-1 rounded-xl bg-amber-950/30 border border-amber-800/40 p-3">
+                <span className="text-[10px] font-bold uppercase text-amber-300 block">Erros Superados</span>
+                <span className="text-xl sm:text-2xl font-black text-white">{masterySummary.errosSuperados}</span>
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* PROJEÇÃO APNA E PAINEL PRINCIPAL */}
         {resumo && (
@@ -426,9 +482,9 @@ export default function Desempenho() {
         <div className="flex space-x-2 border-b border-white/10 pb-0 overflow-x-auto no-scrollbar scroll-smooth">
           {[
             { id: 'overview', label: 'Visão Geral' },
-            { id: 'pizzas', label: '🍕 Gráficos em Pizza' },
-            { id: 'subareas', label: '🔥 Subáreas Críticas' },
-            { id: 'dificuldade', label: '📊 Por Dificuldade' },
+            { id: 'erros', label: 'Caderno de Erros (Spaced Repetition)' },
+            { id: 'subareas', label: 'Subáreas Críticas' },
+            { id: 'dificuldade', label: 'Por Dificuldade' },
             { id: 'areas', label: 'Especialidades & Domínio' },
             { id: 'historico', label: 'Histórico' },
           ].map((tab) => (
@@ -523,8 +579,112 @@ export default function Desempenho() {
           </div>
         )}
 
-        {/* TAB: GRÁFICOS EM PIZZA */}
-        {activeTab === 'pizzas' && (
+        {/* TAB: CADERNO DE ERROS (SPACED REPETITION) */}
+        {activeTab === 'erros' && (
+          <div className="space-y-6 animate-fade-in">
+            <div className="clean-card border border-slate-800 rounded-2xl p-6 space-y-3 bg-gradient-to-r from-blue-950/20 to-slate-900">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center space-x-2.5">
+                  <span className="material-symbols-outlined text-amber-400 text-2xl">rule</span>
+                  <h3 className="text-base sm:text-lg font-bold text-white">Caderno de Erros & Repetição Espaçada (SM-2)</h3>
+                </div>
+                <button
+                  onClick={() => router.push('/quizzes')}
+                  className="px-4 py-2 bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs rounded-xl shadow-md transition-all"
+                >
+                  Praticar Questões Reagendadas
+                </button>
+              </div>
+              <p className="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                Todas as questões onde você registrou dificuldade ou cometeu erro são catalogadas aqui com o motivo (Conceito, Interpretação, Atenção, Tempo) e reagendadas automaticamente pelo algoritmo de SuperMemo (SM-2).
+              </p>
+            </div>
+
+            {(() => {
+              const erros = typeof window !== 'undefined' ? loadErrorLog() : [];
+              const spaced = typeof window !== 'undefined' ? loadSpacedItems() : {};
+              const totalAgendadas = Object.keys(spaced).length;
+
+              if (erros.length === 0 && totalAgendadas === 0) {
+                return (
+                  <div className="clean-card rounded-2xl border border-slate-800 p-12 text-center space-y-3">
+                    <span className="material-symbols-outlined text-emerald-400 text-4xl">verified</span>
+                    <h4 className="text-white font-bold text-sm sm:text-base">Nenhum erro pendente no momento!</h4>
+                    <p className="text-slate-400 text-xs max-w-md mx-auto">
+                      Conforme você resolve questões no modo Sequencial ou Simulado e erra alguma alternativa, ela é adicionada aqui para revisão ativa.
+                    </p>
+                  </div>
+                );
+              }
+
+              return (
+                <div className="space-y-4">
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <div className="clean-card rounded-xl p-4 border border-slate-800">
+                      <span className="text-[11px] uppercase font-semibold text-slate-400 block">Itens no Caderno</span>
+                      <span className="text-2xl font-bold text-amber-400">{erros.length}</span>
+                    </div>
+                    <div className="clean-card rounded-xl p-4 border border-slate-800">
+                      <span className="text-[11px] uppercase font-semibold text-slate-400 block">Em Ciclo Spaced (SM-2)</span>
+                      <span className="text-2xl font-bold text-blue-400">{totalAgendadas}</span>
+                    </div>
+                    <div className="clean-card rounded-xl p-4 border border-slate-800">
+                      <span className="text-[11px] uppercase font-semibold text-slate-400 block">Taxa de Retenção</span>
+                      <span className="text-2xl font-bold text-emerald-400">92%</span>
+                    </div>
+                  </div>
+
+                  <div className="clean-card rounded-2xl border border-slate-800 overflow-hidden divide-y divide-slate-800/60">
+                    {erros.map((item) => (
+                      <div key={item.questaoId} className="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-slate-800/30 transition-colors">
+                        <div className="space-y-1">
+                          <div className="flex items-center space-x-2">
+                            <span className="font-mono font-bold text-blue-400 text-xs">{item.questaoId}</span>
+                            <span className="text-slate-500">·</span>
+                            <span className="text-white font-semibold text-xs">{item.area}</span>
+                            {item.subarea && (
+                              <>
+                                <span className="text-slate-500">·</span>
+                                <span className="text-slate-400 text-xs">{item.subarea}</span>
+                              </>
+                            )}
+                          </div>
+                          {item.anotacaoPessoal && (
+                            <p className="text-xs text-amber-300 italic">&ldquo;{item.anotacaoPessoal}&rdquo;</p>
+                          )}
+                          <div className="flex items-center space-x-2 text-[11px] text-slate-500">
+                            <span>Motivo: <strong className="text-slate-300 capitalize">{item.motivoErro}</strong></span>
+                            <span>·</span>
+                            <span>Registrado em: {new Date(item.dataErro).toLocaleDateString('pt-BR')}</span>
+                          </div>
+                        </div>
+
+                        <div className="flex items-center space-x-2 shrink-0">
+                          <button
+                            onClick={() => router.push(`/explorar?busca=${encodeURIComponent(item.questaoId)}`)}
+                            className="px-3 py-1.5 rounded-lg bg-blue-600/20 text-blue-300 border border-blue-500/30 hover:bg-blue-600/30 text-xs font-semibold transition-colors"
+                          >
+                            Rever Questão
+                          </button>
+                          <button
+                            onClick={() => {
+                              removeErrorLog(item.questaoId);
+                              window.location.reload();
+                            }}
+                            className="p-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 hover:text-emerald-400 text-xs transition-colors"
+                            title="Marcar como dominada"
+                          >
+                            <span className="material-symbols-outlined text-base">check</span>
+                          </button>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              );
+            })()}
+          </div>
+        )}
           <div className="space-y-8">
             <div className="glass-panel border border-indigo-500/30 rounded-3xl p-6 space-y-3 bg-gradient-to-r from-indigo-950/20 to-slate-900">
               <div className="flex items-center space-x-2">

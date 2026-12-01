@@ -10,6 +10,23 @@ node_modules/
 !.env.example
 *serviceAccountKey.json
 serviceAccountKey.json
+*serviceAccountKey.zip
+
+# Backups and temporary audit/batch artifacts
+*.bak*
+*.backup*
+checkpoint_*.json
+temp_inspect.json
+scripts/temp_inspect.json
+scripts/anatomy_slice_*.json
+scripts/audit_diff_*.json
+scripts/audit_shard_*.json
+scripts/coherence_shard_*.json
+scripts/slice_*.json
+scripts/wave2_slice_*.json
+scripts/run_antigravity_batch_*.js
+scripts/eval_batch_*.json
+scripts/missing_*.json
 
 # Next.js and build outputs
 .next/

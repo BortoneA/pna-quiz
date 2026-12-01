@@ -1,5 +1,6 @@
-import { Injectable, BadRequestException } from '@nestjs/common';
+import { Injectable } from '@nestjs/common';
 import { PrismaService } from '../prisma/prisma.service';
+import { CATALOGO_CONQUISTAS, ConquistaCatalogoItem } from './conquistas.catalogo';
 
 @Injectable()
 export class ProgressoService {
@@ -114,60 +115,190 @@ export class ProgressoService {
     };
   }
 
-  // Lista completa de Conquistas do PNA Quiz
-  private readonly CATALOGO_CONQUISTAS = [
-    { codigo: 'FIRST_STEP', titulo: 'Primeiro Passo', descricao: 'Responder à primeira questão no PNA Quiz', categoria: 'PRATICA', icone: 'school', metaValor: 1, xpRecompensa: 50 },
-    { codigo: 'TEN_QUESTIONS', titulo: 'Aquecimento Clínico', descricao: 'Responder 10 questões no total', categoria: 'PRATICA', icone: 'bolt', metaValor: 10, xpRecompensa: 100 },
-    { codigo: 'CENTURION', titulo: 'Centurião PNA', descricao: 'Responder 100 questões no banco', categoria: 'PRATICA', icone: 'military_tech', metaValor: 100, xpRecompensa: 300 },
-    { codigo: 'MASTER_500', titulo: 'Master 500', descricao: 'Concluir 500 questões no aplicativo', categoria: 'PRATICA', icone: 'workspace_premium', metaValor: 500, xpRecompensa: 1000 },
-    { codigo: 'CONSISTENCY_3', titulo: 'Foco Inicial', descricao: 'Estudar por 3 dias seguidos', categoria: 'CONSISTENCIA', icone: 'local_fire_department', metaValor: 3, xpRecompensa: 150 },
-    { codigo: 'CONSISTENCY_7', titulo: 'Hábito Clínico', descricao: 'Estudar por 7 dias consecutivos', categoria: 'CONSISTENCIA', icone: 'calendar_month', metaValor: 7, xpRecompensa: 400 },
-    { codigo: 'SUPER_RAPIDO_PRO', titulo: 'Relâmpago Super Rápido', descricao: 'Responder 20 questões no Modo Super Rápido', categoria: 'MODOS', icone: 'flash_on', metaValor: 20, xpRecompensa: 250 },
-    { codigo: 'SIMULADO_PRO', titulo: 'Pronto para a Prova', descricao: 'Finalizar um simulado de 100 questões', categoria: 'MODOS', icone: 'assignment_turned_in', metaValor: 1, xpRecompensa: 500 },
-    { codigo: 'ACCURACY_80', titulo: 'Olho Clínico', descricao: 'Alcançar 80% ou mais de acerto em um quiz de 10+ questões', categoria: 'DESEMPENHO', icone: 'center_focus_strong', metaValor: 80, xpRecompensa: 350 },
-    { codigo: 'PERFECT_SCORE', titulo: 'Gabaritador Implacável', descricao: 'Concluir um quiz com 100% de acerto', categoria: 'DESEMPENHO', icone: 'verified', metaValor: 100, xpRecompensa: 600 },
-  ];
+  // Lista completa de Conquistas do PNA Quiz (210 conquistas)
+  private readonly CATALOGO_CONQUISTAS: ConquistaCatalogoItem[] = CATALOGO_CONQUISTAS;
 
-  // Verificar conquistas qualificadas pelo XP ou progresso
+  private async coletarMetricasUsuario(xpTotal: bigint) {
+    const [totalRespostas, totalAcertos, progresso, respostasDetalhadas, tentativasConcluidas] = await Promise.all([
+      this.prisma.tentativaResposta.count(),
+      this.prisma.tentativaResposta.count({ where: { correta: true } }),
+      this.prisma.progressoGeral.findUnique({ where: { id: 1 } }),
+      this.prisma.tentativaResposta.findMany({
+        select: {
+          questaoId: true,
+          correta: true,
+          questao: {
+            select: {
+              subarea: {
+                select: {
+                  capitulo: {
+                    select: {
+                      area: { select: { nome: true } },
+                    },
+                  },
+                },
+              },
+            },
+          },
+        },
+        orderBy: { respondidaEm: 'asc' },
+      }),
+      this.prisma.tentativa.findMany({
+        where: { status: 'concluido' },
+        select: {
+          totalQuestoes: true,
+          totalAcertos: true,
+          quiz: { select: { tipo: true } },
+        },
+      }),
+    ]);
+
+    const sequenciaDias = progresso?.sequenciaDias || 0;
+    const maiorSequencia = progresso?.maiorSequencia || 0;
+    const nivelAtual = progresso?.nivelAtual || 1;
+    const xpNum = Number(xpTotal);
+
+    // Calcular domínio inteligente por questão, erros superados, streak máximo e acertos por área
+    const porQuestao = new Map<string, { acertos: number; erros: number; seqAtual: number; jaErrou: boolean }>();
+    const porArea = new Map<string, number>();
+    let streakAtual = 0;
+    let streakMax = 0;
+
+    for (const r of respostasDetalhadas) {
+      if (r.correta) {
+        streakAtual += 1;
+        if (streakAtual > streakMax) streakMax = streakAtual;
+      } else {
+        streakAtual = 0;
+      }
+
+      const prev = porQuestao.get(r.questaoId) || { acertos: 0, erros: 0, seqAtual: 0, jaErrou: false };
+      if (r.correta) {
+        prev.acertos += 1;
+        prev.seqAtual += 1;
+      } else {
+        prev.erros += 1;
+        prev.seqAtual = 0;
+        prev.jaErrou = true;
+      }
+      porQuestao.set(r.questaoId, prev);
+
+      const areaNome = r.questao?.subarea?.capitulo?.area?.nome;
+      if (areaNome) {
+        porArea.set(areaNome, (porArea.get(areaNome) || 0) + 1);
+      }
+    }
+
+    let questoesDominadas = 0;
+    let questoesConsolidadas = 0;
+    let errosSuperados = 0;
+    let revisoesEspacadas = 0;
+
+    for (const [, st] of porQuestao) {
+      const total = st.acertos + st.erros;
+      if (total > 1) revisoesEspacadas += total - 1;
+      if (st.seqAtual >= 2 && st.acertos > st.erros) {
+        questoesConsolidadas += 1;
+      }
+      if (st.seqAtual >= 3 || (st.seqAtual >= 2 && st.erros === 0)) {
+        questoesDominadas += 1;
+      }
+      if (st.jaErrou && st.seqAtual >= 2) {
+        errosSuperados += 1;
+      }
+    }
+
+    let simuladosConcluidos = 0;
+    let melhorTaxaQuiz = 0;
+    for (const t of tentativasConcluidas) {
+      if (t.quiz?.tipo === 'simulado' || t.totalQuestoes >= 50) {
+        simuladosConcluidos += 1;
+      }
+      if (t.totalQuestoes >= 10) {
+        const taxa = Math.round((t.totalAcertos / t.totalQuestoes) * 100);
+        if (taxa > melhorTaxaQuiz) melhorTaxaQuiz = taxa;
+      }
+    }
+
+    return {
+      totalRespostas,
+      totalAcertos,
+      sequenciaDias,
+      maiorSequencia,
+      questoesDominadas,
+      questoesConsolidadas,
+      errosSuperados,
+      revisoesEspacadas,
+      simuladosConcluidos,
+      quizRapidoRespostas: totalRespostas,
+      streakAcertos: streakMax,
+      nivelAtual,
+      xpTotal: xpNum,
+      melhorTaxaQuiz,
+      porArea,
+    };
+  }
+
+  private getValorMetrica(metricas: Awaited<ReturnType<ProgressoService['coletarMetricasUsuario']>>, metricKey: string): number {
+    if (metricKey.startsWith('area:')) {
+      const areaNome = metricKey.slice(5);
+      return metricas.porArea.get(areaNome) || 0;
+    }
+    const val = (metricas as any)[metricKey];
+    return typeof val === 'number' ? val : 0;
+  }
+
+  // Verificar conquistas qualificadas pelo XP ou progresso (otimizado em lote)
   async verificarConquistas(xpTotal: bigint) {
-    const totalRespostas = await this.prisma.tentativaResposta.count();
-    const progresso = await this.prisma.progressoGeral.findUnique({ where: { id: 1 } });
-    const sequencia = progresso?.sequenciaDias || 0;
+    // 1. Garantir catálogo sincronizado no banco em lote
+    const existentes = await this.prisma.conquista.findMany({ select: { codigo: true } });
+    const existentesSet = new Set(existentes.map((e) => e.codigo));
+    const faltantes = this.CATALOGO_CONQUISTAS.filter((c) => !existentesSet.has(c.codigo));
 
+    if (faltantes.length > 0) {
+      await this.prisma.conquista.createMany({
+        data: faltantes.map((c) => ({
+          codigo: c.codigo,
+          titulo: c.titulo,
+          descricao: c.descricao,
+          categoria: c.categoria,
+          icone: c.icone,
+          metaValor: c.metaValor,
+          xpRecompensa: c.xpRecompensa,
+        })),
+        skipDuplicates: true,
+      });
+    }
+
+    // 2. Avaliar desbloqueios em lote
+    const metricas = await this.coletarMetricasUsuario(xpTotal);
+    const jaDesbloqueadas = new Set(
+      (await this.prisma.conquistaDesbloqueada.findMany({ select: { conquistaCodigo: true } })).map(
+        (cd) => cd.conquistaCodigo,
+      ),
+    );
+
+    const novasDesbloqueadas: ConquistaCatalogoItem[] = [];
     for (const c of this.CATALOGO_CONQUISTAS) {
-      await this.prisma.conquista.upsert({
-        where: { codigo: c.codigo },
-        update: { titulo: c.titulo, descricao: c.descricao, categoria: c.categoria, icone: c.icone, metaValor: c.metaValor, xpRecompensa: c.xpRecompensa },
-        create: c,
+      if (jaDesbloqueadas.has(c.codigo)) continue;
+      const valorAtual = this.getValorMetrica(metricas, c.metricKey);
+      if (valorAtual >= c.metaValor) {
+        novasDesbloqueadas.push(c);
+      }
+    }
+
+    if (novasDesbloqueadas.length > 0) {
+      await this.prisma.conquistaDesbloqueada.createMany({
+        data: novasDesbloqueadas.map((c) => ({ conquistaCodigo: c.codigo })),
+        skipDuplicates: true,
       });
 
-      const desbloqueada = await this.prisma.conquistaDesbloqueada.findUnique({
-        where: { conquistaCodigo: c.codigo },
-      });
-
-      if (!desbloqueada) {
-        let qualifica = false;
-
-        if (c.codigo === 'FIRST_STEP') qualifica = totalRespostas >= 1;
-        else if (c.codigo === 'TEN_QUESTIONS') qualifica = totalRespostas >= 10;
-        else if (c.codigo === 'CENTURION') qualifica = totalRespostas >= 100;
-        else if (c.codigo === 'MASTER_500') qualifica = totalRespostas >= 500;
-        else if (c.codigo === 'CONSISTENCY_3') qualifica = sequencia >= 3;
-        else if (c.codigo === 'CONSISTENCY_7') qualifica = sequencia >= 7;
-        else if (c.codigo === 'SUPER_RAPIDO_PRO') qualifica = totalRespostas >= 20;
-
-        if (qualifica) {
-          await this.prisma.conquistaDesbloqueada.create({
-            data: { conquistaCodigo: c.codigo },
-          });
-
-          await this.concederXp(
-            'CONQUISTA_DESBLOQUEADA',
-            c.xpRecompensa,
-            `achievement_${c.codigo}`,
-            { conquistaCodigo: c.codigo },
-          );
-        }
+      const xpBonusTotal = novasDesbloqueadas.reduce((acc, c) => acc + c.xpRecompensa, 0);
+      if (xpBonusTotal > 0) {
+        await this.prisma.progressoGeral.update({
+          where: { id: 1 },
+          data: { xpTotal: { increment: BigInt(xpBonusTotal) } },
+        });
       }
     }
   }
@@ -189,29 +320,24 @@ export class ProgressoService {
       });
     }
 
-    const totalRespostas = await this.prisma.tentativaResposta.count();
-    const sequencia = progresso.sequenciaDias || 0;
-
     await this.verificarConquistas(progresso.xpTotal);
 
+    // Recarregar progresso após eventuais bônus de conquistas
+    progresso = (await this.prisma.progressoGeral.findUnique({ where: { id: 1 } })) || progresso;
+    const metricas = await this.coletarMetricasUsuario(progresso.xpTotal);
+
     const xpTotalNum = Number(progresso.xpTotal);
-    const nivelAtual = progresso.nivelAtual;
+    const nivelAtual = this.getNivelPorXp(progresso.xpTotal);
     const xpAcumuladoNivelAtual = this.getXpParaNivelAcumulado(nivelAtual);
     const xpNecessarioProximo = this.getXpNecessarioParaNivel(nivelAtual);
-    const xpProgressoNivel = xpTotalNum - xpAcumuladoNivelAtual;
+    const xpProgressoNivel = Math.max(0, xpTotalNum - xpAcumuladoNivelAtual);
 
     const desbloqueadasMap = new Map(
       (await this.prisma.conquistaDesbloqueada.findMany()).map((cd) => [cd.conquistaCodigo, cd.desbloqueadaEm]),
     );
 
     const conquistasDetalhadas = this.CATALOGO_CONQUISTAS.map((c) => {
-      let valorAtual = 0;
-      if (c.codigo === 'FIRST_STEP' || c.codigo === 'TEN_QUESTIONS' || c.codigo === 'CENTURION' || c.codigo === 'MASTER_500' || c.codigo === 'SUPER_RAPIDO_PRO') {
-        valorAtual = totalRespostas;
-      } else if (c.codigo === 'CONSISTENCY_3' || c.codigo === 'CONSISTENCY_7') {
-        valorAtual = sequencia;
-      }
-
+      const valorBruto = this.getValorMetrica(metricas, c.metricKey);
       const estaDesbloqueada = desbloqueadasMap.has(c.codigo);
 
       return {
@@ -221,11 +347,11 @@ export class ProgressoService {
         categoria: c.categoria,
         icone: c.icone,
         metaValor: c.metaValor,
-        valorAtual: Math.min(valorAtual, c.metaValor),
+        valorAtual: Math.min(valorBruto, c.metaValor),
         xpRecompensa: c.xpRecompensa,
         desbloqueada: estaDesbloqueada,
         desbloqueadaEm: desbloqueadasMap.get(c.codigo) || null,
-        percentual: estaDesbloqueada ? 100 : Math.min(Math.round((valorAtual / c.metaValor) * 100), 100),
+        percentual: estaDesbloqueada ? 100 : Math.min(Math.round((valorBruto / c.metaValor) * 100), 100),
       };
     });
 
