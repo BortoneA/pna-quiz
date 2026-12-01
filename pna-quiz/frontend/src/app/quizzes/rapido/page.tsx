@@ -9,6 +9,7 @@ import ReferenceValuesModal from '@/components/ReferenceValuesModal';
 import ClinicalExplanationView from '@/components/ClinicalExplanationView';
 import FlashcardBuilderCard from '@/components/FlashcardBuilderCard';
 import ThemeMasteryPrompt from '@/components/ThemeMasteryPrompt';
+import AskProfessorModal from '@/components/AskProfessorModal';
 import {
   addErrorLog,
   recordQuestionPerformance,
@@ -710,6 +711,20 @@ export default function QuizRapidoPage() {
                 questaoId={questaoAtual.id}
                 area={questaoAtual.area}
                 subarea={questaoAtual.subarea}
+              />
+
+              <AskProfessorModal
+                questao={{
+                  id: questaoAtual.id,
+                  enunciado: questaoAtual.enunciado,
+                  opcoes: questaoAtual.alternativas,
+                  respostaCorreta: questaoAtual.respostaCorreta,
+                  explicacao: questaoAtual.explicacao,
+                  area: questaoAtual.area,
+                  subarea: questaoAtual.subarea,
+                  dificuldade: questaoAtual.dificuldade,
+                }}
+                respostaUsuario={respostaSelecionada}
               />
 
               {/* Caderno de Erros inline */}
