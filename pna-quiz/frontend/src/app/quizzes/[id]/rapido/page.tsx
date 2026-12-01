@@ -5,6 +5,8 @@ import { useRouter, useParams } from 'next/navigation';
 import confetti from 'canvas-confetti';
 import ReferenceValuesModal from '@/components/ReferenceValuesModal';
 import ClinicalExplanationView from '@/components/ClinicalExplanationView';
+import FlashcardBuilderCard from '@/components/FlashcardBuilderCard';
+import ThemeMasteryPrompt from '@/components/ThemeMasteryPrompt';
 import { recordQuestionPerformance, addErrorLog } from '@/utils/spacedRepetition';
 import { apiFetch } from '@/utils/api';
 
@@ -407,7 +409,7 @@ export default function SuperRapido() {
 
             {/* Enunciado do Caso Clínico */}
             <div className="clean-card rounded-2xl p-4 sm:p-7 border border-slate-800 space-y-3">
-              <p className="text-white text-[15px] sm:text-base leading-[1.65] font-medium selection:bg-blue-600 break-words">
+              <p className="text-white text-[15px] sm:text-base leading-[1.65] font-medium selection:bg-blue-600 break-words [overflow-wrap:anywhere] text-justify hyphens-auto">
                 {questaoAtual.enunciado}
               </p>
             </div>
@@ -505,6 +507,26 @@ export default function SuperRapido() {
                   explicacao={questaoAtual.explicacao}
                   respostaCorreta={questaoAtual.respostaCorreta}
                   alternativas={questaoAtual.alternativas}
+                />
+
+                <FlashcardBuilderCard
+                  key={questaoAtual.id}
+                  questaoId={questaoAtual.id}
+                  enunciado={questaoAtual.enunciado}
+                  respostaCorreta={questaoAtual.respostaCorreta}
+                  textoRespostaCorreta={
+                    questaoAtual.alternativas.find((a) => a.letra === questaoAtual.respostaCorreta)?.texto
+                  }
+                  explicacao={questaoAtual.explicacao}
+                  area={questaoAtual.subarea?.capitulo?.area?.nome}
+                  subarea={questaoAtual.subarea?.nome}
+                />
+
+                <ThemeMasteryPrompt
+                  key={`theme-${questaoAtual.id}`}
+                  questaoId={questaoAtual.id}
+                  area={questaoAtual.subarea?.capitulo?.area?.nome}
+                  subarea={questaoAtual.subarea?.nome}
                 />
 
                 {/* Modal sutil de Anotação no Caderno de Erros */}

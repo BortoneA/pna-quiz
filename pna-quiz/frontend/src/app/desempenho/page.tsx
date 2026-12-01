@@ -4,7 +4,21 @@ import React, { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Navigation from '@/components/Navigation';
 import { apiFetch } from '@/utils/api';
-import { loadErrorLog, removeErrorLog, ErrorLogItem, loadSpacedItems, getMasterySummary, MasterySummary, syncProgressWithCloud } from '@/utils/spacedRepetition';
+import {
+  loadErrorLog,
+  removeErrorLog,
+  ErrorLogItem,
+  loadSpacedItems,
+  getMasterySummary,
+  MasterySummary,
+  syncProgressWithCloud,
+  getErrorRadar,
+  ErrorRadarData,
+  RevisionTopicItem,
+  loadRevisionTopics,
+  toggleRevisionTopicStudied,
+  removeRevisionTopic,
+} from '@/utils/spacedRepetition';
 
 /* ─── Types ──────────────────────────────────────────────────── */
 interface Resumo {
@@ -233,22 +247,24 @@ function XpChart({ dados }: { dados: XpDia[] }) {
   const maxXp = Math.max(...dados.map((d) => d.xp), 1);
   const ultimos14 = dados.slice(-14);
   return (
-    <div className="flex items-end gap-2 h-24 pt-4">
-      {ultimos14.map((d) => {
-        const h = d.xp === 0 ? 4 : Math.max(8, Math.round((d.xp / maxXp) * 88));
-        return (
-          <div key={d.data} className="flex-1 flex flex-col items-center gap-1 group relative">
-            <div className="absolute -top-7 hidden group-hover:flex bg-slate-900 border border-white/10 text-[11px] text-white px-2 py-0.5 rounded-lg whitespace-nowrap z-20 shadow-xl">
-              {formatDate(d.data)}: {d.xp} XP
+    <div className="overflow-x-auto no-scrollbar">
+      <div className="flex items-end gap-1.5 sm:gap-2 h-24 pt-4 min-w-[320px]">
+        {ultimos14.map((d, idx) => {
+          const h = d.xp === 0 ? 4 : Math.max(8, Math.round((d.xp / maxXp) * 88));
+          return (
+            <div key={d.data} className={`flex-1 flex flex-col items-center gap-1 group relative ${idx < 7 ? 'hidden sm:flex' : 'flex'}`}>
+              <div className="absolute -top-7 hidden group-hover:flex bg-slate-900 border border-white/10 text-[11px] text-white px-2 py-0.5 rounded-lg whitespace-nowrap z-20 shadow-xl">
+                {formatDate(d.data)}: {d.xp} XP
+              </div>
+              <div
+                className="w-full rounded-t-md bg-gradient-to-t from-indigo-600 to-indigo-400 group-hover:from-indigo-500 group-hover:to-amber-400 transition-all shadow-md shadow-indigo-500/20"
+                style={{ height: `${h}px` }}
+              />
+              <span className="text-[10px] text-text-secondary opacity-60 font-semibold">{formatDate(d.data)}</span>
             </div>
-            <div
-              className="w-full rounded-t-md bg-gradient-to-t from-indigo-600 to-indigo-400 group-hover:from-indigo-500 group-hover:to-amber-400 transition-all shadow-md shadow-indigo-500/20"
-              style={{ height: `${h}px` }}
-            />
-            <span className="text-[10px] text-text-secondary opacity-60 font-semibold">{formatDate(d.data)}</span>
-          </div>
-        );
-      })}
+          );
+        })}
+      </div>
     </div>
   );
 }
@@ -267,35 +283,212 @@ export default function Desempenho() {
   const [historico, setHistorico] = useState<Tentativa[]>([]);
   const [loading, setLoading] = useState(true);
   const [masterySummary, setMasterySummary] = useState<MasterySummary | null>(null);
+  const [errorRadar, setErrorRadar] = useState<ErrorRadarData | null>(null);
+  const [revisionTopics, setRevisionTopics] = useState<RevisionTopicItem[]>([]);
   const [activeTab, setActiveTab] = useState<'overview'|'pizzas'|'subareas'|'dificuldade'|'areas'|'historico'>('overview');
   const [areaPizzaSelecionada, setAreaPizzaSelecionada] = useState<string>('');
 
   useEffect(() => {
-    setMasterySummary(getMasterySummary());
-    syncProgressWithCloud().then((res) => {
-      if (res.ok) setMasterySummary(getMasterySummary());
-    });
-    Promise.all([
-      apiFetch<Resumo>('/api/analytics/resumo').catch(() => null),
-      apiFetch<AreaStat[]>('/api/analytics/por-area').catch(() => []),
-      apiFetch<AreaStat[]>('/api/analytics/fraquezas').catch(() => []),
-      apiFetch<AreaStat[]>('/api/analytics/forcas').catch(() => []),
-      apiFetch<SubareasResponse>('/api/analytics/subareas-erradas').catch(() => ({ rankingGeralCritico: [], agrupadoPorArea: {} })),
-      apiFetch<DificuldadeStat[]>('/api/analytics/dificuldade').catch(() => []),
-      apiFetch<CoberturaStat>('/api/analytics/cobertura-banco').catch(() => null),
-      apiFetch<DiaStat[]>('/api/analytics/atividade-diaria').catch(() => []),
-      apiFetch<XpDia[]>('/api/analytics/evolucao-xp').catch(() => []),
-      apiFetch<Tentativa[]>('/api/analytics/historico').catch(() => []),
-    ]).then(([r, a, fr, fo, sub, dif, cob, at, xp, h]) => {
-      setResumo(r); setAreas(a); setFraquezas(fr); setForcas(fo);
-      setSubareasData(sub); setDificuldadeData(dif); setCoberturaData(cob);
-      setAtividade(at); setXpEvol(xp); setHistorico(h);
+    const computeAnalytics = (totalBanco = 150) => {
+      const items = Object.values(loadSpacedItems());
+      const summary = getMasterySummary();
+      setMasterySummary(summary);
+      setErrorRadar(getErrorRadar());
+      setRevisionTopics(loadRevisionTopics());
 
-      const chavesArea = Object.keys(sub?.agrupadoPorArea || {});
-      if (chavesArea.length > 0) {
+      const todayStr = new Date().toISOString().slice(0, 10);
+      let totalRespostas = 0;
+      let totalAcertos = 0;
+      let respostasHoje = 0;
+      let tempoTotal = 0;
+      let tempoCount = 0;
+
+      const areaMap: Record<string, { total: number; acertos: number; questoes: Set<string> }> = {};
+      const subareaMap: Record<string, { area: string; total: number; acertos: number }> = {};
+      const difMap: Record<string, { total: number; acertos: number }> = {
+        facil: { total: 0, acertos: 0 },
+        media: { total: 0, acertos: 0 },
+        dificil: { total: 0, acertos: 0 },
+      };
+      const dayMap: Record<string, { total: number; acertos: number; tempoSeg: number }> = {};
+
+      for (const item of items) {
+        const area = item.area || 'Geral';
+        const subarea = item.subarea || 'Geral';
+        const difRaw = (item.dificuldade || 'media').toLowerCase();
+        const dif = difRaw.includes('fac') ? 'facil' : difRaw.includes('dif') ? 'dificil' : 'media';
+
+        if (!areaMap[area]) areaMap[area] = { total: 0, acertos: 0, questoes: new Set() };
+        areaMap[area].questoes.add(item.questaoId);
+
+        const subKey = `${area}:::${subarea}`;
+        if (!subareaMap[subKey]) subareaMap[subKey] = { area, total: 0, acertos: 0 };
+
+        for (const h of item.history || []) {
+          const acertou = h.selectedOption === h.correctOption || h.grade >= 3;
+          totalRespostas++;
+          if (acertou) totalAcertos++;
+
+          const d = (h.date || '').slice(0, 10);
+          if (d === todayStr) respostasHoje++;
+          if (d) {
+            if (!dayMap[d]) dayMap[d] = { total: 0, acertos: 0, tempoSeg: 0 };
+            dayMap[d].total++;
+            if (acertou) dayMap[d].acertos++;
+            if (typeof h.tempoSeg === 'number') {
+              dayMap[d].tempoSeg += h.tempoSeg;
+              tempoTotal += h.tempoSeg;
+              tempoCount++;
+            }
+          }
+
+          areaMap[area].total++;
+          if (acertou) areaMap[area].acertos++;
+
+          subareaMap[subKey].total++;
+          if (acertou) subareaMap[subKey].acertos++;
+
+          difMap[dif].total++;
+          if (acertou) difMap[dif].acertos++;
+        }
+      }
+
+      const taxaAcertoGeral = totalRespostas > 0 ? Math.round((totalAcertos / totalRespostas) * 100) : 0;
+      const xp = totalAcertos * 15 + (totalRespostas - totalAcertos) * 5;
+      const nivel = Math.max(1, Math.floor(xp / 250) + 1);
+
+      setResumo({
+        totalRespostas,
+        totalAcertos,
+        taxaAcertoGeral,
+        xp,
+        nivel,
+        streakAtual: summary.streakAtual || 0,
+        metaDiaria: 20,
+        respostasHoje,
+      });
+
+      const areasList: AreaStat[] = Object.entries(areaMap)
+        .map(([areaNome, st], idx) => ({
+          areaId: idx + 1,
+          areaNome,
+          totalRespondidas: st.total,
+          totalAcertos: st.acertos,
+          taxaAcerto: st.total > 0 ? Math.round((st.acertos / st.total) * 100) : 0,
+        }))
+        .sort((a, b) => b.totalRespondidas - a.totalRespondidas);
+
+      setAreas(areasList);
+      const comRespostas = areasList.filter((a) => a.totalRespondidas > 0);
+      setFraquezas([...comRespostas].sort((a, b) => a.taxaAcerto - b.taxaAcerto).slice(0, 3));
+      setForcas([...comRespostas].sort((a, b) => b.taxaAcerto - a.taxaAcerto).slice(0, 3));
+
+      const agrupadoPorArea: Record<string, SubareaStat[]> = {};
+      const allSubs: SubareaStat[] = [];
+      for (const [key, st] of Object.entries(subareaMap)) {
+        const [, subareaNome] = key.split(':::');
+        const totalErros = st.total - st.acertos;
+        const taxaErro = st.total > 0 ? Math.round((totalErros / st.total) * 100) : 0;
+        const stat: SubareaStat = {
+          subareaNome,
+          areaNome: st.area,
+          totalRespondidas: st.total,
+          totalErros,
+          taxaErro,
+        };
+        if (!agrupadoPorArea[st.area]) agrupadoPorArea[st.area] = [];
+        agrupadoPorArea[st.area].push(stat);
+        if (totalErros > 0) allSubs.push(stat);
+      }
+      allSubs.sort((a, b) => b.totalErros - a.totalErros || b.taxaErro - a.taxaErro);
+      setSubareasData({ rankingGeralCritico: allSubs.slice(0, 10), agrupadoPorArea });
+
+      const chavesArea = Object.keys(agrupadoPorArea);
+      if (chavesArea.length > 0 && !areaPizzaSelecionada) {
         setAreaPizzaSelecionada(chavesArea[0]);
       }
-    }).catch(console.error).finally(() => setLoading(false));
+
+      setDificuldadeData(
+        (['facil', 'media', 'dificil'] as const).map((nivelKey) => {
+          const d = difMap[nivelKey];
+          return {
+            nivel: nivelKey,
+            totalRespondidas: d.total,
+            totalAcertos: d.acertos,
+            taxaAcerto: d.total > 0 ? Math.round((d.acertos / d.total) * 100) : 0,
+          };
+        })
+      );
+
+      const questoesVistas = items.length;
+      setCoberturaData({
+        totalBanco: Math.max(totalBanco, questoesVistas),
+        questoesVistas,
+        percentualCoberto: totalBanco > 0 ? Math.min(100, Math.round((questoesVistas / totalBanco) * 100)) : 0,
+        porArea: Object.entries(areaMap).map(([areaNome, st]) => ({
+          areaNome,
+          totalBancoArea: Math.max(st.questoes.size, 1),
+          vistasArea: st.questoes.size,
+          percentual: 100,
+        })),
+      });
+
+      const sortedDays = Object.keys(dayMap).sort();
+      setAtividade(
+        sortedDays.slice(-14).map((data) => ({
+          data,
+          total: dayMap[data].total,
+          acertos: dayMap[data].acertos,
+        }))
+      );
+
+      let xpAcum = 0;
+      setXpEvol(
+        sortedDays.slice(-14).map((data) => {
+          const d = dayMap[data];
+          xpAcum += d.acertos * 15 + (d.total - d.acertos) * 5;
+          return { data, xpAcumulado: xpAcum };
+        })
+      );
+
+      setHistorico(
+        sortedDays
+          .slice(-10)
+          .reverse()
+          .map((data, idx) => {
+            const d = dayMap[data];
+            return {
+              id: idx + 1,
+              quizId: 0,
+              quizTitulo: `Sessão de ${data}`,
+              areaNome: 'Misto',
+              pontuacao: d.total > 0 ? Math.round((d.acertos / d.total) * 100) : 0,
+              totalQuestoes: d.total,
+              acertos: d.acertos,
+              tempoTotalSeg: d.tempoSeg || d.total * 45,
+              finalizadaEm: data,
+            };
+          })
+      );
+    };
+
+    computeAnalytics();
+    setLoading(false);
+
+    fetch('/api/questoes?limit=1')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (data && typeof data.total === 'number' && data.total > 0) {
+          computeAnalytics(data.total);
+        }
+      })
+      .catch(() => {});
+
+    syncProgressWithCloud().then((res) => {
+      if (res.ok) {
+        computeAnalytics();
+      }
+    });
   }, []);
 
   if (loading) {
@@ -419,6 +612,218 @@ export default function Desempenho() {
             </div>
           </section>
         )}
+
+        {/* Radar de Erros por Área & Subárea */}
+        {errorRadar && (
+          <section className="clean-card rounded-2xl p-4 sm:p-6 border border-rose-900/40 bg-gradient-to-br from-[#1A0E16] to-[#0A0E17] space-y-5">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div className="flex items-center space-x-2.5">
+                <div className="w-9 h-9 rounded-xl bg-rose-600/20 border border-rose-500/35 text-rose-400 flex items-center justify-center shrink-0">
+                  <span className="material-symbols-outlined text-lg">radar</span>
+                </div>
+                <div>
+                  <h2 className="text-sm sm:text-base font-bold text-white">Radar de Erros (Áreas & Subáreas Críticas)</h2>
+                  <p className="text-[11px] text-slate-400">
+                    Captura automática das especialidades e subtemas onde você mais precisa de reforço
+                  </p>
+                </div>
+              </div>
+              <span className="px-2.5 py-1 rounded-lg bg-rose-950/60 border border-rose-800/50 text-rose-300 text-xs font-bold self-start sm:self-auto">
+                {errorRadar.totalErrosGeral} erro(s) mapeado(s)
+              </span>
+            </div>
+
+            {errorRadar.totalErrosGeral === 0 ? (
+              <div className="rounded-xl bg-slate-900/60 border border-slate-800 p-4 text-center text-xs text-slate-400">
+                Nenhum erro registrado ainda. Resolva questões no <strong className="text-white">Quiz Rápido</strong> para o Radar identificar automaticamente suas áreas e subáreas mais críticas.
+              </div>
+            ) : (
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                {/* Coluna 1: Áreas com Mais Erros */}
+                <div className="rounded-xl bg-slate-900/60 border border-slate-800/90 p-3.5 sm:p-4 space-y-3">
+                  <div className="flex items-center justify-between">
+                    <h3 className="text-xs font-bold uppercase tracking-wider text-rose-300 flex items-center space-x-1.5">
+                      <span className="material-symbols-outlined text-sm">warning</span>
+                      <span>Top Especialidades com Erros</span>
+                    </h3>
+                    <span className="text-[10px] text-slate-400">Toque em Treinar</span>
+                  </div>
+                  <div className="space-y-2.5">
+                    {errorRadar.areasCriticas.slice(0, 6).map((a, idx) => (
+                      <div key={a.area} className="rounded-xl bg-[#0D121D] border border-slate-800 p-3 space-y-2">
+                        <div className="flex items-center justify-between gap-2">
+                          <div className="flex items-center space-x-2 min-w-0">
+                            <span className="w-5 h-5 rounded-md bg-rose-500/20 text-rose-300 text-[10px] font-black flex items-center justify-center shrink-0">
+                              #{idx + 1}
+                            </span>
+                            <span className="text-xs sm:text-sm font-bold text-white truncate">{a.area}</span>
+                          </div>
+                          <button
+                            onClick={() => router.push(`/quizzes/rapido?area=${encodeURIComponent(a.area)}`)}
+                            className="px-2.5 py-1 rounded-lg bg-rose-600/20 hover:bg-rose-600/35 border border-rose-500/40 text-rose-200 text-[11px] font-semibold shrink-0 transition-colors"
+                          >
+                            Treinar
+                          </button>
+                        </div>
+                        <div className="flex items-center justify-between text-[11px] text-slate-400">
+                          <span>
+                            <strong className="text-rose-400">{a.totalErros}</strong> erro(s) em {a.totalRespondidas} resp. ({a.taxaErro}% erro)
+                          </span>
+                          {a.questoesFrageis > 0 && (
+                            <span className="text-amber-400 font-semibold">{a.questoesFrageis} frágil(eis)</span>
+                          )}
+                        </div>
+                        <div className="w-full h-1.5 rounded-full bg-slate-900 overflow-hidden">
+                          <div
+                            className="h-full rounded-full bg-gradient-to-r from-rose-600 to-amber-500"
+                            style={{ width: `${Math.min(100, Math.max(8, a.taxaErro))}%` }}
+                          />
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Coluna 2: Subáreas Críticas + Motivos */}
+                <div className="space-y-4">
+                  <div className="rounded-xl bg-slate-900/60 border border-slate-800/90 p-3.5 sm:p-4 space-y-3">
+                    <h3 className="text-xs font-bold uppercase tracking-wider text-amber-300 flex items-center space-x-1.5">
+                      <span className="material-symbols-outlined text-sm">target</span>
+                      <span>Subáreas Mais Erradas</span>
+                    </h3>
+                    {errorRadar.subareasCriticas.length === 0 ? (
+                      <p className="text-xs text-slate-400">
+                        As próximas questões respondidas registrarão automaticamente o detalhamento por subárea.
+                      </p>
+                    ) : (
+                      <div className="space-y-2">
+                        {errorRadar.subareasCriticas.slice(0, 6).map((s, idx) => (
+                          <div key={`${s.area}-${s.subarea}`} className="flex items-center justify-between gap-2 rounded-lg bg-[#0D121D] border border-slate-800 px-3 py-2">
+                            <div className="min-w-0">
+                              <div className="flex items-center space-x-1.5">
+                                <span className="text-[10px] font-black text-amber-400">#{idx + 1}</span>
+                                <span className="text-xs font-semibold text-white truncate">{s.subarea}</span>
+                              </div>
+                              <span className="text-[10px] text-slate-400 block truncate">{s.area}</span>
+                            </div>
+                            <div className="text-right shrink-0">
+                              <span className="text-xs font-bold text-rose-400 block">{s.totalErros} erro(s)</span>
+                              <span className="text-[10px] text-slate-400">{s.taxaErro}% erro</span>
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+
+                  {errorRadar.motivosErro.length > 0 && (
+                    <div className="rounded-xl bg-slate-900/60 border border-slate-800/90 p-3.5 sm:p-4 space-y-2.5">
+                      <h3 className="text-xs font-bold uppercase tracking-wider text-slate-300">Raio-X dos Motivos de Erro</h3>
+                      <div className="flex flex-wrap gap-2">
+                        {errorRadar.motivosErro.map((m) => (
+                          <span key={m.motivo} className="px-2.5 py-1 rounded-lg bg-[#0D121D] border border-slate-800 text-[11px] text-slate-300">
+                            {m.label}: <strong className="text-amber-400">{m.count}</strong> ({m.pct}%)
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </div>
+            )}
+          </section>
+        )}
+
+        {/* CADERNO DE REVISÃO */}
+        <section id="revisao" className="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-6">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            <div>
+              <h2 className="text-lg font-extrabold text-slate-900 flex items-center gap-2">
+                <span>📒</span> Caderno de Revisão
+              </h2>
+              <p className="text-xs text-slate-500 mt-0.5">
+                Temas marcados como &quot;Não domino&quot; durante a resolução de questões. Marque como estudado para riscar da lista.
+              </p>
+            </div>
+            {revisionTopics.length > 0 && (
+              <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 self-start sm:self-auto">
+                {revisionTopics.filter((t) => !t.estudado).length} por estudar
+              </span>
+            )}
+          </div>
+
+          {revisionTopics.length === 0 ? (
+            <div className="text-center py-6 bg-slate-50 rounded-xl border border-dashed border-slate-200">
+              <p className="text-sm text-slate-500">
+                Ainda não registou nenhum tema no Caderno de Revisão.
+              </p>
+              <p className="text-xs text-slate-400 mt-1">
+                Ao responder a uma questão, selecione &quot;Não&quot; em &quot;Você domina esse tema?&quot; para adicioná-lo aqui.
+              </p>
+            </div>
+          ) : (
+            <div className="space-y-2.5">
+              {revisionTopics.map((item) => (
+                <div
+                  key={item.id}
+                  className={`flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 rounded-xl border transition ${
+                    item.estudado
+                      ? 'bg-slate-50 border-slate-200 opacity-60'
+                      : 'bg-amber-50/40 border-amber-200'
+                  }`}
+                >
+                  <button
+                    type="button"
+                    onClick={() => setRevisionTopics(toggleRevisionTopicStudied(item.id))}
+                    className="flex items-start gap-3 text-left flex-1 min-w-0"
+                  >
+                    <span
+                      className={`mt-0.5 w-5 h-5 rounded-md border flex items-center justify-center shrink-0 text-xs font-bold ${
+                        item.estudado
+                          ? 'bg-emerald-500 border-emerald-500 text-white'
+                          : 'bg-white border-slate-300 text-transparent'
+                      }`}
+                    >
+                      ✓
+                    </span>
+                    <div className="min-w-0">
+                      <p
+                        className={`text-sm font-bold text-slate-900 break-words ${
+                          item.estudado ? 'line-through text-slate-500' : ''
+                        }`}
+                      >
+                        {item.subarea || item.area}
+                      </p>
+                      <p
+                        className={`text-xs text-slate-500 ${
+                          item.estudado ? 'line-through' : ''
+                        }`}
+                      >
+                        Área: {item.area}
+                      </p>
+                    </div>
+                  </button>
+                  <div className="flex items-center gap-2 shrink-0 self-end sm:self-center">
+                    <Link
+                      href={`/quizzes/rapido?area=${encodeURIComponent(item.area)}`}
+                      className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:bg-slate-50 transition"
+                    >
+                      Treinar
+                    </Link>
+                    <button
+                      type="button"
+                      onClick={() => setRevisionTopics(removeRevisionTopic(item.id))}
+                      className="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-rose-600 hover:bg-rose-50 transition"
+                      title="Remover do caderno"
+                    >
+                      Remover
+                    </button>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </section>
 
         {/* PROJEÇÃO APNA E PAINEL PRINCIPAL */}
         {resumo && (

@@ -263,7 +263,7 @@ export default function ClinicalExplanationView({
               <span className="material-symbols-outlined text-base">lightbulb</span>
               <span>Dica / Insight PNA</span>
             </div>
-            <p className="font-medium text-white/95">{renderMarkdownInline(trimmed)}</p>
+            <p className="font-medium text-white/95 text-justify hyphens-auto">{renderMarkdownInline(trimmed)}</p>
           </div>
         );
         continue;
@@ -279,7 +279,7 @@ export default function ClinicalExplanationView({
       }
 
       nodes.push(
-        <p key={`p-${i}`} className="text-[13px] sm:text-sm text-slate-300 leading-relaxed font-normal break-words">
+        <p key={`p-${i}`} className="text-[13px] sm:text-sm text-slate-300 leading-relaxed font-normal break-words [overflow-wrap:anywhere] text-justify hyphens-auto">
           {renderMarkdownInline(trimmed)}
         </p>
       );
@@ -394,7 +394,7 @@ export default function ClinicalExplanationView({
                     Incorreta
                   </span>
                 </div>
-                <div className="text-slate-300 leading-relaxed pl-0 sm:pl-8 font-normal break-words">
+                <div className="text-slate-300 leading-relaxed pl-0 sm:pl-8 font-normal break-words text-justify hyphens-auto">
                   {renderMarkdownInline(item.explicacao)}
                 </div>
               </div>
@@ -422,7 +422,7 @@ export default function ClinicalExplanationView({
                       Correta
                     </span>
                   </div>
-                  <div className="text-slate-300 leading-relaxed pl-0 sm:pl-8 font-normal break-words">
+                  <div className="text-slate-300 leading-relaxed pl-0 sm:pl-8 font-normal break-words text-justify hyphens-auto">
                     {renderMarkdownInline(alternativaCorretaObj.explicacao)}
                   </div>
                 </div>
@@ -449,7 +449,7 @@ export default function ClinicalExplanationView({
             </div>
 
             {alternativaCorretaObj && (
-              <div className="bg-emerald-950/30 rounded-xl p-3.5 sm:p-4 border border-emerald-800/40 text-[13px] sm:text-sm text-emerald-200/90 leading-relaxed font-medium break-words">
+              <div className="bg-emerald-950/30 rounded-xl p-3.5 sm:p-4 border border-emerald-800/40 text-[13px] sm:text-sm text-emerald-200/90 leading-relaxed font-medium break-words text-justify hyphens-auto">
                 {renderMarkdownInline(alternativaCorretaObj.explicacao)}
               </div>
             )}
@@ -516,7 +516,7 @@ export default function ClinicalExplanationView({
                             >
                               {d.letra}
                             </span>
-                            <div className="flex-1 min-w-0 break-words">
+                            <div className="flex-1 min-w-0 break-words text-justify hyphens-auto">
                               {d.titulo && (
                                 <strong className={`block mb-0.5 ${d.isCorreta ? 'text-emerald-300' : 'text-rose-300'}`}>
                                   {d.titulo}

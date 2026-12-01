@@ -441,7 +441,7 @@ export default function Explorar() {
           <section className={`lg:col-span-8 space-y-6 ${abaMobile === 'questoes' ? 'block' : 'hidden lg:block'}`}>
             
             {/* Barra de Busca e Filtros */}
-            <div className="bg-surface-card rounded-3xl border border-surface-accent p-4 sm:p-6 space-y-4 shadow-xl">
+            <div className="bg-surface-card rounded-2xl sm:rounded-3xl border border-surface-accent p-3.5 sm:p-6 space-y-3.5 sm:space-y-4 shadow-xl">
               <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-3">
                 {/* Campo de Busca Textual */}
                 <div className="flex-1 relative">
@@ -599,7 +599,7 @@ export default function Explorar() {
                       </div>
 
                       {/* Enunciado */}
-                      <p className="text-white text-xs sm:text-sm md:text-base leading-relaxed font-semibold">
+                      <p className="text-white text-xs sm:text-sm md:text-base leading-relaxed font-semibold text-justify hyphens-auto">
                         {q.enunciado}
                       </p>
 

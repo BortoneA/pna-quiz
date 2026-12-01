@@ -1,9 +1,9 @@
 import { NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
-import { createRequire } from 'module';
 
 export const dynamic = 'force-dynamic';
+export const runtime = 'nodejs';
 
 function getFirestoreAdmin() {
   const rootDir = path.resolve(process.cwd(), '..', '..');
@@ -19,10 +19,11 @@ function getFirestoreAdmin() {
   }
 
   const adminPath = path.join(rootDir, 'scripts', 'node_modules', 'firebase-admin');
-  const req = createRequire(import.meta.url);
-  const admin = req(fs.existsSync(adminPath) ? adminPath : 'firebase-admin');
+  const nodeRequire = eval('require') as NodeRequire;
+  const admin = nodeRequire(fs.existsSync(adminPath) ? adminPath : 'firebase-admin');
 
-  if (!admin.apps.length) {
+  const firstInit = !admin.apps.length;
+  if (firstInit) {
     const serviceAccount = JSON.parse(fs.readFileSync(keyPath, 'utf8'));
     admin.initializeApp({
       credential: admin.credential.cert(serviceAccount),
@@ -30,7 +31,9 @@ function getFirestoreAdmin() {
   }
 
   const db = admin.firestore();
-  db.settings({ ignoreUndefinedProperties: true });
+  if (firstInit) {
+    db.settings({ ignoreUndefinedProperties: true });
+  }
   return { db, admin };
 }
 
@@ -45,6 +48,8 @@ export async function GET() {
     return NextResponse.json({
       spacedItems: data.spacedItems || {},
       errorLog: data.errorLog || [],
+      flashcards: data.flashcards || [],
+      revisionTopics: data.revisionTopics || [],
       xpTotal: data.xpTotal || 0,
       nivelAtual: data.nivelAtual || 1,
       sequenciaDias: data.sequenciaDias || 0,
@@ -61,8 +66,10 @@ export async function GET() {
 export async function POST(request: Request) {
   try {
     const body = await request.json();
-    const localSpaced: Record<string, any> = body.spacedItems || {};
-    const localErrors: any[] = Array.isArray(body.errorLog) ? body.errorLog : [];
+    const localSpaced: Record<string, any> | undefined = body.spacedItems;
+    const localErrors: any[] | undefined = Array.isArray(body.errorLog) ? body.errorLog : undefined;
+    const localFlashcards: any[] | undefined = Array.isArray(body.flashcards) ? body.flashcards : undefined;
+    const localRevisionTopics: any[] | undefined = Array.isArray(body.revisionTopics) ? body.revisionTopics : undefined;
 
     const { db, admin } = getFirestoreAdmin();
     const docRef = db.collection('progresso_usuario').doc('principal');
@@ -72,20 +79,43 @@ export async function POST(request: Request) {
 
     // Mesclar itens de domínio mantendo o histórico mais completo/recente por questão
     const mergedSpaced: Record<string, any> = { ...cloudSpaced };
-    for (const [qId, item] of Object.entries(localSpaced)) {
-      const cloudItem = cloudSpaced[qId];
-      if (!cloudItem) {
-        mergedSpaced[qId] = item;
-      } else {
-        const localLen = Array.isArray(item?.history) ? item.history.length : 0;
-        const cloudLen = Array.isArray(cloudItem?.history) ? cloudItem.history.length : 0;
-        const localDate = item?.lastReviewedDate || '';
-        const cloudDate = cloudItem?.lastReviewedDate || '';
-        if (localLen > cloudLen || (localLen === cloudLen && localDate > cloudDate)) {
+    if (localSpaced) {
+      for (const [qId, item] of Object.entries(localSpaced)) {
+        const cloudItem = cloudSpaced[qId];
+        if (!cloudItem) {
           mergedSpaced[qId] = item;
+        } else {
+          const localLen = Array.isArray(item?.history) ? item.history.length : 0;
+          const cloudLen = Array.isArray(cloudItem?.history) ? cloudItem.history.length : 0;
+          const localDate = item?.lastReviewedDate || '';
+          const cloudDate = cloudItem?.lastReviewedDate || '';
+          if (localLen > cloudLen || (localLen === cloudLen && localDate > cloudDate)) {
+            mergedSpaced[qId] = item;
+          }
         }
       }
     }
+
+    // Mesclar flashcards Anki mantendo o histórico de revisões mais completo por ID
+    const cloudFlashcards: any[] = Array.isArray(existingData.flashcards) ? existingData.flashcards : [];
+    const fcMap = new Map<string, any>();
+    for (const c of cloudFlashcards) {
+      if (c?.id) fcMap.set(c.id, c);
+    }
+    if (localFlashcards) {
+      for (const lc of localFlashcards) {
+        if (!lc?.id) continue;
+        const cc = fcMap.get(lc.id);
+        if (!cc) {
+          fcMap.set(lc.id, lc);
+        } else {
+          const lLen = Array.isArray(lc.reviewHistory) ? lc.reviewHistory.length : 0;
+          const cLen = Array.isArray(cc.reviewHistory) ? cc.reviewHistory.length : 0;
+          if (lLen >= cLen) fcMap.set(lc.id, lc);
+        }
+      }
+    }
+    const mergedFlashcards = Array.from(fcMap.values());
 
     // Calcular totais a partir do histórico mesclado
     let totalRespostas = 0;
@@ -100,10 +130,15 @@ export async function POST(request: Request) {
     const xpCalculado = Math.max(existingData.xpTotal || 0, totalAcertos * 25 + (totalRespostas - totalAcertos) * 5);
     const nivelCalculado = Math.max(existingData.nivelAtual || 1, Math.floor(Math.sqrt(xpCalculado / 100)) + 1);
 
+    const finalErrors = localErrors !== undefined ? localErrors.slice(0, 500) : existingData.errorLog || [];
+    const finalRevisionTopics = localRevisionTopics !== undefined ? localRevisionTopics : existingData.revisionTopics || [];
+
     await docRef.set(
       {
         spacedItems: mergedSpaced,
-        errorLog: localErrors.slice(0, 500),
+        errorLog: finalErrors,
+        flashcards: mergedFlashcards,
+        revisionTopics: finalRevisionTopics,
         totalRespostas,
         totalAcertos,
         xpTotal: xpCalculado,
@@ -116,7 +151,9 @@ export async function POST(request: Request) {
     return NextResponse.json({
       ok: true,
       spacedItems: mergedSpaced,
-      errorLog: localErrors.slice(0, 500),
+      errorLog: finalErrors,
+      flashcards: mergedFlashcards,
+      revisionTopics: finalRevisionTopics,
       totalRespostas,
       totalAcertos,
       xpTotal: xpCalculado,

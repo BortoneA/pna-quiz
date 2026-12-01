@@ -325,7 +325,7 @@ export default function RevisarTentativa() {
                   </div>
 
                   {/* Enunciado */}
-                  <p className="text-white text-sm md:text-base leading-relaxed font-semibold">
+                  <p className="text-white text-sm md:text-base leading-relaxed font-semibold text-justify hyphens-auto">
                     {q.enunciado}
                   </p>
 

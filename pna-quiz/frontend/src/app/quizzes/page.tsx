@@ -95,7 +95,7 @@ export default function Quizzes() {
     <div className="min-h-screen bg-[#0A0E17] text-slate-100 pb-32 md:pb-16">
       <Navigation />
 
-      <main className="max-w-4xl mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-10 space-y-6 md:space-y-8 animate-fade-in">
+      <main className="max-w-4xl mx-auto px-3.5 sm:px-6 md:px-8 py-4 sm:py-6 md:py-10 space-y-4 sm:space-y-6 md:space-y-8 animate-fade-in">
         {/* Cabeçalho de Sessão */}
         <div className="space-y-1">
           <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-white">Central de Treino e Simulação</h1>
@@ -105,34 +105,34 @@ export default function Quizzes() {
         </div>
 
         {/* ─── QUIZ RÁPIDO (Nova secção) ─────────────────────────── */}
-        <section className="clean-card rounded-2xl border border-blue-900/40 bg-gradient-to-r from-blue-950/40 to-transparent p-5 sm:p-6 space-y-3">
-          <div className="flex items-center justify-between flex-wrap gap-3">
-            <div className="flex items-center space-x-3">
+        <section className="clean-card rounded-2xl border border-blue-900/40 bg-gradient-to-r from-blue-950/40 to-transparent p-4 sm:p-6 space-y-3.5">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="flex items-start sm:items-center space-x-3">
               <div className="w-10 h-10 rounded-xl bg-blue-600/20 border border-blue-500/40 text-blue-400 flex items-center justify-center shrink-0">
                 <span className="material-symbols-outlined text-2xl">flash_on</span>
               </div>
               <div>
                 <div className="flex items-center space-x-2">
                   <h2 className="text-base sm:text-lg font-bold text-white">Quiz Rápido</h2>
-                  <span className="text-[10px] font-semibold px-2 py-0.5 rounded bg-blue-600 text-white border border-blue-500/40">Novo</span>
+                  <span className="text-[10px] font-semibold px-2 py-0.5 rounded bg-blue-600 text-white border border-blue-500/40">Domínio IA</span>
                 </div>
-                <p className="text-slate-400 text-xs mt-0.5">
-                  Questões aleatórias, uma a uma, sem repetição — com registo automático no Caderno de Erros.
+                <p className="text-slate-400 text-xs mt-0.5 leading-relaxed">
+                  Questões priorizadas pelo motor inteligente, uma a uma, com registo no Caderno de Erros.
                 </p>
               </div>
             </div>
             <Link
               href="/quizzes/rapido"
-              className="flex items-center space-x-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-500 active:scale-[0.99] text-white font-semibold rounded-xl text-sm transition-all shadow-md shadow-blue-900/30 shrink-0"
+              className="w-full sm:w-auto flex items-center justify-center space-x-2 px-5 py-3 sm:py-2.5 bg-blue-600 hover:bg-blue-500 active:scale-[0.99] text-white font-semibold rounded-xl text-sm transition-all shadow-md shadow-blue-900/30 shrink-0 min-h-[44px]"
             >
               <span className="material-symbols-outlined text-base">play_arrow</span>
-              <span>Iniciar</span>
+              <span>Iniciar Quiz Rápido</span>
             </Link>
           </div>
         </section>
 
         {/* ─── MODO TREINO SEQUENCIAL (1 a 1) ────────────────────────── */}
-        <section className="clean-card rounded-2xl border border-slate-800 p-5 sm:p-7 space-y-4">
+        <section className="clean-card rounded-2xl border border-slate-800 p-4 sm:p-7 space-y-4">
           <div className="flex items-start justify-between gap-4">
             <div className="flex items-center space-x-3.5">
               <div className="w-10 h-10 rounded-xl bg-blue-600/15 border border-blue-500/30 text-blue-400 flex items-center justify-center shrink-0">

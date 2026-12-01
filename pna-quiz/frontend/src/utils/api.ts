@@ -3,7 +3,11 @@ export const getApiUrl = () => {
     return process.env.NEXT_PUBLIC_API_URL;
   }
   if (typeof window !== 'undefined') {
-    const hostname = window.location.hostname;
+    const { hostname, protocol } = window.location;
+    // Em túnel HTTPS (ex: trycloudflare.com) não existe porta 3001 exposta
+    if (protocol === 'https:') {
+      return '';
+    }
     if (hostname && hostname !== 'localhost' && hostname !== '127.0.0.1') {
       return `http://${hostname}:3001`;
     }
@@ -28,8 +32,12 @@ export const setStoredGeminiApiKey = (key: string): void => {
   }
 };
 
-export async function apiFetch<T>(endpoint: string, options?: RequestInit, retries = 3): Promise<T> {
+export async function apiFetch<T>(endpoint: string, options?: RequestInit, retries = 1): Promise<T> {
   const baseUrl = getApiUrl();
+  if (!baseUrl && typeof window !== 'undefined' && window.location.protocol === 'https:') {
+    throw new Error('Backend local indisponível em modo túnel HTTPS; usando fallback em nuvem.');
+  }
+
   const cleanEndpoint = endpoint.startsWith('/') ? endpoint : `/${endpoint}`;
   const url = `${baseUrl}${cleanEndpoint}`;
   
@@ -42,11 +50,15 @@ export async function apiFetch<T>(endpoint: string, options?: RequestInit, retri
   };
 
   for (let attempt = 0; attempt <= retries; attempt++) {
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 3500);
     try {
       const response = await fetch(url, {
         ...options,
         headers,
+        signal: controller.signal,
       });
+      clearTimeout(timeoutId);
 
       if (!response.ok) {
         const errorData = await response.json().catch(() => ({}));
@@ -55,12 +67,13 @@ export async function apiFetch<T>(endpoint: string, options?: RequestInit, retri
 
       return await response.json() as Promise<T>;
     } catch (err: any) {
-      if (attempt < retries && (err.name === 'TypeError' || err.message.includes('fetch'))) {
-        await new Promise((res) => setTimeout(res, 600));
+      clearTimeout(timeoutId);
+      if (attempt < retries && (err.name === 'TypeError' || err.name === 'AbortError' || err.message?.includes('fetch'))) {
+        await new Promise((res) => setTimeout(res, 300));
         continue;
       }
 
-      if (err.name === 'TypeError' || err.message.includes('fetch')) {
+      if (err.name === 'TypeError' || err.name === 'AbortError' || err.message?.includes('fetch')) {
         throw new Error(`Não foi possível conectar à API (${baseUrl}). Verifique a conexão com o servidor.`);
       }
       throw err;

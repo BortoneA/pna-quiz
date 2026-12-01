@@ -408,7 +408,7 @@ export default function ResolverQuiz() {
 
         {/* Enunciado */}
         <div className="clean-card rounded-2xl p-4 sm:p-7 border border-slate-800 space-y-3">
-          <p className="text-white text-[15px] sm:text-base leading-[1.65] font-medium selection:bg-blue-600 break-words">
+          <p className="text-white text-[15px] sm:text-base leading-[1.65] font-medium selection:bg-blue-600 break-words [overflow-wrap:anywhere] text-justify hyphens-auto">
             {currentQuestao.enunciado}
           </p>
         </div>

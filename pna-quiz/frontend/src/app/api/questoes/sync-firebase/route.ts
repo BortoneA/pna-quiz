@@ -1,9 +1,9 @@
 import { NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
-import { createRequire } from 'module';
 
 export const dynamic = 'force-dynamic';
+export const runtime = 'nodejs';
 
 function getFirestoreAdmin() {
   const rootDir = path.resolve(process.cwd(), '..', '..');
@@ -19,10 +19,11 @@ function getFirestoreAdmin() {
   }
 
   const adminPath = path.join(rootDir, 'scripts', 'node_modules', 'firebase-admin');
-  const req = createRequire(import.meta.url);
-  const admin = req(fs.existsSync(adminPath) ? adminPath : 'firebase-admin');
+  const nodeRequire = eval('require') as NodeRequire;
+  const admin = nodeRequire(fs.existsSync(adminPath) ? adminPath : 'firebase-admin');
 
-  if (!admin.apps.length) {
+  const firstInit = !admin.apps.length;
+  if (firstInit) {
     const serviceAccount = JSON.parse(fs.readFileSync(keyPath, 'utf8'));
     admin.initializeApp({
       credential: admin.credential.cert(serviceAccount),
@@ -30,7 +31,9 @@ function getFirestoreAdmin() {
   }
 
   const db = admin.firestore();
-  db.settings({ ignoreUndefinedProperties: true });
+  if (firstInit) {
+    db.settings({ ignoreUndefinedProperties: true });
+  }
   return { db, admin };
 }
 

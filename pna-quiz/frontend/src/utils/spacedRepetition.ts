@@ -16,6 +16,7 @@ export interface SpacedHistoryEntry {
 export interface SpacedItem {
   questaoId: string;
   area?: string;
+  subarea?: string;
   dificuldade?: string;
   repetition: number;     // repetições consecutivas corretas
   intervalDays: number;   // intervalo atual em dias
@@ -75,6 +76,76 @@ export interface ErrorLogItem {
 
 const SR_STORAGE_KEY = 'pna_spaced_repetition_items';
 const ERROR_LOG_KEY = 'pna_error_log_items';
+const REVISION_TOPICS_KEY = 'pna_revision_topics';
+
+export interface RevisionTopicItem {
+  id: string;
+  area: string;
+  subarea: string;
+  questaoId: string;
+  estudado: boolean;
+  criadoEm: string;
+  estudadoEm?: string | null;
+}
+
+export function loadRevisionTopics(): RevisionTopicItem[] {
+  if (typeof window === 'undefined') return [];
+  try {
+    const raw = localStorage.getItem(REVISION_TOPICS_KEY);
+    return raw ? JSON.parse(raw) : [];
+  } catch {
+    return [];
+  }
+}
+
+export function saveRevisionTopics(items: RevisionTopicItem[]) {
+  if (typeof window === 'undefined') return;
+  try {
+    localStorage.setItem(REVISION_TOPICS_KEY, JSON.stringify(items));
+    scheduleCloudProgressSync();
+  } catch (e) {
+    console.error('Falha ao salvar caderno de revisão', e);
+  }
+}
+
+export function addRevisionTopic(area: string, subarea: string, questaoId: string): RevisionTopicItem[] {
+  const cleanArea = (area || 'Clínica Geral').trim();
+  const cleanSubarea = (subarea || 'Tema Geral').trim();
+  const id = `${cleanArea}::${cleanSubarea}`;
+  const list = loadRevisionTopics();
+  const existing = list.find((t) => t.id === id);
+  const nowIso = new Date().toISOString();
+
+  let updated: RevisionTopicItem[];
+  if (existing) {
+    updated = [
+      { ...existing, questaoId, estudado: false, estudadoEm: null, criadoEm: nowIso },
+      ...list.filter((t) => t.id !== id),
+    ];
+  } else {
+    updated = [
+      { id, area: cleanArea, subarea: cleanSubarea, questaoId, estudado: false, criadoEm: nowIso, estudadoEm: null },
+      ...list,
+    ];
+  }
+  saveRevisionTopics(updated);
+  return updated;
+}
+
+export function toggleRevisionTopicStudied(id: string): RevisionTopicItem[] {
+  const nowIso = new Date().toISOString();
+  const updated = loadRevisionTopics().map((t) =>
+    t.id === id ? { ...t, estudado: !t.estudado, estudadoEm: !t.estudado ? nowIso : null } : t
+  );
+  saveRevisionTopics(updated);
+  return updated;
+}
+
+export function removeRevisionTopic(id: string): RevisionTopicItem[] {
+  const updated = loadRevisionTopics().filter((t) => t.id !== id);
+  saveRevisionTopics(updated);
+  return updated;
+}
 
 let cloudSyncTimer: ReturnType<typeof setTimeout> | null = null;
 
@@ -97,12 +168,16 @@ export async function pushProgressToCloud(): Promise<boolean> {
       body: JSON.stringify({
         spacedItems: loadSpacedItems(),
         errorLog: loadErrorLog(),
+        revisionTopics: loadRevisionTopics(),
       }),
     });
     if (!res.ok) return false;
     const data = await res.json();
     if (data?.spacedItems) {
       localStorage.setItem(SR_STORAGE_KEY, JSON.stringify(data.spacedItems));
+    }
+    if (Array.isArray(data?.revisionTopics) && data.revisionTopics.length > 0 && loadRevisionTopics().length === 0) {
+      localStorage.setItem(REVISION_TOPICS_KEY, JSON.stringify(data.revisionTopics));
     }
     return true;
   } catch {
@@ -320,6 +395,7 @@ export function calculateSM2(
   return {
     questaoId: item ? item.questaoId : '',
     area: item?.area,
+    subarea: item?.subarea,
     dificuldade: dificuldade || item?.dificuldade,
     repetition,
     intervalDays,
@@ -338,12 +414,13 @@ export function recordQuestionPerformance(
   selectedOption: string,
   correctOption: string,
   tempoRespostaSegundos?: number,
-  meta?: { area?: string; dificuldade?: string }
+  meta?: { area?: string; subarea?: string; dificuldade?: string }
 ): SpacedItem & { mastery: QuestionMastery } {
   const all = loadSpacedItems();
   const current: SpacedItem = all[questaoId] || {
     questaoId,
     area: meta?.area,
+    subarea: meta?.subarea,
     dificuldade: meta?.dificuldade,
     repetition: 0,
     intervalDays: 1,
@@ -365,6 +442,7 @@ export function recordQuestionPerformance(
   const updated = calculateSM2(current, grade, meta?.dificuldade || current.dificuldade);
   updated.questaoId = questaoId;
   updated.area = meta?.area || current.area;
+  updated.subarea = meta?.subarea || current.subarea;
   updated.dificuldade = meta?.dificuldade || current.dificuldade;
   updated.history = [
     ...(current.history || []),
@@ -391,42 +469,62 @@ export function recordQuestionPerformance(
   return { ...updated, mastery };
 }
 
-/** Priorização inteligente de questões para Quiz Rápido / Treino Sequencial */
+function fisherYatesShuffle<T>(arr: T[]): T[] {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+/** Priorização inteligente sem repetição:
+ * 1. Caderno de Erros / Frágeis (embaralhadas)
+ * 2. Questões inéditas nunca respondidas (100% aleatórias via Fisher-Yates, sem repetir)
+ * 3. Já respondidas fora do Caderno de Erros (apenas quando esgotarem as inéditas, das mais antigas para as mais recentes)
+ */
 export function sortQuestionsBySmartPriority<T extends { id: string }>(questions: T[]): T[] {
   const all = loadSpacedItems();
   const errorIds = new Set(loadErrorLog().map((e) => e.questaoId));
   const now = new Date();
 
-  // Atribui um score de prioridade (maior = mais urgente revisar)
-  const scored = questions.map((q) => {
+  const cadernoErros: T[] = [];
+  const ineditas: T[] = [];
+  const jaRespondidas: Array<{ q: T; lastTime: number; retention: number }> = [];
+
+  for (const q of questions) {
     const item = all[q.id];
-    const jitter = Math.random() * 6; // mantém variedade dentro da mesma faixa
 
     if (!item || !item.history || item.history.length === 0) {
-      // Questão nunca vista: alta prioridade para expandir cobertura (entre frágeis e consolidadas)
-      return { q, priority: 70 + jitter };
+      if (errorIds.has(q.id)) {
+        cadernoErros.push(q);
+      } else {
+        ineditas.push(q);
+      }
+      continue;
     }
 
     const mastery = evaluateQuestionMastery(q.id, item, now);
+    if (errorIds.has(q.id) || mastery.level === 'fragil') {
+      cadernoErros.push(q);
+    } else {
+      const lastTime = item.lastReviewedDate ? new Date(item.lastReviewedDate).getTime() : 0;
+      jaRespondidas.push({ q, lastTime, retention: mastery.retention });
+    }
+  }
 
-    if (mastery.level === 'fragil' || errorIds.has(q.id)) {
-      return { q, priority: 100 + (100 - mastery.retention) * 0.3 + jitter };
-    }
-    if (mastery.isDue) {
-      return { q, priority: 85 + (100 - mastery.retention) * 0.25 + jitter };
-    }
-    if (mastery.level === 'aprendendo') {
-      return { q, priority: 55 + (100 - mastery.score) * 0.2 + jitter };
-    }
-    if (mastery.level === 'consolidada') {
-      return { q, priority: 30 + (100 - mastery.retention) * 0.2 + jitter };
-    }
-    // Dominada e não vencida: baixa prioridade
-    return { q, priority: 10 + (100 - mastery.retention) * 0.1 + jitter };
-  });
+  // Embaralha completamente as do Caderno de Erros e todas as Inéditas
+  const errosEmbaralhados = fisherYatesShuffle(cadernoErros);
+  const ineditasEmbaralhadas = fisherYatesShuffle(ineditas);
 
-  scored.sort((a, b) => b.priority - a.priority);
-  return scored.map((s) => s.q);
+  // Já respondidas só entram no final (menor retenção / mais antigas primeiro + leve aleatoriedade)
+  jaRespondidas.sort((a, b) => a.retention - b.retention || a.lastTime - b.lastTime);
+
+  return [
+    ...errosEmbaralhados,
+    ...ineditasEmbaralhadas,
+    ...jaRespondidas.map((x) => x.q),
+  ];
 }
 
 /** Agrega estatísticas inteligentes de domínio para o Painel de Desempenho e Conquistas */
@@ -506,6 +604,157 @@ export function getMasterySummary(): MasterySummary {
     streakAtual,
     streakMaximo,
     porArea,
+  };
+}
+
+export interface AreaErrorStat {
+  area: string;
+  totalErros: number;
+  totalRespondidas: number;
+  taxaErro: number;
+  questoesFrageis: number;
+}
+
+export interface SubareaErrorStat {
+  subarea: string;
+  area: string;
+  totalErros: number;
+  totalRespondidas: number;
+  taxaErro: number;
+}
+
+export interface ErrorRadarData {
+  areasCriticas: AreaErrorStat[];
+  subareasCriticas: SubareaErrorStat[];
+  motivosErro: Array<{ motivo: string; label: string; count: number; pct: number }>;
+  totalErrosGeral: number;
+}
+
+const MOTIVO_LABELS: Record<string, string> = {
+  conceito: 'Conceito Teórico',
+  interpretacao: 'Interpretação',
+  atencao: 'Falta de Atenção',
+  tempo: 'Pressão de Tempo',
+  chute: 'Chute / Dúvida',
+};
+
+/** Captura e ranqueia as áreas e subáreas com mais erros (nuvem + caderno de erros) */
+export function getErrorRadar(): ErrorRadarData {
+  const spaced = loadSpacedItems();
+  const errorLogs = loadErrorLog();
+  const now = new Date();
+
+  const areaMap = new Map<string, { erros: number; respondidas: number; frageis: number }>();
+  const subareaMap = new Map<string, { subarea: string; area: string; erros: number; respondidas: number }>();
+  const countedErrorLogIds = new Set<string>();
+
+  let totalErrosGeral = 0;
+
+  // 1. Analisar histórico completo de SpacedItems
+  for (const item of Object.values(spaced)) {
+    const areaNome = (item.area || 'Geral').trim() || 'Geral';
+    const subNome = (item.subarea || '').trim();
+    const mastery = evaluateQuestionMastery(item.questaoId, item, now);
+
+    let itemErros = 0;
+    let itemTotal = 0;
+    for (const h of item.history || []) {
+      itemTotal += 1;
+      if (h.grade < 3) itemErros += 1;
+    }
+
+    if (itemErros > 0) countedErrorLogIds.add(item.questaoId);
+    totalErrosGeral += itemErros;
+
+    const aEntry = areaMap.get(areaNome) || { erros: 0, respondidas: 0, frageis: 0 };
+    aEntry.erros += itemErros;
+    aEntry.respondidas += itemTotal;
+    if (mastery.level === 'fragil') aEntry.frageis += 1;
+    areaMap.set(areaNome, aEntry);
+
+    if (subNome) {
+      const key = `${areaNome}::${subNome}`;
+      const sEntry = subareaMap.get(key) || { subarea: subNome, area: areaNome, erros: 0, respondidas: 0 };
+      sEntry.erros += itemErros;
+      sEntry.respondidas += itemTotal;
+      subareaMap.set(key, sEntry);
+    }
+  }
+
+  // 2. Complementar com Caderno de Erros (especialmente subáreas detalhadas e motivos)
+  const motivoCounts: Record<string, number> = {};
+  for (const err of errorLogs) {
+    const mKey = err.motivoErro || 'conceito';
+    motivoCounts[mKey] = (motivoCounts[mKey] || 0) + 1;
+
+    const areaNome = (err.area || 'Geral').trim() || 'Geral';
+    const subNome = (err.subarea || '').trim();
+
+    if (!countedErrorLogIds.has(err.questaoId)) {
+      totalErrosGeral += 1;
+      const aEntry = areaMap.get(areaNome) || { erros: 0, respondidas: 0, frageis: 0 };
+      aEntry.erros += 1;
+      aEntry.respondidas += 1;
+      aEntry.frageis += 1;
+      areaMap.set(areaNome, aEntry);
+
+      if (subNome) {
+        const key = `${areaNome}::${subNome}`;
+        const sEntry = subareaMap.get(key) || { subarea: subNome, area: areaNome, erros: 0, respondidas: 0 };
+        sEntry.erros += 1;
+        sEntry.respondidas += 1;
+        subareaMap.set(key, sEntry);
+      }
+    } else if (subNome) {
+      // Se o SpacedItem não tinha subarea salva, garante que o erro apareça na subárea
+      const spacedItem = spaced[err.questaoId];
+      if (spacedItem && !spacedItem.subarea) {
+        const key = `${areaNome}::${subNome}`;
+        const sEntry = subareaMap.get(key) || { subarea: subNome, area: areaNome, erros: 0, respondidas: 0 };
+        sEntry.erros += 1;
+        sEntry.respondidas += 1;
+        subareaMap.set(key, sEntry);
+      }
+    }
+  }
+
+  const areasCriticas: AreaErrorStat[] = Array.from(areaMap.entries())
+    .map(([area, st]) => ({
+      area,
+      totalErros: st.erros,
+      totalRespondidas: st.respondidas,
+      taxaErro: st.respondidas > 0 ? Math.round((st.erros / st.respondidas) * 100) : 0,
+      questoesFrageis: st.frageis,
+    }))
+    .filter((a) => a.totalErros > 0)
+    .sort((a, b) => b.totalErros - a.totalErros || b.taxaErro - a.taxaErro);
+
+  const subareasCriticas: SubareaErrorStat[] = Array.from(subareaMap.values())
+    .map((st) => ({
+      subarea: st.subarea,
+      area: st.area,
+      totalErros: st.erros,
+      totalRespondidas: st.respondidas,
+      taxaErro: st.respondidas > 0 ? Math.round((st.erros / st.respondidas) * 100) : 0,
+    }))
+    .filter((s) => s.totalErros > 0)
+    .sort((a, b) => b.totalErros - a.totalErros || b.taxaErro - a.taxaErro);
+
+  const totalMotivos = Object.values(motivoCounts).reduce((acc, v) => acc + v, 0);
+  const motivosErro = Object.entries(motivoCounts)
+    .map(([motivo, count]) => ({
+      motivo,
+      label: MOTIVO_LABELS[motivo] || motivo,
+      count,
+      pct: totalMotivos > 0 ? Math.round((count / totalMotivos) * 100) : 0,
+    }))
+    .sort((a, b) => b.count - a.count);
+
+  return {
+    areasCriticas,
+    subareasCriticas,
+    motivosErro,
+    totalErrosGeral,
   };
 }
 

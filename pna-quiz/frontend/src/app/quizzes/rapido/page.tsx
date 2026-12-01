@@ -3,9 +3,12 @@
 import React, { useEffect, useState, useRef, useCallback } from 'react';
 import Link from 'next/link';
 import confetti from 'canvas-confetti';
+import { ArrowLeft, FlaskConical, Maximize2 } from 'lucide-react';
 import Navigation from '@/components/Navigation';
 import ReferenceValuesModal from '@/components/ReferenceValuesModal';
 import ClinicalExplanationView from '@/components/ClinicalExplanationView';
+import FlashcardBuilderCard from '@/components/FlashcardBuilderCard';
+import ThemeMasteryPrompt from '@/components/ThemeMasteryPrompt';
 import {
   addErrorLog,
   recordQuestionPerformance,
@@ -46,35 +49,54 @@ function shuffle<T>(arr: T[]): T[] {
 /* ─── Utilitário: Carregar questões com tripla redundância ───────────── */
 async function carregarBanco(): Promise<Questao[]> {
   const normalizar = (lista: any[]) => {
-    return lista.map((q: any) => ({
-      id: String(q.id),
-      numero: q.numero,
-      enunciado: q.enunciado,
-      respostaCorreta: q.respostaCorreta || q.resposta_correta,
-      explicacao: q.explicacao,
-      nivelDeDificuldade: q.nivelDeDificuldade || q.nivel_de_dificuldade || q.dificuldade || 'média',
-      area: q.area || q.subarea?.capitulo?.area?.nome || '',
-      subarea: q.subarea?.nome || (typeof q.subarea === 'string' ? q.subarea : ''),
-      alternativas: (q.alternativas || []).map((a: any) => ({
-        letra: a.letra,
-        texto: a.texto,
-      })),
-    }));
+    return lista.map((q: any) => {
+      let alts: Alternativa[] = [];
+      if (Array.isArray(q.alternativas)) {
+        alts = q.alternativas.map((a: any) => ({ letra: a.letra, texto: a.texto }));
+      } else if (q.alternativas && typeof q.alternativas === 'object') {
+        alts = Object.entries(q.alternativas).map(([letra, texto]) => ({
+          letra,
+          texto: String(texto ?? ''),
+        }));
+      }
+
+      return {
+        id: String(q.id),
+        numero: q.numero,
+        enunciado: q.enunciado,
+        respostaCorreta: q.respostaCorreta || q.resposta_correta,
+        explicacao: q.explicacao,
+        nivelDeDificuldade: q.nivelDeDificuldade || q.nivel_de_dificuldade || q.dificuldade || 'média',
+        area: q.area || q.subarea?.capitulo?.area?.nome || '',
+        subarea: q.subarea?.nome || (typeof q.subarea === 'string' ? q.subarea : ''),
+        alternativas: alts,
+      };
+    });
   };
 
-  // 1. Tentar rota busca do backend oficial (porta 3001)
-  try {
-    const res = await fetch('http://localhost:3001/api/questoes/busca?limite=5073');
-    if (res.ok) {
-      const data = await res.json();
-      const lista = data.itens || data;
-      if (Array.isArray(lista) && lista.length > 0) {
-        return normalizar(lista);
-      }
-    }
-  } catch {}
+  // 1. Tentar rota busca do backend oficial apenas quando em localhost HTTP
+  const isLocalHttp =
+    typeof window !== 'undefined' &&
+    window.location.protocol === 'http:' &&
+    (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
 
-  // 2. Tentar rota interna Next.js
+  if (isLocalHttp) {
+    try {
+      const controller = new AbortController();
+      const tid = setTimeout(() => controller.abort(), 1800);
+      const res = await fetch('http://localhost:3001/api/questoes/busca?limite=5073', { signal: controller.signal });
+      clearTimeout(tid);
+      if (res.ok) {
+        const data = await res.json();
+        const lista = data.itens || data;
+        if (Array.isArray(lista) && lista.length > 0 && Array.isArray(lista[0]?.alternativas)) {
+          return normalizar(lista);
+        }
+      }
+    } catch {}
+  }
+
+  // 2. Rota interna Next.js (funciona em qualquer domínio/túnel HTTPS)
   try {
     const res = await fetch('/api/questoes?limit=5073');
     if (res.ok) {
@@ -141,6 +163,11 @@ export default function QuizRapidoPage() {
 
   /* ── 1. Carregar banco na montagem ───────────────── */
   useEffect(() => {
+    if (typeof window !== 'undefined') {
+      const params = new URLSearchParams(window.location.search);
+      const areaParam = params.get('area');
+      if (areaParam) setAreaSelecionada(areaParam);
+    }
     setCarregandoBanco(true);
     carregarBanco().then(qs => {
       if (qs.length === 0) setErroApi(true);
@@ -207,7 +234,7 @@ export default function QuizRapidoPage() {
       selecionada,
       questaoAtual.respostaCorreta,
       tempoSeg,
-      { area: questaoAtual.area, dificuldade: questaoAtual.nivelDeDificuldade }
+      { area: questaoAtual.area, subarea: questaoAtual.subarea, dificuldade: questaoAtual.nivelDeDificuldade }
     );
     setDominioAtual(result.mastery);
     setFase('revelado');
@@ -293,9 +320,9 @@ export default function QuizRapidoPage() {
   /* ── Tela de Seleção (antes de iniciar) ────────── */
   if (!iniciado) {
     return (
-      <div className="min-h-screen bg-[#05070B] text-slate-100 pb-16">
+      <div className="min-h-screen bg-[#05070B] text-slate-100 pb-28 md:pb-16">
         <Navigation />
-        <main className="max-w-2xl mx-auto px-4 py-8 space-y-6 animate-fade-in">
+        <main className="max-w-2xl mx-auto px-3.5 sm:px-4 py-5 sm:py-8 space-y-5 sm:space-y-6 animate-fade-in">
           <div className="space-y-1">
             <div className="flex items-center space-x-2">
               <span className="material-symbols-outlined text-blue-400 text-2xl">flash_on</span>
@@ -435,42 +462,43 @@ export default function QuizRapidoPage() {
 
       {/* ─── BARRA SUPERIOR ───────────────────── */}
       {!modoZen && (
-        <header className="px-4 sm:px-8 py-3 clean-nav border-b border-slate-800/80 flex items-center justify-between sticky top-0 z-30">
-          <div className="flex items-center space-x-3 min-w-0">
+        <header className="px-4 sm:px-8 h-14 bg-[#060911]/85 backdrop-blur-2xl border-b border-white/[0.06] flex items-center justify-between sticky top-0 z-30">
+          <div className="flex items-center space-x-2.5 min-w-0">
             <button
               onClick={() => setIniciado(false)}
-              className="text-xs text-slate-400 hover:text-white flex items-center space-x-1 shrink-0"
+              className="w-9 h-9 sm:w-auto sm:px-3 sm:py-1.5 rounded-full bg-white/[0.05] border border-white/[0.08] text-xs text-slate-300 hover:text-white flex items-center justify-center space-x-1 shrink-0 active:scale-95 transition-all p-0"
+              aria-label="Encerrar"
             >
-              <span className="material-symbols-outlined text-base">arrow_back</span>
-              <span className="hidden sm:inline">Encerrar</span>
+              <ArrowLeft className="w-[18px] h-[18px]" />
+              <span className="hidden sm:inline font-medium">Encerrar</span>
             </button>
-            <span className="text-slate-700">|</span>
-            <span className="text-sm font-bold text-white truncate">Quiz Rápido</span>
-            <span className="hidden sm:inline text-[10px] font-semibold px-2 py-0.5 rounded bg-blue-950 text-blue-300 border border-blue-800/40 shrink-0">
+            <span className="text-[15px] font-bold text-white truncate">Quiz Rápido</span>
+            <span className="hidden sm:inline text-[10px] font-semibold px-2.5 py-0.5 rounded-full bg-blue-500/15 text-blue-300 border border-blue-400/25 shrink-0">
               {fila.length} restantes
             </span>
           </div>
 
-          <div className="flex items-center space-x-2 sm:space-x-3 shrink-0">
+          <div className="flex items-center space-x-2 shrink-0">
             {/* Placar */}
-            <div className="flex items-center space-x-1.5 text-xs font-mono bg-slate-900 border border-slate-800 px-2.5 py-1 rounded-lg">
+            <div className="flex items-center space-x-1.5 text-xs font-mono bg-white/[0.05] border border-white/[0.08] px-3 py-1.5 rounded-full">
               <span className="text-emerald-400 font-bold">{stats.acertos}✓</span>
               <span className="text-slate-600">/</span>
               <span className="text-rose-400 font-bold">{stats.erros}✗</span>
             </div>
             <button
               onClick={() => setRefModalOpen(true)}
-              className="p-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 hover:text-blue-400 transition-colors"
+              className="w-9 h-9 rounded-full bg-white/[0.05] border border-white/[0.08] text-slate-300 hover:text-blue-300 active:scale-95 flex items-center justify-center transition-all p-0"
               title="Valores de Referência (Alt+R)"
+              aria-label="Valores de Referência"
             >
-              <span className="material-symbols-outlined text-lg">biotechnology</span>
+              <FlaskConical className="w-[18px] h-[18px]" />
             </button>
             <button
               onClick={() => setModoZen(true)}
-              className="hidden sm:flex p-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 hover:text-white transition-colors"
+              className="hidden sm:flex w-9 h-9 rounded-full bg-white/[0.05] border border-white/[0.08] text-slate-300 hover:text-white items-center justify-center transition-all p-0"
               title="Modo Zen (Z)"
             >
-              <span className="material-symbols-outlined text-lg">fullscreen</span>
+              <Maximize2 className="w-[17px] h-[17px]" />
             </button>
           </div>
         </header>
@@ -488,6 +516,25 @@ export default function QuizRapidoPage() {
 
       {/* ─── CORPO DA QUESTÃO ─────────────────── */}
       <main className="flex-1 max-w-3xl w-full mx-auto px-3.5 sm:px-4 py-4 sm:py-6 space-y-4 sm:space-y-5 pb-32">
+        {/* Barra de progresso e acurácia da sessão */}
+        <div className="space-y-1.5">
+          <div className="flex items-center justify-between text-[11px] text-slate-400">
+            <span>Sessão: <strong className="text-white">{stats.respondidas}</strong> respondidas</span>
+            <span>
+              Acurácia:{' '}
+              <strong className={stats.respondidas > 0 && stats.acertos / stats.respondidas >= 0.7 ? 'text-emerald-400' : 'text-blue-400'}>
+                {stats.respondidas > 0 ? Math.round((stats.acertos / stats.respondidas) * 100) : 0}%
+              </strong>
+            </span>
+          </div>
+          <div className="w-full h-1.5 rounded-full bg-slate-900 border border-slate-800 overflow-hidden">
+            <div
+              className="h-full bg-gradient-to-r from-blue-600 to-emerald-500 transition-all duration-500"
+              style={{ width: `${Math.min(100, Math.max(4, stats.respondidas * 5))}%` }}
+            />
+          </div>
+        </div>
+
         <div className={`space-y-4 sm:space-y-5 ${shakeErro ? 'animate-shake' : 'animate-fade-in'}`}>
 
           {/* Meta da questão */}
@@ -533,7 +580,7 @@ export default function QuizRapidoPage() {
 
           {/* Enunciado */}
           <div className="clean-card rounded-2xl p-4 sm:p-6 border border-slate-800">
-            <p className="text-white text-[15px] sm:text-[0.95rem] leading-[1.65] font-medium selection:bg-blue-600 break-words">
+            <p className="text-white text-[15px] sm:text-[0.95rem] leading-[1.65] font-medium selection:bg-blue-600 break-words [overflow-wrap:anywhere] text-justify hyphens-auto">
               {questaoAtual.enunciado}
             </p>
           </div>
@@ -595,7 +642,7 @@ export default function QuizRapidoPage() {
                   </span>
 
                   {/* Texto — min-w-0 + break-words garantem quebra de linha */}
-                  <span className="flex-1 min-w-0 leading-relaxed break-words">{alt.texto}</span>
+                  <span className="flex-1 min-w-0 leading-relaxed break-words [overflow-wrap:anywhere]">{alt.texto}</span>
 
                   {/* Botão riscar mobile */}
                   {!revelado && (
@@ -643,6 +690,26 @@ export default function QuizRapidoPage() {
                 explicacao={questaoAtual.explicacao}
                 respostaCorreta={questaoAtual.respostaCorreta}
                 alternativas={questaoAtual.alternativas}
+              />
+
+              <FlashcardBuilderCard
+                key={questaoAtual.id}
+                questaoId={questaoAtual.id}
+                enunciado={questaoAtual.enunciado}
+                respostaCorreta={questaoAtual.respostaCorreta}
+                textoRespostaCorreta={
+                  questaoAtual.alternativas.find((a) => a.letra === questaoAtual.respostaCorreta)?.texto
+                }
+                explicacao={questaoAtual.explicacao}
+                area={questaoAtual.area}
+                subarea={questaoAtual.subarea}
+              />
+
+              <ThemeMasteryPrompt
+                key={`theme-${questaoAtual.id}`}
+                questaoId={questaoAtual.id}
+                area={questaoAtual.area}
+                subarea={questaoAtual.subarea}
               />
 
               {/* Caderno de Erros inline */}

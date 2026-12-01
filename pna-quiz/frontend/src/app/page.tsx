@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Navigation from '@/components/Navigation';
 import { apiFetch } from '@/utils/api';
 import { PNA_CANONICAL_AREAS, PNA_METRICS } from '@/utils/pnaData';
+import { getMasterySummary, MasterySummary, syncProgressWithCloud } from '@/utils/spacedRepetition';
 
 interface Progresso {
   xpTotal: number;
@@ -19,11 +20,16 @@ interface Progresso {
 
 export default function Home() {
   const [progresso, setProgresso] = useState<Progresso | null>(null);
+  const [mastery, setMastery] = useState<MasterySummary | null>(null);
   const [carregando, setCarregando] = useState(true);
   const [buscaArea, setBuscaArea] = useState('');
   const [filtroDificuldade, setFiltroDificuldade] = useState<string>('todas');
 
   useEffect(() => {
+    setMastery(getMasterySummary());
+    syncProgressWithCloud().then((res) => {
+      if (res.ok) setMastery(getMasterySummary());
+    });
     apiFetch<Progresso>('/api/progresso')
       .then((data) => setProgresso(data))
       .catch(() => null)
@@ -90,22 +96,22 @@ export default function Home() {
           </div>
 
           {/* Faixa de Métricas Oficiais */}
-          <div className="mt-6 pt-5 sm:mt-9 sm:pt-7 border-t border-slate-800/80 grid grid-cols-2 md:grid-cols-4 gap-3.5 sm:gap-4">
-            <div className="space-y-0.5">
-              <span className="text-[11px] uppercase font-semibold tracking-wider text-slate-400 block">Questões Auditadas</span>
-              <span className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">5.073</span>
+          <div className="mt-6 pt-5 sm:mt-9 sm:pt-7 border-t border-slate-800/80 grid grid-cols-2 md:grid-cols-4 gap-2.5 sm:gap-4">
+            <div className="space-y-0.5 rounded-xl bg-slate-900/50 sm:bg-transparent p-3 sm:p-0 border border-white/5 sm:border-0">
+              <span className="text-[10px] sm:text-[11px] uppercase font-semibold tracking-wider text-slate-400 block">Questões Auditadas</span>
+              <span className="text-xl sm:text-3xl font-extrabold text-white tracking-tight">5.073</span>
             </div>
-            <div className="space-y-0.5">
-              <span className="text-[11px] uppercase font-semibold tracking-wider text-slate-400 block">Especialidades Médicas</span>
-              <span className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">17</span>
+            <div className="space-y-0.5 rounded-xl bg-slate-900/50 sm:bg-transparent p-3 sm:p-0 border border-white/5 sm:border-0">
+              <span className="text-[10px] sm:text-[11px] uppercase font-semibold tracking-wider text-slate-400 block">Especialidades</span>
+              <span className="text-xl sm:text-3xl font-extrabold text-white tracking-tight">17</span>
             </div>
-            <div className="space-y-0.5">
-              <span className="text-[11px] uppercase font-semibold tracking-wider text-slate-400 block">Subáreas Clínicas</span>
-              <span className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">157</span>
+            <div className="space-y-0.5 rounded-xl bg-slate-900/50 sm:bg-transparent p-3 sm:p-0 border border-white/5 sm:border-0">
+              <span className="text-[10px] sm:text-[11px] uppercase font-semibold tracking-wider text-slate-400 block">Subáreas Clínicas</span>
+              <span className="text-xl sm:text-3xl font-extrabold text-white tracking-tight">157</span>
             </div>
-            <div className="space-y-0.5">
-              <span className="text-[11px] uppercase font-semibold tracking-wider text-slate-400 block">Justificações em 5 Secções</span>
-              <span className="text-2xl sm:text-3xl font-extrabold text-emerald-400 tracking-tight">100%</span>
+            <div className="space-y-0.5 rounded-xl bg-slate-900/50 sm:bg-transparent p-3 sm:p-0 border border-white/5 sm:border-0">
+              <span className="text-[10px] sm:text-[11px] uppercase font-semibold tracking-wider text-slate-400 block">Alternativas Explicadas</span>
+              <span className="text-xl sm:text-3xl font-extrabold text-emerald-400 tracking-tight">100%</span>
             </div>
           </div>
         </section>
@@ -174,6 +180,49 @@ export default function Home() {
           </div>
         </section>
 
+        {/* ─── PAINEL DE DOMÍNIO INTELIGENTE (NUVEM + LOCAL) ──────────── */}
+        {mastery && (
+          <section className="clean-card rounded-2xl p-4 sm:p-6 border border-blue-900/40 bg-gradient-to-br from-[#0F172A]/90 to-[#090D16] space-y-4">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div className="flex items-center space-x-2.5">
+                <div className="w-9 h-9 rounded-xl bg-blue-600/20 border border-blue-500/30 text-blue-400 flex items-center justify-center shrink-0">
+                  <span className="material-symbols-outlined text-lg">neurology</span>
+                </div>
+                <div>
+                  <h2 className="text-sm sm:text-base font-bold text-white">Domínio Inteligente & Retenção</h2>
+                  <p className="text-[11px] text-slate-400">Sincronizado com Firebase · Curva de esquecimento ativa</p>
+                </div>
+              </div>
+              <Link
+                href="/quizzes/rapido"
+                className="inline-flex items-center justify-center space-x-1.5 px-3.5 py-2 rounded-xl bg-blue-600/20 hover:bg-blue-600/30 border border-blue-500/35 text-blue-300 text-xs font-semibold transition-all self-start sm:self-auto"
+              >
+                <span className="material-symbols-outlined text-sm">flash_on</span>
+                <span>Revisar Prioritárias ({mastery.vencidas})</span>
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3">
+              <div className="rounded-xl bg-purple-950/30 border border-purple-800/40 p-3">
+                <span className="text-[10px] font-bold uppercase text-purple-300 block">Dominadas</span>
+                <span className="text-xl sm:text-2xl font-black text-white">{mastery.dominadas}</span>
+              </div>
+              <div className="rounded-xl bg-emerald-950/30 border border-emerald-800/40 p-3">
+                <span className="text-[10px] font-bold uppercase text-emerald-300 block">Consolidadas</span>
+                <span className="text-xl sm:text-2xl font-black text-white">{mastery.consolidadas}</span>
+              </div>
+              <div className="rounded-xl bg-blue-950/30 border border-blue-800/40 p-3">
+                <span className="text-[10px] font-bold uppercase text-blue-300 block">Retenção Média</span>
+                <span className="text-xl sm:text-2xl font-black text-white">{mastery.retencaoMedia}%</span>
+              </div>
+              <div className="rounded-xl bg-amber-950/30 border border-amber-800/40 p-3">
+                <span className="text-[10px] font-bold uppercase text-amber-300 block">Erros Superados</span>
+                <span className="text-xl sm:text-2xl font-black text-white">{mastery.errosSuperados}</span>
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* ─── FORMATOS DE TREINO (CARDS EDITORIAL) ──────────────────── */}
         <section className="space-y-4">
           <div>
@@ -184,8 +233,8 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             {/* Treino 1 a 1 */}
             <Link
-              href="/quizzes"
-              className="clean-card rounded-2xl p-6 border border-slate-800 hover:border-blue-500/40 transition-all flex flex-col justify-between group"
+              href="/quizzes/rapido"
+              className="clean-card rounded-2xl p-5 sm:p-6 border border-slate-800 hover:border-blue-500/40 transition-all flex flex-col justify-between group"
             >
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
