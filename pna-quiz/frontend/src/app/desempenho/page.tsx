@@ -19,6 +19,7 @@ import {
   toggleRevisionTopicStudied,
   removeRevisionTopic,
 } from '@/utils/spacedRepetition';
+import { loadFlashcards } from '@/utils/flashcardsAnki';
 
 /* ─── Types ──────────────────────────────────────────────────── */
 interface Resumo {
@@ -285,6 +286,8 @@ export default function Desempenho() {
   const [masterySummary, setMasterySummary] = useState<MasterySummary | null>(null);
   const [errorRadar, setErrorRadar] = useState<ErrorRadarData | null>(null);
   const [revisionTopics, setRevisionTopics] = useState<RevisionTopicItem[]>([]);
+  const [totalFlashcards, setTotalFlashcards] = useState(0);
+  const [areaDominioSelecionada, setAreaDominioSelecionada] = useState<string>('');
   const [activeTab, setActiveTab] = useState<'overview'|'pizzas'|'subareas'|'dificuldade'|'areas'|'historico'>('overview');
   const [areaPizzaSelecionada, setAreaPizzaSelecionada] = useState<string>('');
 
@@ -295,6 +298,7 @@ export default function Desempenho() {
       setMasterySummary(summary);
       setErrorRadar(getErrorRadar());
       setRevisionTopics(loadRevisionTopics());
+      setTotalFlashcards(loadFlashcards().length);
 
       const todayStr = new Date().toISOString().slice(0, 10);
       let totalRespostas = 0;
@@ -824,6 +828,165 @@ export default function Desempenho() {
             </div>
           )}
         </section>
+
+        {/* RESUMO GLOBAL: QUESTÕES AO TODO, FLASHCARDS E COBERTURA DO BANCO */}
+        <section className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div className="clean-card rounded-2xl p-4 sm:p-5 border border-indigo-500/20 bg-slate-900/70">
+            <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-300 block">
+              Questões Feitas ao Todo
+            </span>
+            <div className="mt-1 flex items-baseline gap-2">
+              <span className="text-2xl sm:text-3xl font-black text-white">
+                {resumo?.totalRespostas ?? 0}
+              </span>
+              <span className="text-xs text-slate-400">
+                (incl. repetidas)
+              </span>
+            </div>
+            <p className="text-xs text-emerald-400 font-semibold mt-1">
+              {resumo?.totalAcertos ?? 0} acertos ({resumo?.taxaAcertoGeral ?? 0}%)
+            </p>
+          </div>
+
+          <Link
+            href="/flashcards"
+            className="clean-card rounded-2xl p-4 sm:p-5 border border-purple-500/20 bg-slate-900/70 hover:border-purple-400/50 transition block"
+          >
+            <span className="text-[11px] font-bold uppercase tracking-wider text-purple-300 block">
+              Flashcards Feitos (Anki)
+            </span>
+            <div className="mt-1 flex items-baseline gap-2">
+              <span className="text-2xl sm:text-3xl font-black text-white">
+                {totalFlashcards}
+              </span>
+              <span className="text-xs text-slate-400">cartões</span>
+            </div>
+            <p className="text-xs text-purple-300 font-semibold mt-1">
+              Abrir baralho de revisão →
+            </p>
+          </Link>
+
+          <div className="clean-card rounded-2xl p-4 sm:p-5 border border-emerald-500/20 bg-slate-900/70">
+            <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-300 block">
+              Cobertura do Banco
+            </span>
+            <div className="mt-1 flex items-baseline gap-2">
+              <span className="text-2xl sm:text-3xl font-black text-white">
+                {coberturaData?.questoesVistas ?? 0}
+              </span>
+              <span className="text-xs text-slate-400">
+                / {coberturaData?.totalBanco ?? 5073} questões ({coberturaData?.percentualCoberto ?? 0}%)
+              </span>
+            </div>
+            <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden mt-2">
+              <div
+                className="h-full bg-emerald-500 rounded-full transition-all"
+                style={{ width: `${Math.min(100, coberturaData?.percentualCoberto ?? 0)}%` }}
+              />
+            </div>
+          </div>
+        </section>
+
+        {/* DOMÍNIO DA MATÉRIA: DISTRIBUIÇÃO POR ÁREA E SUBÁREA (GRÁFICOS DE BARRAS) */}
+        {areas.length > 0 && (
+          <section className="clean-card rounded-2xl p-4 sm:p-6 border border-slate-800 bg-slate-900/70 space-y-5">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <h2 className="text-base sm:text-lg font-extrabold text-white flex items-center gap-2">
+                  <span>📊</span> Domínio da Matéria — Distribuição por Área e Subárea
+                </h2>
+                <p className="text-xs text-slate-400 mt-0.5">
+                  Clique numa área para ver as subáreas mais prevalentes e quantas questões acertou em cada uma.
+                </p>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              {/* Barras por Área */}
+              <div className="space-y-3">
+                <h3 className="text-xs font-bold uppercase tracking-wider text-slate-300">
+                  Distribuição por Área
+                </h3>
+                <div className="space-y-2.5">
+                  {areas.map((a) => {
+                    const maxResp = Math.max(...areas.map((x) => x.totalRespondidas), 1);
+                    const widthPct = Math.round((a.totalRespondidas / maxResp) * 100);
+                    const isSelected = (areaDominioSelecionada || areas[0]?.areaNome) === a.areaNome;
+                    return (
+                      <button
+                        key={a.areaNome}
+                        type="button"
+                        onClick={() => setAreaDominioSelecionada(a.areaNome)}
+                        className={`w-full text-left p-2.5 rounded-xl border transition ${
+                          isSelected
+                            ? 'bg-indigo-950/50 border-indigo-500/60'
+                            : 'bg-slate-950/40 border-slate-800 hover:border-slate-700'
+                        }`}
+                      >
+                        <div className="flex items-center justify-between text-xs mb-1.5 gap-2">
+                          <span className="font-bold text-white truncate">{a.areaNome}</span>
+                          <span className="text-slate-300 font-semibold shrink-0">
+                            {a.totalAcertos}/{a.totalRespondidas} acertos ({a.taxaAcerto}%)
+                          </span>
+                        </div>
+                        <div className="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden">
+                          <div
+                            className="h-full bg-indigo-500 rounded-full transition-all"
+                            style={{ width: `${widthPct}%` }}
+                          />
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {/* Barras das Subáreas mais prevalentes da Área selecionada */}
+              <div className="space-y-3">
+                <h3 className="text-xs font-bold uppercase tracking-wider text-slate-300">
+                  Subáreas mais prevalentes — {areaDominioSelecionada || areas[0]?.areaNome}
+                </h3>
+                <div className="space-y-2.5">
+                  {((subareasData?.agrupadoPorArea[areaDominioSelecionada || areas[0]?.areaNome] || [])
+                    .slice()
+                    .sort((a, b) => b.totalRespondidas - a.totalRespondidas)
+                    .slice(0, 8)
+                  ).map((sub) => {
+                    const acertosSub = sub.totalRespondidas - sub.totalErros;
+                    const taxaAcertoSub = sub.totalRespondidas > 0
+                      ? Math.round((acertosSub / sub.totalRespondidas) * 100)
+                      : 0;
+                    const barColor =
+                      taxaAcertoSub >= 75
+                        ? 'bg-emerald-500'
+                        : taxaAcertoSub >= 50
+                        ? 'bg-amber-500'
+                        : 'bg-rose-500';
+                    return (
+                      <div
+                        key={sub.subareaNome}
+                        className="p-2.5 rounded-xl bg-slate-950/40 border border-slate-800"
+                      >
+                        <div className="flex items-center justify-between text-xs mb-1.5 gap-2">
+                          <span className="font-semibold text-slate-200 truncate">{sub.subareaNome}</span>
+                          <span className="text-slate-300 font-bold shrink-0">
+                            {acertosSub}/{sub.totalRespondidas} acertos ({taxaAcertoSub}%)
+                          </span>
+                        </div>
+                        <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+                          <div
+                            className={`h-full ${barColor} rounded-full transition-all`}
+                            style={{ width: `${taxaAcertoSub}%` }}
+                          />
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* PROJEÇÃO APNA E PAINEL PRINCIPAL */}
         {resumo && (
