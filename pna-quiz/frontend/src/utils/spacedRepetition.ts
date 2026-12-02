@@ -513,17 +513,30 @@ export function sortQuestionsBySmartPriority<T extends { id: string }>(questions
     }
   }
 
-  // Embaralha completamente as do Caderno de Erros e todas as Inéditas
+  // Embaralha completamente as do Caderno de Erros, Inéditas e Já Respondidas
   const errosEmbaralhados = fisherYatesShuffle(cadernoErros);
   const ineditasEmbaralhadas = fisherYatesShuffle(ineditas);
+  const respondidasEmbaralhadas = fisherYatesShuffle(jaRespondidas);
 
-  // Já respondidas só entram no final (menor retenção / mais antigas primeiro + leve aleatoriedade)
-  jaRespondidas.sort((a, b) => a.retention - b.retention || a.lastTime - b.lastTime);
+  // Intercala no máximo ~25% de questões do Caderno de Erros com Inéditas
+  // para evitar que o Quiz Rápido fique preso só repetindo erros antigos
+  const misturadas: T[] = [];
+  let eIdx = 0;
+  let iIdx = 0;
+  while (iIdx < ineditasEmbaralhadas.length || eIdx < errosEmbaralhados.length) {
+    // Adiciona até 3 inéditas seguidas
+    for (let k = 0; k < 3 && iIdx < ineditasEmbaralhadas.length; k++) {
+      misturadas.push(ineditasEmbaralhadas[iIdx++]);
+    }
+    // Intercala 1 do caderno de erros
+    if (eIdx < errosEmbaralhados.length) {
+      misturadas.push(errosEmbaralhados[eIdx++]);
+    }
+  }
 
   return [
-    ...errosEmbaralhados,
-    ...ineditasEmbaralhadas,
-    ...jaRespondidas.map((x) => x.q),
+    ...misturadas,
+    ...respondidasEmbaralhadas.map((x) => x.q),
   ];
 }
 
