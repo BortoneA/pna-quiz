@@ -30,15 +30,15 @@ export async function POST(request: Request) {
     const model = process.env.OPENROUTER_MODEL || 'deepseek/deepseek-v4.1-flash-1017';
 
     const prompt = `És um professor especialista na Prova Nacional de Acesso (PNA - Portugal).
-Com base na questão médica abaixo e na sua explicação, cria 2 flashcards de alto rendimento estilo Anki sobre os TEMAS CENTRAIS cobrados na questão (diagnóstico, critério, exame de 1.ª linha ou conduta terapêutica).
+Com base na questão médica abaixo e na sua explicação, cria 2 flashcards estilo Anki ULTRA-DIRETOS focados exclusivamente na TEMÁTICA CENTRAL cobrada (o conceito-chave que decide a questão).
 
 Regras obrigatórias:
 1. Usa Português Europeu médico rigoroso (ex.: enfarte, terapêutica, défice, ecografia, doente).
-2. Cada flashcard deve ser direto, objetivo e memorizável:
-   - "temaCentral": nome curto do conceito-chave (máx. 6 palavras).
-   - "frente": pergunta clínica objetiva ou gatilho de decisão (máx. 2 frases).
-   - "verso": resposta direta, precisa e baseada em evidências (máx. 3 frases).
-   - "dicaClinica": regra mnemónica ou armadilha clássica de prova (1 frase).
+2. Sê telegráfico e direto ao ponto (sem vinhetas longas nem texto introdutório):
+   - "temaCentral": nome curto da temática central (2 a 4 palavras).
+   - "frente": 1 pergunta clínica direta e curta (máx. 15 palavras).
+   - "verso": resposta cirúrgica e objetiva (1 frase curta ou 2-3 pontos, máx. 25 palavras).
+   - "dicaClinica": 1 regra prática ou armadilha de prova (máx. 12 palavras).
 3. Responde EXCLUSIVAMENTE com um JSON válido no formato:
 {
   "flashcards": [
